@@ -1,0 +1,22 @@
+[package]
+name = "fizik-viewer"
+version = "0.1.0"
+description = "Local document camera viewer for the physics classroom"
+edition = "2021"
+build = "build.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+cc = "1"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+base64 = "0.22"
+
+[target.'cfg(windows)'.dependencies]
+jpeg-encoder = "0.6"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

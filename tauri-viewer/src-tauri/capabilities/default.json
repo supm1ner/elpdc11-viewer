@@ -1,0 +1,6 @@
+{
+  "identifier":"viewer-window",
+  "description":"Local viewer window; no shell, network or unrestricted filesystem plugins.",
+  "windows":["main"],
+  "permissions":["core:default"]
+}

@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2020","module":"ESNext","strict":true,"moduleResolution":"Bundler","lib":["ES2020","DOM","DOM.Iterable"],"noEmit":true,"skipLibCheck":true},"include":["src/**/*.ts","src/**/*.vue","vite.config.ts"]}

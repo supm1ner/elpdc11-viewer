@@ -1,0 +1,53 @@
+name: ELPDC11 Windows
+on:
+  push:
+    branches: [work/tauri-elpdc11]
+    paths: ['tauri-viewer/**', '.github/workflows/elpdc11-windows.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tauri-viewer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: tauri-viewer/package-lock.json
+      - run: rustup toolchain install stable --profile minimal
+      - run: rustup default stable
+      - run: npm ci
+      - run: npm run build
+      - run: npm run tauri -- build --bundles nsis
+      - name: Probe DirectShow enumeration (no camera activated)
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $p = Start-Process src-tauri/target/release/fizik-viewer.exe -ArgumentList '--probe-cameras' -PassThru -Wait
+          if ($p.ExitCode -ne 0) { throw "DirectShow probe exit code: $($p.ExitCode)" }
+      - name: Collect packages and hashes
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force artifacts | Out-Null
+          $setups = Get-ChildItem src-tauri/target/release/bundle/nsis -Filter '*.exe' -ErrorAction Stop
+          if (-not $setups) { throw 'NSIS installer was not built' }
+          $setups | Copy-Item -Destination artifacts
+          $apps = Get-ChildItem src-tauri/target/release -Filter '*.exe' -File
+          if (-not $apps) { throw 'Windows executable was not built' }
+          $apps | Copy-Item -Destination artifacts
+          if (Test-Path src-tauri/Cargo.lock) { Copy-Item src-tauri/Cargo.lock artifacts }
+          Get-ChildItem artifacts -File | Get-FileHash -Algorithm SHA256 |
+            ForEach-Object { "$($_.Hash.ToLowerInvariant())  $([IO.Path]::GetFileName($_.Path))" } |
+            Set-Content artifacts/SHA256SUMS.txt -Encoding utf8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ELPDC11-Windows-x64
+          path: tauri-viewer/artifacts/
+          if-no-files-found: error
+          retention-days: 7
