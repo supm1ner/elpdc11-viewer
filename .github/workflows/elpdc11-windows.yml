@@ -1,7 +1,7 @@
 name: ELPDC11 Windows
 on:
   push:
-    branches: [work/tauri-elpdc11]
+    branches: [work/tauri-elpdc11, main]
     paths: ['tauri-viewer/**', '.github/workflows/elpdc11-windows.yml']
   workflow_dispatch:
 permissions:
