@@ -1,0 +1,69 @@
+  29104 (null)
+  2f2c0 FriendlyName
+  2f2dc DevicePath
+  3280a          (((((                  H
+  34aae Button Manager for EPSON Document Camera
+  34b46 Button Manager for EPSON Document Camera V1.2
+  34be6 Button Manager for EPSON Document Camera
+  34cbc TODO: 
+  34d16 Button Manager for EPSON Document Camera
+  34e20 ZOOM+
+  34e4c ZOOM-
+  34e78 Button information
+  34ebc Status
+  34f14 Recording Video
+  34f54 Static
+  34f6e VS_VERSION_INFO
+  34fca StringFileInfo
+  34fee 041104b0
+  35006 Comments
+  3501e CompanyName
+  35038 SEIKO EPSON CORPORATION
+  3506e FileDescription
+  35090 Button Manager for EPSON Document Camera
+  350ea FileVersion
+  35104 1, 2, 0, 0.
+  35122 InternalName
+  3513c Button Manager for EPSON Document Camera
+  35196 LegalCopyright
+  351b4 Copyright (C) 2010-2012
+  351ea LegalTrademarks
+  35212 OriginalFilename
+  35234 ELPDCBM.EXE
+  35252 PrivateBuild
+  35272 ProductName
+  3528c Button Manager for EPSON Document Camera
+  352e6 ProductVersion
+  35304 1, 2, 0, 0
+  35322 SpecialBuild
+  35342 VarFileInfo
+  35362 Translation
+  35386 Torey
+  35396 Status Dialog
+  353b6 Version
+  353ca Exit(&X)
+  353e6 Torey
+  353f6 Version
+  3540a Exit(&X)
+  35c3e MS Shell Dlg
+  35c72 (&N) 
+  35cfe (&H)
+  3608a 9Button Manager for EPSON Document Camera
+  360f0 (&A)...
+  36142  (*.*)
+  3618a (&H)
+  3643a INI 
+  36458 INI 
+  364ac  INI 
+  364fa  %s 
+  3655c  %s 
+  3656e  %s 
+  365be  %s 
+  36840  %2 
+  36872  %2 
+  368e4  255 
+  36aca  %1 
+  36aea  %1 
+  36b4c #%1 
+  36b72  I/O 
+  36e0a  DLL 

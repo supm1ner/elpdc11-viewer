@@ -1,0 +1,40 @@
+   7c77 jjjjj
+  12564 APPID
+  125a0 HKCU
+  125ac {	Software
+  125cc 		Classes
+  1264c OLEAUT32.DLL
+  128aa @REGISTRY
+  128c0 Module_Raw
+  128d8 Module
+  12aa6 ekernel32.dll
+  12b5c KERNEL32.DLL
+  12bc4 mscoree.dll
+  131e4 (null)
+  13af8          (((((                  H
+  13cfa          h((((                  H
+  13df8                                  H
+  17daa REGISTRY
+  17dbc TYPELIB
+  1888e EDCBMM
+  188b6 VS_VERSION_INFO
+  18912 StringFileInfo
+  18936 040904b0
+  1894e CompanyName
+  18968 SEIKO EPSON CORPORATION
+  1899e FileDescription
+  189c0 TWAIN Driver for Epson Document Camera
+  18a16 FileVersion
+  18a30 2.0.3.0
+  18a46 InternalName
+  18a60 edcbmm.exe
+  18a7e LegalCopyright
+  18a9c Copyright (C) SEIKO EPSON CORPORATION 2015.  All rights reserved.
+  18b26 OriginalFilename
+  18b48 edcbmm.exe
+  18b66 ProductName
+  18b80 TWAIN Driver for Epson Document Camera
+  18bd6 ProductVersion
+  18bf4 2.0.3.0
+  18c0a VarFileInfo
+  18c2a Translation

@@ -1,0 +1,5477 @@
+     4d !This program cannot be run in DOS mode.
+     f0 Rich
+    208 .text
+    22f `.rdata
+    257 @.data
+    280 .rsrc
+    2a7 @.reloc
+    501 Y_^[
+    59d D$$P
+    d22 t"Sh
+    d74 t"Sh
+    e84 Y_^[
+   12ba D$$P
+   14d6 _^][
+   14fd D$<;
+   1521 _^][
+   1542 L$8;
+   1553 T$4;
+   156c _^][
+   15a8 |$@j
+   15b6 _^][
+   15c5 L$89P
+   161d T$4Rj
+   162e _^][
+   1639 D$4Pj
+   1648 _^][
+   1653 L$4Q
+   1658 L$ Q
+   16d0 PQRQ
+   17c7 L$ u#
+   1816 D$$Pj
+   1856 L$$;1}+Q
+   185f L$$Q
+   18c2 \$ 9t$$ue
+   18e2 \$ 9t$,uE
+   1921 _^][
+   1934 ;\$(t	
+   1944 l$$;l$,t
+   1990 HSUV
+   199d D$Xd
+   19ed L$4Q
+   1a02 t$tPWP
+   1a18 t$h;
+   1a2c 8\$pt
+   1b2b Z;1u
+   1bb0 L$Xd
+   1bba Y^][
+   1bfd PQVW
+   1c1a |$ W
+   1daf Y_^[
+   1e00 DSUVW
+   1e0e D$Xd
+   1e60 L$4Q
+   1e65 D$8(
+   1ef7 D$h9C
+   2078 L$hQ
+   20a2 L$Xd
+   20ac Y_^][
+   2422 WUQP
+   25cb u"h`
+   2642 Y_^[
+   2928 u!SW
+   2963  SVW
+   29a7 Y_^[
+   29b2 F +F
+   2acc F +F
+   2b3b V +V
+   2b52 F +F
+   2b5e N +N
+   2b74 zf;F(u
+   2b86 N +N
+   2b9c zf;F*
+   2bc1 N +N
+   2bd1 V +V
+   2c3e Y_^[
+   2cae Y_^[
+   2cd4 V +V
+   2cf5 Pu;;
+   2d81 u9h`
+   2df0 Y_^[
+   2e18 F +F
+   2e81 F +F
+   2e91 N +N
+   2fc4 QSWP
+   301c \$,+
+   3028 D$(RP
+   3059 <_;x
+   30fa QWQR
+   31b5 l$ +k
+   31e5 PQPW
+   323b _^][
+   32aa _^][
+   32cc PVPW
+   32e9 6PQP+
+   3314 _^][
+   3340 D$Pd
+   338a L$(Q
+   3510 F(_^3
+   3533  SVW
+   3577 Y_^[
+   3582 F +F
+   3697 F +F
+   370a V +V
+   3722 F +F
+   372f N +N
+   375f V +V
+   37a8 F +F
+   37b5 V +V
+   382f Y_^[
+   389e Y_^[
+   38c4 V +V
+   38e5 Pu:;
+   3970 u9h`
+   39de Y_^[
+   3a08 F +F
+   3aa1 F +F
+   3ab4 N +N
+   3ad0 f9L$
+   3ad7 f9D$
+   3adf V +V
+   3bb4 QSVP
+   3c0c \$,+
+   3c1d L$$RPQ
+   3e47 Y_^[
+   3ee3 Y_^[
+   3f46 Y_^[
+   3fe8 D$ f
+   3ff1 D$$f
+   3ff9 L$(f
+   4070 F,_^3
+   40a3 HSVW
+   40ee Y_^[
+   40f9 F +F
+   42ec ;P(u
+   430a ;J,u
+   4464 Y_^[
+   4483  SVW
+   44d1 Y_^[
+   44f7 V +V
+   4518 PuA;
+   45ce u9h`
+   463b Y_^[
+   466c F +F
+   4681 N +N
+   469c N +N
+   46af V +V
+   46c2 F +F
+   46df F +F
+   46f2 N +N
+   4705 V +V
+   4720 V +V
+   4733 F +F
+   4746 N +N
+   4761 N +N
+   4774 V +V
+   4783 F +F
+   47a0 F +F
+   47b3 N +N
+   47c2 V +V
+   47dd V +V
+   48f1 F +F
+   4904 N +N
+   49f4 QSWP
+   4a5c \$,+
+   4a6d L$$RPQ
+   4b3f QWQR
+   4c05 l$$+k
+   4c3d PQPW
+   4c99 _^][
+   4ccc +D$$
+   4cfe _^][
+   4d1c D$$+
+   4d2f QPQ+
+   4d51 _^][
+   4e0c D$$P
+   4ede D$ PV
+   4f1d PSUVW
+   4f35 t$$V
+   4f4e 9npr
+   4f6d ^\9nTr
+   4f87 ^@9n8r
+   4fa1 ^$9n
+   4fd7 Y_^][
+   4ffd PQVW
+   501a |$ W
+   5173 SUV3
+   51a1 D$$P
+   51ff QRSW
+   5294 SUVW
+   5352 T$$R
+   5371 Y_^][
+   55bc T$$Rj
+   55c7 L$$P
+   55cc L$$Q
+   56a1 l$ V
+   56b6 9D$4s
+   56d3 T$ R
+   56eb D$,u
+   5705 ^][3
+   5811 L$(Q
+   582b T$(R
+   5854 L$(Q
+   586e T$(R
+   588e D$tP
+   5893 L$PQ
+   58ad T$PR
+   5959 ~$_][
+   5b10 |/VW
+   5b9f Y_^]
+   5bcd PSVW
+   5be4 t$ 3
+   5d6b Y_^[
+   5f93 0SVW
+   5fd7 O Pj
+   6164 Y_^[
+   61a1 SUVW
+   61ae D$$d
+   61ca {t9i
+   6206 UUPh|
+   624a 9l$ t
+   625f l$ ;
+   6276 L$$d
+   6280 Y_^][
+   62c9 D$ VW
+   62d7 D$0d
+   6302 9t$(s
+   635d O PQ
+   638c 9t$(r
+   63a2 L$0d
+   63b0 L$ 3
+   63c2 (SUV
+   63d1 _^][
+   6432 T$ R
+   648f T$ RS
+   64aa T$ j
+   64b8 D$(j
+   64be L$0Q
+   64d9 T$0R
+   64e4 D$(PS
+   6505 F(+F 
+   6547 PVWS
+   6646 ,SUVW
+   6654 D$@d
+   66c1 D$$P
+   6795 D$$P
+   67ab L$@d
+   67b5 Y_^][
+   67d6 ,SUVW
+   67e4 D$@d
+   6851 D$$P
+   6925 D$$P
+   693b L$@d
+   6945 Y_^][
+   69b2 V WR
+   69d0 F Ph
+   6a49 D$ VW
+   6a57 D$0d
+   6aa6 9t$(s
+   6b34 9t$(r
+   6b4d L$0d
+   6b5b L$ 3
+   6ba9 D$ SUVW
+   6bb9 D$8d
+   6bfd \$@3
+   6c0b \$,f
+   6d01 L$8d
+   6d0b Y_^][
+   6d11 L$ 3
+   6d36 ,SUVW
+   6d44 D$@d
+   6da1 D$$P
+   6dd7 L$$Q
+   6de2 T$$R
+   6e0f L$@d
+   6e19 Y_^][
+   6ecd PSVW
+   6f2a D$ j
+   6f4b T$ Rh
+   6f97 Y_^[
+   6fba N SW
+   6fc5 D$0PQ
+   6fd3 T$ RP
+   6fe1 L$@QR
+   701a L$DRP
+   7031 L$(+L$ 
+   7039 gfff
+   7040 L$<+L$4
+   7051 T$8+T$0
+   705e +|$,
+   7067 |$$j
+   706e QRPS
+   707a L$,+L$$
+   7082 T$(+T$ 
+   70a7 T$P+T$H
+   70af D$L+D$D
+   712a \$<u
+   71ad T$ Rh
+   71cc t$ V
+   72b1 L$$Q
+   7303 D$ ;
+   7325 ;t$Ht
+   7334 ;L$ 
+   73e5 VVhF
+   7444 D$03
+   7457 L$$Q
+   7488 D$$3
+   74b5 T$$RP
+   74ed ;\$$t
+   753c D$@;
+   7554 ;\$Tt
+   755f ;t$@
+   75aa L$\Q
+   75b5 T$`R
+   75c7 D$\P
+   75d5 L$`Q
+   7696 D$`H
+   7751 L$D#
+   7818 t$03
+   7822 |$4;
+   7842 t$0V
+   785d D$$P
+   787c Y_^[
+   78c0 QSUV
+   78cf tDVR
+   7915 _^][Y
+   7929 Htu 
+   7976 SUVW
+   79f1 L$4QS
+   79f7 D$<,
+   7a28 T$\R
+   7aa8 D$4PS
+   7af9 L$,QV
+   7b01 D$,9D$
+   7b3e T$$Rj
+   7bc6 L$@Qh
+   7c94 Y_^][
+   7d03 $SVW
+   7dbd I0WQ
+   7e70 Y_^[
+   7fe0 QSVW
+   801d <6WQ
+   802c C0)0)t$0
+   8090 QSVW
+   80c9 <6WU
+   80d7 C4)0)t$,
+   8326 _^][
+   8396 t$$3
+   83b1 D$ V
+   873b 9q<v
+   8740 9A<s
+   8779 9A<s
+   88f5 9A<s
+   890d \$,V
+   8b27 |$(3
+   8b49 D$,V
+   8b5a F09^(u
+   8b8a Y_^[
+   8c4a D$Hd
+   8c94 L$$Q
+   8c99 D$((
+   8d29 D$<SUV
+   8d38 D$Pd
+   8d7f \$,f
+   8d8d \$X3
+   8dec \$,f
+   8e32 \$Df
+   8e64 L$4Q
+   8e73 L$Pd
+   8e7d Y^][
+   8e82 L$<3
+   901f D$PSVW
+   902e D$hd
+   90be L$ #
+   90fe t$(t*
+   9127 T$,R
+   9151 D$,P
+   918c T$(R
+   91b1 D$Hs
+   91c4 L$$Q
+   91de \$(Q
+   91f8 T$HR
+   9207 L$hd
+   9211 Y_^[
+   9216 L$P3
+   9270 L$(j@Q
+   9287 T$$RPSVQ
+   92f0 L$(j@Q
+   9307 T$$RPSVQ
+   9374 T$,j@R
+   938b D$$PQSVR
+   9404 T$,j@R
+   941b D$$PQSVR
+   956e D$@%
+   957c D$A+
+   95da L$TQ
+   95df T$`jlR
+   95f7 t$DWS
+   95fd D$`P
+   9602 D$TQRVP
+   973e D$@%
+   974c D$A+
+   97aa L$TQ
+   97af T$`jlR
+   97c7 t$DWS
+   97cd D$`P
+   97d2 D$TQRVP
+   9828 QRPh
+   9831 D$ j@P
+   9847 QRSVW
+   98a0 PQSVW
+   98dd Y_^[
+   98fd PQSVW
+   99d7 Y_^[
+   9b3a D$Hd
+   9b84 L$$Q
+   9bd9 D$pSUVW
+   9c6d L$@#
+   9cc8 D$,PS
+   9cdb T$PR
+   9ce0 D$00
+   9cfc t$(<-u
+   9d17 WjeU
+   9d20 D$%e
+   9dd7 D$(+
+   9e45 D$P9\$ds
+   9e76 +L$(
+   9ea1 l$P9\$ds
+   9f6d L$,R
+   9f72 D$4PQ
+   9fae D$0P
+   a01c L$LQR
+   a046 D$HP
+   a08d T$8R
+   a0b9 D$8P
+   a0f1 WjeU
+   a123 D$<P
+   a128 D$HQ
+   a158 L$8Q
+   a1a6 T$<RP
+   a1e8 D$(QW
+   a1ee T$<RP
+   a21c D$8P
+   a259 D$(3
+   a26f 9t$dr
+   a276 D$PP
+   a28f \$P9
+   a29c L$lQ
+   a2b8 Y_^][
+   a2be L$p3
+   a369 D$8SUVW
+   a379 D$Pd
+   a41a <+t'<-t#<0u
+   a4b0 <.WP
+   a518 L$xPQ
+   a524 t$tR
+   a54b T$xPQ
+   a551 L$,R
+   a556 D$(PQ
+   a58e t$tQ
+   a5bd T$xQR
+   a5c3 T$,W
+   a5c8 L$(Q
+   a5f7 t$tW
+   a612 D$4P
+   a621 L$Pd
+   a62b Y_^][
+   a631 L$83
+   a91d _^][
+   ab7d PQSVW
+   ac02 P(j 
+   ac15 Y_^[
+   ad7a D$ 9l$,
+   ad9c D$ P
+   adac T$$R
+   adda Y49+~
+   ae09 L$0u
+   ae14 D$4HG
+   ae1a D$4;
+   ae2a T$,^[_
+   ae3f T$$_
+   ae56 l$$VW
+   ae7d L$0WP
+   ae83 D$,Q
+   aea5 T$4t/f
+   aeb7 D$ P
+   aed2 T$4CM
+   b211 Y_^[
+   b26c D$(d
+   b330 L$ Q
+   b380 L$(d
+   b54c Y_^[
+   b64c D$$d
+   b760 L$$d
+   b79c D$(d
+   b860 L$ Q
+   b8b0 L$(d
+   b9d6 Y_^[
+   ba04 SUVW
+   bad0 T$$R
+   baef Y_^][
+   bb63  SVW
+   bd5f Y_^[
+   c10f (VW~U@
+   c1d9 _^][
+   c277 VW;T$ t{
+   c2f4 ;T$ u
+   c398 _^][
+   c43b _^]Y
+   c51c r^]_[
+   c555 I PQ
+   c591 t	VP
+   c5bd PQVW
+   c624 t2VP
+   c695 t-WS
+   c837 4?VU
+   c9af pQRP
+   c9e1 [^_]
+   ca80 QSUV
+   caf3 )][Y
+   ccd7 q^][
+   ccf1 _^][
+   cdde SVWP
+   cec3 A0RP
+   cf18 SVWQ
+   cfdf Y_^[
+   d571 N^j"Q
+   d805 f9D$
+   dd0c SVWP
+   dd4e ~!h`
+   dd7e u!h`
+   de0a uNj$
+   de37 u!h`
+   de74 u!h`
+   dee7 Y_^[
+   dfad ~!h`
+   e025 Y_^[
+   e053 8SVW
+   e07d u!h`
+   e0ab ~!h`
+   e0d6 u!h`
+   e103 u!h`
+   e22a Y_^[
+   e375 u!h`
+   e3a3 ~!h`
+   e43a Y_^[
+   e4b6 ~Eh`
+   e4f3 Y_^[
+   e518 Y_^[
+   e596 ~Eh`
+   e5d3 Y_^[
+   e5fa Y_^[
+   e676 ~3h`
+   e6cf Y_^[
+   e717 u!h`
+   e748 ~3h`
+   e788 H SSh
+   e7e2 Y_^[
+   e856 ~Eh`
+   e893 Y_^[
+   e8b1 Y_^[
+   e923 ~Eh`
+   e960 Y_^[
+   e99a Y_^[
+   e9ce SVWP
+   ea17 ~!h`
+   ea89 u!h`
+   eb1a u!h`
+   eb4b u!h`
+   ebc3 u!h`
+   ec89 Y_^[
+   ecbe SVWP
+   ece6 ~!h`
+   ed11 u!h`
+   ed41 u!h`
+   ed77 t&h`
+   edc5 u!h`
+   ee73 u!h`
+   ef1a Y_^[
+   ef4e SVWP
+   ef94 ~!h`
+   effe u!h`
+   f086 u!h`
+   f0e2 s!h`
+   f139 u!h`
+   f182 u!h`
+   f275 Y_^[
+   f2c7 u!h`
+   f2f8 ~6h`
+   f3de Y_^[
+   f403  SVW
+   f456 ~!h`
+   f54f Y_^[
+   f59a u!h`
+   f5c8 ~!h`
+   f6bd Y_^[
+   f717 u!h`
+   f745 ~6h`
+   f841 Y_^[
+   f863 (SVW
+   f88a u!h`
+   f8bb ~!h`
+   f8e6 u!h`
+   fa30 Y_^[
+   fb66 ~Eh`
+   fba3 Y_^[
+   fbbd Y_^[
+   fc07 u!h`
+   fc38 ~!h`
+   fc63 u!h`
+   fc93 u!h`
+   fd03 Y_^[
+   fd47 u!h`
+   fd78 ~!h`
+   fdbe u3h`
+   fe13 Y_^[
+   fe4c SVWP
+   fe6b u!h`
+   fe99 ~!h`
+   fec4 u!h`
+   fef4 u!h`
+   ff26 t!h`
+   ffaa Y_^[
+  10007 u!h`
+  10038 ~!h`
+  10063 u!h`
+  10093 u!h`
+  1011f Y_^[
+  1023a Y_^[
+  102ee SVWP
+  1036b u!h`
+  1040f A0RP
+  105da Y_^[
+  10998 T$,UWVR
+  109f5 Y_^]
+  10b30 |1Vhp
+  10db9 FtPh
+  10e3d PQSUVW
+  10fef L$ h
+  11169 Y_^][
+  11247 C,h v
+  112ce x8;}
+  11333 F,h v
+  11379 vD9~4u
+  11383 9n8t
+  1138b L$$_^][3
+  11642 u)j|
+  1168e u5h`
+  116d2 Y_^[
+  11762 }5h`
+  117a5 Y_^[
+  117c0 ,SUVW
+  117ce D$@d
+  11801 9p$u
+  11898 T$(R
+  118b6 T$ R
+  118bb T$XR
+  118c0 T$,RP
+  118e4 T$ RA
+  118f7 L$,QP
+  11948 L$@d
+  11952 Y_^][
+  11a2a Y_^[
+  11a5e Y_^[
+  11b20 QtWP
+  11b4e Y_^[
+  11b97 Y_^[
+  11cb4 u5h`
+  11cf8 Y_^[
+  11d1d PQSVW
+  11d5f Y_^[
+  11d9f Y_^[
+  11eda Y_^[
+  11f11 EpSVWP
+  11f60 9X$u
+  11f7d E,SP
+  11f98 M(QP
+  11fb8 MTh v
+  1211c U$RP
+  12145 9]$tJ
+  121b1 Y_^[
+  121e3 $SVW
+  122c5 WWWQR
+  122d3 PWWR
+  1235b Y_^[
+  1243d Y_^[
+  1248e uL9N@u'Q
+  12549 u/h`
+  12586 Y_^[
+  127af u%h`
+  127e2 Y_^[
+  12803  SVW
+  12929 }%h`
+  1295c Y_^[
+  12991 EpSVWP
+  12db3 Y_^[
+  12df1 SVWP
+  130a1 }qh`
+  13165 Y_^[
+  131ae SVWP
+  13417 }/h`
+  13454 Y_^[
+  1349c SVWP
+  135b9 }gh`
+  1365d Y_^[
+  1369e SVWP
+  136ec W,h v
+  137b4 Y_^[
+  137f0  SUVW
+  137fe D$4d
+  13827 D$$;
+  13917 L$4d
+  13921 Y_^][
+  13940 $SUVW
+  1394e D$8d
+  1395a D$ 3
+  13979 T$ R
+  13996 D$ PR
+  13a61 |$0;
+  13a7a t$,V
+  13a87 L$ 3
+  13aa4 L$8d
+  13aae Y_^][
+  13adf D$\SW
+  13aed D$pd
+  13bcb T$dPV
+  13bee L$(Q
+  13c04 T$(RP
+  13c82 D$(P
+  13d35 T$dV
+  13d63 L$pd
+  13d71 L$\3
+  13db1 SVWP
+  13efa }&h`
+  13f4b Y_^[
+  13f93 PSVW
+  13fbd 9x u
+  13fe0 QtSP
+  140f7 VWQj
+  1415e Y_^[
+  141e9 }%h`
+  1421c Y_^[
+  1424e SVWP
+  14327 u	SW
+  1433d :WHu	
+  1435a uG9C
+  14425 Y_^[
+  144ae Rh0v
+  1452a F;t$
+  14555 L$$3
+  14616 hSVW
+  14623 D$xd
+  1464c L$xd
+  14656 Y_^[
+  146b1 9t$Pr
+  146b8 L$<Q
+  146f4 T$ RP
+  14700 9\$ 
+  14718 Rh0v
+  1474f L$$QSS
+  1475a D$$j 
+  14797 F;t$ 
+  147b1 9XPu8
+  147fd L$xd
+  14807 Y_^[
+  1482c T$$Rj
+  14845 D$$j 
+  148a8 L$$Qj
+  148b8 D$$j 
+  14909 L$X3
+  14918 L$$Q
+  14935 D$$j 
+  149b3 PSVW
+  14a05 9H$u
+  14b62 RSWP
+  14b8e Y_^[
+  14c69 )f;*u%
+  14de1 2;1u
+  14e68 u<jT
+  15011 u%h`
+  15044 Y_^[
+  150b5 u%h`
+  150e8 Y_^[
+  15165 u%h`
+  15198 Y_^[
+  15211 u%h`
+  15244 Y_^[
+  152b1 u%h`
+  152e4 Y_^[
+  15359 u%h`
+  1538c Y_^[
+  15405 u%h`
+  15438 Y_^[
+  154b5 u%h`
+  154e8 Y_^[
+  15565 u%h`
+  15598 Y_^[
+  15619 u%h`
+  1564c Y_^[
+  156c9 u%h`
+  156fc Y_^[
+  1578b u%h`
+  157be Y_^[
+  15838 Y_^[
+  1585c Y_^[
+  15a0d PQSV
+  15aea QRVP
+  15b52 (SUW
+  15b8c ;l$ t
+  15c56 T$4R
+  15cb6 (SVW
+  15cc3 D$8d
+  15dbf L$8d
+  15dc9 Y_^[
+  15f31 D$4P
+  15f63 T$D9T$Tu
+  15f6d D$H9D$Xu
+  16017 SRQP
+  1607a _@[3
+  160fb gfff
+  16113 gfff
+  16204 gfff
+  16237 L$,+
+  1623d gfff
+  16256 D$$QRP
+  162d8 D$$9E
+  1634e gfff
+  16388 _^][Y
+  16392 _^][Y
+  1645c \$,+
+  1646d L$$RPQ
+  1650c |$,+
+  1651d L$$RPQV
+  165be SVWP
+  165ea gfff
+  16604 gfff
+  16667 gfff
+  16704 gfff
+  167a8 gfff
+  167d3 H(QP
+  167ed gfff
+  16876 Y_^[
+  1697a PQPS
+  169d2 _^][
+  16a2f _^][
+  16a57 QPQ+
+  16a79 _^][
+  16a93 $SVW
+  16bec Y_^[
+  16d26 Y_^[
+  16d8e gfff
+  16dd4 QWQR
+  16ec4 USWP
+  16ec9 D$ PV
+  16eec L$(R
+  16ef1 T$(QRWP
+  16ef9 D$@P
+  170b2 gfff
+  170d1 gfff
+  170f4 gfff
+  171bd gfff
+  17217 Y_^[
+  17295 Y_^[
+  17335 tcUW
+  173df D$0SUVW;
+  1746f L$8_^][3
+  17714 Y_^[
+  177ac Y_^[
+  17841 VSVP
+  17860 Y_^[
+  17923 \SVW
+  17aca QRPW
+  17ad5 u<h`
+  17b2b Y_^[
+  17d0f Y_^[
+  17d59 u	_[]
+  17d90 WVWU
+  17e23 XSVW
+  17f8a RVQPWWV
+  18028 Y_^[
+  1803e Y_^[
+  18318 PhhP	
+  1832f hpP	
+  18360 h|P	
+  18442 VVVVj
+  18462 h(P	
+  18475 _^]3
+  184bf _^][Y
+  18861 f;u:v
+  18929 t1@;
+  18976 l$$VW
+  1897c |$03
+  18ad5 L$0QU
+  18b07 _^][
+  18b10 T$4f
+  18b1d L$4f
+  18b7f D$,;
+  18ba5 D$4f
+  18bb5 T$4f
+  18cc3 D$4f
+  18cdd D$4f
+  18d0a KdVPQ
+  18d3a D$4S
+  18d53 t$,WU
+  18d7c t&9u
+  18dbf t(9u
+  18e1c {, u!9
+  18ea6 Ph8Q	
+  18f71 D$4f
+  18fc9 T$4f
+  18fdc T$43
+  18fec Ctf;
+  18ffa D$0P
+  190a5 PVQh
+  190bb _^]3
+  190cc D$,;
+  190d1 uEWU
+  190f9 QRh S	
+  1910e _^]3
+  19151 19>ta@
+  19254 _^][
+  192fc |$4f
+  1933d D$4Q
+  1934a QhTR	
+  19361  _^][
+  1936b \$ h
+  19376 D$8P
+  193e3 T$(f
+  194b3 T$$RV
+  194d2 L$$QV
+  194f0 D$$PV
+  1950e T$$RV
+  1952f T$$RV
+  19555 \$$PV
+  19573 \$$QV
+  195e5 QhhQ	
+  1977c PhHS	
+  19782 h`S	
+  197b2 RPhpS	
+  19977 _^]f
+  1998d _^]f
+  199a3 _^]f
+  199b9 _^]f
+  199cf _^]f
+  199e5 _^]f
+  199fb _^]f
+  19a25 _^]f
+  19a3b _^]f
+  19af9 _^][
+  19b0d _^][
+  19b1c _^]f
+  19b51 _^][
+  19b64 _^]f
+  19b88 _^]f
+  19bb0 _^]f
+  19c85 _^]f
+  19d31 _^]f
+  19d43 wmt>
+  19d79 _^]f
+  19da6 _^]f
+  19e07 _^][
+  19f73 _^]f
+  19f8a _^]f
+  1a0f3 _^][
+  1a18d !!!!!!
+  1a1a2 !!!!!!!!
+  1a1b0 !!!!!!!!!!!!!!!!!!
+  1a1c8 !!!!
+  1a1d0 !!!!
+  1a29c w(UV
+  1a56d h\T	
+  1a58f h<T	
+  1a6ca h|T	
+  1a88f hPU	
+  1a910 RhpU	
+  1a935 Qh,U	
+  1acdb D$$;
+  1ad06 D$$P
+  1ad21 L$(QR
+  1ad3a h(V	
+  1ad4d _]^3
+  1adad _]^3
+  1adec hHV	
+  1adff _]^3
+  1b07b htW	
+  1b137 PhTX	
+  1b242 hlX	
+  1b3dd h0Y	
+  1b456 PhXY	
+  1b54c ;D$$t)
+  1b5ce htY	
+  1b703 ;n<r1f9F~u!
+  1b714 hhV	
+  1b739 Wf9F~uL
+  1b745 L$$f;
+  1b891 tEs 3
+  1b8fd RPWV
+  1b90e ][^Y
+  1babe WUSV
+  1bacb _][^
+  1bc5a Uh4W	
+  1bdeb PWSV
+  1bdf8 _[]^
+  1beb4 QhTW	
+  1bf05 |$(WSUPV
+  1bf2b QWSURV
+  1bf43 _^][
+  1bf5a Wt	V
+  1c193 SUVW
+  1c1c0 D$ h
+  1c20e L$$Sh
+  1c225 _^]3
+  1c2a1 l$,;
+  1c3c7 u&	^
+  1c443 PPh|Z	
+  1c490 *t/f
+  1c55c PPh$[	
+  1c628 hT[	
+  1c62d hl[	
+  1c69a hHZ	
+  1c75f SSSQf
+  1c79c h`Z	
+  1c7dc _^]3
+  1c818 _^]3
+  1c84d 									
+  1c858 				
+  1c862 																				
+  1c878 				
+  1c87d 				
+  1ca7f QRVj
+  1cb2c t$ W
+  1cb31 |$ VWPQ
+  1cb45 t>VWUS
+  1cb5d D$(Ph
+  1cb7a _^]3
+  1cbd7 SVQh
+  1cc30 N,Wf
+  1cc73 \$,~r
+  1ccb1 |$4C
+  1ccd3 \$0f
+  1ccd8 T$0f
+  1cce5 \$,|
+  1ccfe |$4W
+  1ced8 V(_^]
+  1ceea N,_^]f
+  1cefd F4_^]f
+  1cf10 V6_^]f
+  1cf23 N8_^]f
+  1cf36 F:_^]f
+  1cf48 V<_^]
+  1cf5a N@_^]f
+  1cf6d FB_^]f
+  1cf80 VV_^]f
+  1cf93 NT_^]f
+  1cfad _^]f
+  1cfd0 _^]Jf
+  1d010 Vx_^]
+  1d022 N._^]f
+  1d076 h \	
+  1d085 _^]3
+  1d131 _^]f
+  1d156 _^]f
+  1d1ac N$_^
+  1d443 QRVh
+  1d45d ]_^[
+  1d543 t$43
+  1d55a L$<f
+  1d587 \$,;
+  1d594 tU;H
+  1d64b t};h
+  1d6c9 _^][
+  1d7c0 SVj$
+  1d7d9 Wj$SV
+  1dc9d v9SW
+  1dd3b _^][
+  1def2 _^]3
+  1df16 viS3
+  1e00f QRVj
+  1e263 t$VW
+  1e2ca _^]3
+  1e759 URhp
+  1e7a9 D$$Rh
+  1e7d3 u$;W
+  1e929 T$ P
+  1e960 u$;W
+  1ed45 VUUU
+  1ee43 ~c9\$ u
+  1eea8 9\$ t
+  1eeee j`h 
+  1ef80 ]_^3
+  1f04b  ]_^3
+  1f0cb ]_^[
+  1f153 PWh 
+  1f1b3 WUQh
+  1f221 []_^
+  1f28d WUSh
+  1f2a3 _][3
+  1f327 |$(wOr
+  1f373 _][^
+  1f393 SRPWh
+  1f3a9  _][
+  1f3e2 _][3
+  1f41f _][3
+  1f4b4 _][^
+  1f639 WUSh(
+  1f64f _][3
+  1f6d5 wNr	
+  1f71d _][^
+  1f75d _][3
+  1f79a _][3
+  1f82f _][^
+  1f871 Fbf;
+  1f9e7 _][^
+  1facf \$ VSW
+  1faf6 ^[]_
+  1fb56 PShp
+  1fc21 WSURV
+  1fc3c PWSUQV
+  1fc54 _^][
+  1fd85 f;D$
+  1fd95 f;D$
+  1fe15 f;D$
+  1fec2 f9D$
+  1ff35 f;D$
+  1ffd2 f9D$
+  200a2 f9D$
+  20146 [u ;
+  203f0 f90t
+  204db t0Af;N&r
+  204e9 F&f;F$v1
+  2050d ][_3
+  205fb l$(Wu
+  20722 L$$QR
+  2075d D$ P
+  20771 D$ =
+  2083f L$0QR
+  20859 L$,Q
+  20a97 T$(R
+  20ab4 D$ P
+  20aee D$,j
+  20b19 L$,Q
+  20b5d f;D$
+  20c04 f;\$
+  20dee T$(f9k~t
+  20e8c T$ W
+  20f00 ;|$ r
+  20f2c |$()t$
+  2103a t$ 3
+  210f8 D$$_^
+  21134 L$$_^]
+  2144e ^][_
+  2145b T$(^][
+  2146b L$ [
+  21770 ^[]_
+  2177d T$$^[]
+  218d3 ]_^[
+  21af2 L$$]
+  21af7 9_^3
+  21b3b L$ _^
+  21c43 ]_^[
+  21e12 ]_^3
+  21e36 ]_^3
+  21e76 L$$]
+  21e7b 9_^3
+  21e9c T$ _^
+  21fa7 ]^[_
+  22183 (]^[3
+  221c1 T$$]^
+  2220a T$ ^[
+  22307 ]^[_
+  2249f (]^[3
+  224c4 ]^[3
+  22504 L$$]^
+  2252a T$ ^[
+  22819 D$$]^
+  22862 L$ ^[
+  22bb5 t$ W
+  22faa )][_3
+  22fb6 T$0]
+  23aa4 RPWQ
+  23ba7 SQWP
+  23bda Vd[_
+  23bf0 QSUV
+  23c3e _^]3
+  23c7e _^]3
+  24767 _^]3
+  2489f _^]3
+  248f2 _^]3
+  2496c _^]3
+  24a8b PQRU
+  24bcf RPQU
+  24c36 RPht
+  24c4b _^]3
+  24c7b PQRU
+  24d08 _^]3
+  24ee4 _^]3
+  24f0d VQRU
+  24fcd VQRU
+  25052 VQRU
+  250d7 VQRU
+  2515c VQRU
+  251e0 VQRU
+  25265 VQRU
+  252d3 VQRU
+  25341 VQRU
+  257d9 RWhl
+  257ee _[^3
+  25824 D$ f;
+  25835 1f;0u
+  2584d D$ B
+  259f2 L$0Qh
+  25a8e .t6-B
+  25aed f;D$
+  25b8c u#hL
+  25de7 L$$QSU
+  25edb T$ RU
+  25f30 ~RVPU
+  25f61 L$0Q
+  26015 E(@u.
+  260e4 f9MZu&
+  26101 f9Mbul
+  261a5 D$ WP
+  261dc tvf;
+  2621f f9uX
+  2626b L$ WQ
+  262bc f9u~u
+  262cb f9uXu
+  2630a D$ WP
+  26332 _[^3
+  2639e f9u~u39
+  263aa u+f9uXu%
+  2642b _[^3
+  2646a _[^3
+  26499 _[^3
+  2655d VWPU
+  2656b T$,j
+  26571 L$$QSR
+  26593 SPhD
+  265a8 _^]3
+  265c9 t$(U
+  26bb6 Qbhl
+  26bf3 QWWh
+  26c43 RPPh
+  26d95 RPWQV
+  26dee RPWQV
+  26e86 F8Wh
+  26eb6 RPQWV
+  26efc RPQWV
+  27092 RPSWV
+  270a8 FTh$|
+  270b0 RPSWVt
+  270de L$ h$|
+  270e8 QRPV
+  270f4 ][_^
+  271a9 N<W;
+  27259 YLUV
+  27330 _^][
+  274ac NbhX
+  274e0 t]Vhl
+  27508 Gbh|
+  27510 RPQVW
+  27660 FDSU
+  276c4 RPSWV
+  276e2 RPSWVt
+  2771a QRPV
+  27726 ][_^
+  277b5 HHQP
+  277d6 FHWPV
+  27a85 FXWP
+  27b4c 93v9
+  27b58 f;D$ u
+  27b78 L$ f9M
+  27be0 L$$f
+  27c18 T$0VRU
+  27c76 ;t$,
+  27d01 ;D$,t
+  27d50 D$ P
+  27d5f L$$QU
+  27f10 T$$RP
+  27fcc D$$PQ
+  28076 D$,PQ
+  28137 T$$RP
+  281cb D$,PQ
+  2829b L$4QR
+  282b5 L$ Q
+  28394 D$,PQ
+  283ef D$dU3
+  28400 D$`UPV
+  28455 L$L3
+  28489 L$L3
+  284ab USWP
+  284d8 _[^3
+  284df L$L3
+  28507 L$4QR
+  28532 _[^3
+  28539 L$L3
+  2854e D$0P
+  28592 _[^3
+  28599 L$L3
+  285dd |$4vc
+  285f0 T$LRP
+  2860c T$8t
+  28612 D$8P
+  28620 L$8f;L$h
+  28647 L$8f;L$htw
+  2865d RPhD
+  28672 _[^3
+  28679 L$L3
+  286ab _[^3
+  286b2 L$L3
+  286d2 T$,t
+  286d8 D$,P
+  286fb T$ R
+  28720 L$ t
+  28726 T$ R
+  28755 D$$P
+  28785 |$lW
+  287f6 T$DPRS
+  28833 T$pRS
+  2884e 9L$p~
+  28868 u	A;L$p|
+  28892 _[^3
+  28899 L$L3
+  288ca 9D$p
+  288eb @;D$p|
+  28916 _[^3
+  2891d L$L3
+  2893a D$pPS
+  28955 L$pQS
+  289cb T$$;
+  289d7 D$(;D$D
+  289e4 f9l$,
+  28a33 _[^3
+  28a3a L$L3
+  28a9d _[^3
+  28aa4 L$L3
+  28ac4 L$L3
+  28b4f _[^3
+  28b56 L$L3
+  28b76 D$tP
+  28b90 T$,f
+  28b95 l$Jt
+  28b9b D$JP
+  28bbe T$LR
+  28bd3 D$PtP
+  28bd9 L$PQ
+  28bf9 T$LR
+  28c16 L$Xt
+  28c1c T$TR
+  28c6a _[^3
+  28c71 L$L3
+  28c91 L$LQR
+  28cc0 L$\_[^]3
+  28f57 Vj	QRP
+  29076 D$ W
+  293b4 \$(V
+  294c8 T$ U
+  294d5 D$0Wj
+  294f2 ^[_]
+  2983c [_^3
+  29847 f;Wbs
+  29857 f;Obr
+  2989b 6PVj
+  29b2e WRV=
+  29bc4 _^]3
+  29c3c _^]3
+  29cc4 _^]3
+  29d3c _^]3
+  29d6a MTSV
+  29db0 <6WRS
+  29de1 T$<h@
+  29e2d Ebf+
+  29e37 MTVW
+  29e62 6QRP
+  29e8b 6QRP
+  29edb [_^3
+  2a17d zT w
+  2a1c4 T$ ;
+  2a1e9 L$,QP
+  2a1ef D$,P
+  2a20e L$,QP
+  2a214 D$,P
+  2a254 UVVj
+  2a25a L$<QP
+  2a260 D$<P
+  2a2a3 L$,QP
+  2a2a9 D$,P
+  2a2e2 L$,QP
+  2a2e8 D$,P
+  2a34a UVVj
+  2a399 L$,QP
+  2a39f D$,P
+  2a407 L$,QP
+  2a40d D$,P
+  2a445 l$DV3
+  2a462 9t$P
+  2a4c6 @t.U
+  2a5a1 D$ t
+  2a5a7 T$ R
+  2a5b4 D$ Pj
+  2a5c4 L$$VQ
+  2a5fb T$$t
+  2a601 D$$P
+  2a60e L$$Qj
+  2a61f D$ t
+  2a625 D$ P
+  2a632 L$ Qj
+  2a642 T$$VR
+  2a683 D$(t
+  2a689 L$(Q
+  2a696 T$(Rj
+  2a6a7 D$ t
+  2a6ad L$ Q
+  2a6ba T$ Rj
+  2a6ca D$$VP
+  2a701 L$,t
+  2a707 T$,R
+  2a714 D$,Pj
+  2a725 D$ t
+  2a72b T$ R
+  2a738 D$ Pj
+  2a748 L$$VQ
+  2a84a E( t#
+  2a873 E(@t%
+  2aac7 L$(Q
+  2abb3 D$4P
+  2abb8 L$TQhR
+  2abd1 D$$RU
+  2ac26 MbhT
+  2ac53 MbhU
+  2acc7 E, tL
+  2ad02 L$(Q
+  2ad51 T$(R
+  2aef9 L$8QRU
+  2af95 T$<RPU
+  2afa8 t$ QR
+  2b022 D$@PQU
+  2b035 t$ RP
+  2b0b0 L$DQ
+  2b0b5 T$LRPU
+  2b0c8 D$XQ
+  2b0cd L$(U
+  2b112 L$ 9
+  2b159 PQQj
+  2b161 D$(P
+  2b196 PQQj
+  2b19e L$(Q
+  2b1ba PQQj
+  2b1c2 T$(R
+  2b1de PQQj
+  2b43d L$0@
+  2b449 L$0;
+  2b4eb D$0u
+  2b52c 9\$0u
+  2b58c 9|$T
+  2b6ae D$0f
+  2b6e5 T$TR
+  2b733 L$Pt
+  2b739 T$PR
+  2b748 D$TPV
+  2b7fd \$,j
+  2b86c _[^3
+  2b916 _[^3
+  2b9dc Wu	V
+  2bae0 _][3
+  2baf6 SSWQ
+  2bb1f D$0PQ
+  2bb39 D$,P
+  2bb72 T$$RP
+  2bba2 tkSQ
+  2bbe2 _][3
+  2bc05 _][3
+  2bc40 L$,QR
+  2bc6d _][^
+  2bce4 _][3
+  2bdab T$$RP
+  2bddc u	;N
+  2be26 _][3
+  2be49 _][3
+  2be6c _][3
+  2beb5 D$4PQ
+  2bedd _][3
+  2beff _][^
+  2bf6d \$(u
+  2bff0 H;T$(}Ff	
+  2c001 L$$;T$(|
+  2c022 ;T$(}
+  2c02f FBf	DW
+  2c042 \$(;
+  2c057 D$ SP
+  2c0bd _^]3
+  2c25d |$(u
+  2c2d4 H;T$(}B	<
+  2c2e4 L$$;T$(|
+  2c305 ;T$(}
+  2c310 FB	D
+  2c322 |$(;
+  2c337 D$ WP
+  2c39d _^]3
+  2c3fa PVWS
+  2c46a PVWS
+  2c499 SUVW
+  2c507 L$0}
+  2c5d3 (;T$
+  2c5df \$ #
+  2c61b D$0f
+  2c658 \$4;
+  2c6d1 L$0f
+  2c6eb |$4;
+  2c724 .*D$4f
+  2c733 D$ f
+  2c758 |$(;\$
+  2ca18 (;\$
+  2ca83 |$,;
+  2caf9 t )\$0
+  2cb18 |$,;
+  2cb4f ,*D$,
+  2cc19 UVSW
+  2cc89 UVSW
+  2ce9f ^_][
+  2cf42 ^_][
+  2d3cf At(AF
+  2d783 D$ t*
+  2da1e t$ W
+  2da91 _^][
+  2db4b D$<R
+  2dcae |$$W
+  2df5e t$ W
+  2dfd1 _^][
+  2e12a []_^
+  2e168 }'-	
+  2e1f0 f9F2t
+  2e2ba t	_^
+  2e460 f9F2t
+  2e52e t	_^
+  2e606 f9NXuL
+  2e74f f9NXu4
+  2e7ea f9VZt
+  2e83b f9HZ
+  2ebfc ~\_^
+  2ecf7 L$ h,
+  2edf5 |$43
+  2ee06 9t$0ut
+  2ee13 }Y;D$,r
+  2ee46 }&;D$,r
+  2ee83 }*;D$,r
+  2eee7 }Q;D$,r
+  2ef16 }";D$,r
+  2ef90 ;t$ 
+  2efa9 }Q;D$,r
+  2efd8 }";D$,r
+  2f04e ;t$ 
+  2f09b D$@hh
+  2f0c8 ;t$ 
+  2f0de D$<Rhh
+  2f168 |$(QPR
+  2f1e4 D$<Qhh
+  2f200 ;D$$v
+  2f21c +T$$
+  2f263 D$<Qhh
+  2f291 ;t$ 
+  2f2a3 |$ P
+  2f2a8 D$@hh
+  2f329 t$(Q
+  2f332 D$HRP
+  2f3a5 t$DW
+  2f42a |$43
+  2f43f 9t$@uo
+  2f448 }Y;D$(r
+  2f47b }&;D$(r
+  2f4b7 }*;D$(r
+  2f512 }*;D$(r
+  2f569 }Q;D$(r
+  2f598 }";D$(r
+  2f62b }Q;D$(r
+  2f65a }";D$(r
+  2f71d D$Lhx
+  2f764 D$Lhx
+  2f780 ;|$,v
+  2f7a2 +L$,
+  2f81b }.;D$(r
+  2f87c T$,9T$
+  2f8d3 }Y;D$(r
+  2f906 }&;D$(r
+  2f999 }Y;D$(r
+  2f9cc }&;D$(r
+  2fa43 }Y;D$(r
+  2fa76 }&;D$(r
+  2fb13 }Y;D$(r
+  2fb46 }&;D$(r
+  2fbda ;T$,
+  2fbed L$0;|$
+  2fc0e L$,9L$
+  2fc63 L$,9L$
+  2fc71 L$0;|$
+  2fcc5 L$,9L$
+  2fcd3 L$0;|$
+  2fd02 T$,9T$
+  2fd4e L$0;t$
+  2fd68 2;L$
+  2fd7c ;D$(
+  2fdab D$Lhx
+  2fdee D$HRhx
+  2fe08 |$,~
+  2fe70 D$HQhx
+  2fe99 }.;D$(r
+  2fed6 D$HQhx
+  2ff76 L$LR
+  2ff7b V<WPQ
+  2ff9f D$\+
+  30005 D$Lhx
+  30076 D$Lhx
+  300b9 D$HRhx
+  300d4 ;D$,v
+  300f6 +L$,
+  30148 D$Lhx
+  3018b D$HRhx
+  301a5 |$,~
+  30219 t$ R
+  30222 D$4PQ
+  304b6 ^[;|$
+  30520 QSVW
+  30533 f9_Tt 
+  30694 ]_^3
+  306a3 jP]_^
+  306c8 ]_^3
+  306d0 QSUW
+  307b3 P4[Y
+  307be X0[Y
+  307db X0UW
+  30af3 x4_]
+  30b0f Z0UW
+  30c62 	r h
+  30ce5 z4_]
+  30da3 ~\_^
+  30fe0 9}4t8
+  31061 }4_^]
+  31086 l$ V
+  3134d WPQRUV
+  3137c WPQUR
+  313b6 ]_^3
+  3147e ][|	V
+  3159d wYtJ
+  31614 W$QPV
+  316c0 witT
+  31808 tcUh
+  31870 PPh@
+  31885 tQhP
+  31b98 }.;D$0r
+  31bf9 T$<9T$
+  31c53 }Y;D$0r
+  31c86 }&;D$0r
+  31d19 }Y;D$0r
+  31d4c }&;D$0r
+  31dc3 }Y;D$0r
+  31df6 }&;D$0r
+  31e40 \$(t
+  31e93 }Y;D$0r
+  31ec6 }&;D$0r
+  31f56 ;L$<
+  31f8e L$<9L$
+  31fe3 L$<9L$
+  32048 ;L$<t ;
+  32085 ;T$<
+  320e8 2;L$
+  320fc ;D$0
+  3212b D$Lh
+  32172 D$Lh
+  32190 ;|$<v
+  321ba +T$<
+  321cb \$(+
+  321ff D$HQh
+  32228 }.;D$0r
+  32265 D$HQh
+  322cf \$(~"
+  3230e t$4P
+  32313 F<WQR
+  32334 D$\+
+  3238b D$HQh
+  323d0 D$Lh
+  323e9 |$<~
+  32454 t$$}B;t$0r
+  32484 ;t$0s
+  324a4 T$LPW
+  324ae G<QR
+  324e4 9G\]
+  32577 VPQRWU
+  3258d NPPWQ
+  325af _^]3
+  326d4 L$0V
+  32795 L$(3
+  32858 ;t$ 
+  32873 }U;\$,r
+  328a6 }";\$,r
+  3291f ;t$ 
+  3296c D$Dh4
+  3299a D$ ;
+  329b0 D$Dh4
+  329d4 ;D$(v
+  329fa +L$(
+  32a45 t$$R
+  32a4a T$HP
+  32a4f F<QR
+  32ac3 D$@Rh4
+  32af2 D$ ;
+  32b08 D$Dh4
+  32b24 ;D$(v
+  32b4a +L$(
+  32b95 t$$R
+  32b9a T$HP
+  32b9f F<QR
+  32cf0 _^]3
+  32d2b L$ 3
+  32dc5 T$ V
+  32dec L$ WUQ
+  32e5f _^]3
+  32ef3 SUVW
+  32f25 l$$;
+  32f88 EUSW
+  330fc $_^]3
+  33231 O8QW
+  33335 L$ W3
+  3338c t$ IFC
+  33520 RVSP
+  33835 \$0U
+  3383a l$0V
+  33960 T$0;
+  339b7 #D$ +\$,
+  339cf ~df;
+  33a50 \$@}
+  33a85 ~`f;
+  33b1e ;l$(v1
+  33b5b D$$f;
+  33b73 ;|$<
+  33ba8 n9|$<}
+  33bca )|$<
+  33c20 |$8f
+  33c3d D$<f
+  33c83 _^]3
+  33cc4 _^]3
+  33cf2 _^]3
+  33d0e ;L$<
+  33d7f _^]3
+  33dad _^]3
+  33dc5 \$0U
+  33dca l$0V
+  33eb2 L$0;
+  33edd 	D$<;\$
+  33ef6 	D$<
+  33f08 L$ #
+  33f1b +T$,
+  33f9d 	D$<
+  33fb3 	D$<
+  3406e ;l$(v0
+  340ab |$$|@
+  34162 L$8f
+  34178 D$$f
+  341c5 _^]3
+  341f1 _^]3
+  3421f _^]3
+  3427e _^]3
+  342ac _^]3
+  34583 Fh0D
+  3478c L$Lf
+  347a3 )T$P
+  347fb T$,;
+  34830 T$(+
+  3485a ;T$,t
+  34887 ;D$8v-
+  34890 D$H+
+  34907 L$(f
+  34920 ;D$$~0E
+  34957 D$09D$
+  34974 L$0~
+  34a4f L$ f
+  34a5f ^H]f
+  34bcd j7h8
+  34ec3 [_^]
+  34f31 [_^]
+  34f79 [_^]
+  34fe7 ~\UV
+  35045 _^][
+  35100 _^][
+  3516f ~UUV
+  351c6 _^][
+  35279 _^][
+  35349 D$ +
+  353aa _^][Y
+  353d0 SUVW
+  35442 PSUW
+  35450 V(SUW
+  35464 _^]3
+  354c3 K$PWUV
+  3553a C(VUR
+  35556 _^]3
+  358c7 T$ URP
+  35930 D$$+
+  3597c _^][
+  359a0 SUVW
+  35a1a QSUW
+  35a23 _^][
+  35ac5 _^]3
+  35ace L$ QS
+  35b5e ^][Y
+  35bc4 W0QPV
+  35c44 V,QPW
+  35c85 tMhp
+  35da4 G(`\
+  35dad G( Z
+  35dfb G(=`\
+  35e25 G( ]
+  360a6 ugSV3
+  364f1 _^[]
+  3653f NlQP
+  36678 QWWV
+  36697 QWWV
+  3670c QSVW
+  368f3 @ Sh
+  369cf 9^Xt
+  36ad7 9~ t
+  36ae1 WWWWW
+  36b41 ;F u	
+  36b5d 9~Xt	
+  37005 _^[]
+  37409 +t=Ht-Ht
+  3768d VWu)
+  3776a F(Pj
+  37790 ;(r[V
+  37798 PVj0
+  37c3d tL9W
+  37cb6 tU9W
+  37d58 |	j	
+  37d5d M Xf
+  37dcd VW9]
+  37f1c tLVW
+  37f31 >,r/
+  38173 Q$_^]
+  38198 Q(_^]
+  381bd Q,_^]
+  381e2 Q0_^]
+  38207 Q4_^]
+  3822c Q8_^]
+  38251 Q<_^]
+  3825f A(VW
+  38279 Q@_^]
+  3829e QD_^]
+  382ed QP_^]
+  38312 QT_^]
+  38340 QX_^]
+  3834e A(VW
+  38368 Q\_^]
+  383a5 Qd_^]
+  383ca Qh_^]
+  389aa S\_^[]
+  389fa S\_^[]
+  38a91 t(SP
+  38ab4 _^[]
+  38b14 P|^]
+  397d0 kWWWW
+  397e0 u_9}
+  39809 v Wh!
+  39848 tb9}
+  39899 WWWW
+  398bc FD_^[
+  39c9b j h6
+  39d4e @[_^]
+  39e17 0SVW
+  39e28 t39w u&
+  39e53 _ 9w$u
+  39e81 ^<tI
+  39e95 t7j0
+  39f29 F W3
+  39f32 9~Pu
+  39f60 9~Pt
+  39f65 9~Pu	P
+  3a3be Q$_^]
+  3a3fe Q(_^]
+  3a43e Q,_^]
+  3a47e Q0_^]
+  3a4be Q4_^]
+  3a4fe Q8_^]
+  3a53e Q<_^]
+  3a587 Q@_^]
+  3a5c7 QD_^]
+  3a66b QP_^]
+  3a69e QT_^]
+  3a6f7 QX_^]
+  3a73a Q\_^]
+  3a7a2 Qd_^]
+  3a9a3 9VLt	
+  3aa56 9p u
+  3aadb t	9p(u
+  3ab4e Ht;O u
+  3af3b _^[]
+  3b1e4 ;F t
+  3b24e ;G u
+  3b2c0 @t	V
+  3b313 9p u
+  3b35e 9p u
+  3b46d @uZS
+  3b584 btQ-
+  3b729 u=j0^VP
+  3c192 wltB
+  3c25a 97_u
+  3c6e7 WWWWhd
+  3c767 SVWj(3
+  3ca61 QSVW3
+  3cbf3 9FPt
+  3cda3 E S3
+  3cf3d u>9E
+  3cfc6 _^[]
+  3d13b t.9^
+  3d145 ;F r
+  3d17f ;G u
+  3d193 SSj(
+  3d1d1 ;F r
+  3d26b ;N s
+  3d2e0  ~	j Y
+  3d30f  ~	j [
+  3d3dd tB9~
+  3d3e7 ;F r
+  3dd10 Nxjd
+  3df1e 9F t
+  3df2d ^[_]
+  3e125 Pjmh
+  3e147  jmh
+  3e3e3 9VXu
+  3e438 PhP'
+  3e505 u	9Z
+  3e54d _^[]
+  3e5c4 FtW3
+  3e6c4 ukh|*
+  3e798 t'h`*
+  3e82a v|h<S
+  3e87a PPhj
+  3e898 P|_^]
+  3e8bb PPhj
+  3e8ff PPhj
+  3eae8 j _W3
+  3edce ;NPu
+  3f0a5 0WWWWS
+  3f0f5 WWWWS
+  3f107 Ph_^[
+  3f21d F WP
+  3f2c8 ;CTu
+  3f2e4 @_[^]
+  3f483 WtrHHt
+  3f4b5 tA9wht<
+  3f4c6 9p t-S
+  3f509 9p$ty
+  3f516 ro=	
+  3f5f4 VFVW
+  3f772 _^[]
+  3fcbc _@^]
+  3fd03 Rd^]
+  3fd45 @t	V
+  400ef ~';~
+  40121 _^[]
+  40251 >_^]
+  402ce QQSV
+  4032d YYPj
+  4043d ~;;{
+  404ee YYPS
+  408ce u*h8C
+  40906 _^[]
+  40daf sWRW
+  40db9 <GYY
+  40f34 ^(_^[
+  417d4 @ QP
+  41961 _^[]
+  419ac _^[]
+  41a9f t&VW
+  41d7e DQj@
+  41dc1 @_^]
+  41ea5 @QPQV
+  41ee5 @^[_
+  41f26 Qj\P
+  420ca uG9~
+  42161 F(Wt
+  421ba V,RW
+  421d4 QQSV
+  422a6 +F(_^[;E
+  422da F(@@;F,v
+  4231e ;F,v
+  4252e F(;^ r
+  4253b F(;F0u
+  42551 ^(_^[]
+  42835 _^[]
+  42ace Pj8hh0
+  42af0  j8hh0
+  42e02 u/9F
+  42ea9 u@Vj
+  42f84 QSVW
+  42fa9 >%uK
+  42fc0 Ar5f
+  42fc6 Zw/f
+  43038 Ar_f
+  4303e ZwYf
+  43060 j?Xf
+  4309d FFCC
+  4316e PWVWWW
+  43191 WVWWW
+  431c5 QQV3
+  43455 _^[]
+  434d5 _^[]
+  436fd _^[]
+  4371e ~~;w
+  43797 _^[]
+  4385b _^[]
+  43950 tj9~8u@j
+  43995 ^49}
+  439bc 9~8ucj
+  439f1 F89x
+  43b1b F4_^[]
+  43d8f N8SW
+  43def [_^]
+  440ce _^[]
+  44139 _^[]
+  4423d _^[]
+  44328 _^[]
+  4445f 0WWWWW
+  444b5 X_^]
+  444c8 tG9}
+  444d8 0WWWWW
+  44676 PPPPP
+  44791 t	VP
+  44826 SSSSS
+  44856 SSSSS
+  44902 HH_^[
+  44945 VVVVV
+  449aa VVVVV
+  449ed SSSSS
+  44a55 @PVh	
+  44a70 8"uk
+  44a7f WVh	
+  44aa6 8"u5
+  44ad2 SSSSS
+  44ae2 _^[]
+  44afc VVVVV
+  44c04 VVVVV
+  44c3b VVVVV
+  44c73 Ar	f
+  44c88 Ar	f
+  44c93  CCGG
+  44c9e t8f;
+  44cbd QCPC
+  44cfa W95\N
+  44d0f VVVVV
+  44d36 Ar	f
+  44d4b Ar	f
+  44d56  GGBB
+  44dc2 AAf9
+  44e27 _VVVVV
+  44e47 YY;E
+  44e63 f93t
+  44e7d @@f90u
+  44e97 SWQR
+  44fbd YY[t
+  44ff7 SSSSS
+  45086 PPPPPPPP
+  450cf SVW3
+  450f0 to9}
+  45101 t^9}
+  45108 9} uT
+  4510f 9} tM9}$uC9}(uC3
+  45123 f9>t
+  45128 HFF;
+  45131 >:u8;
+  4515c 9}(u
+  451f8 9E vNPQ
+  4521e 9u(v(VS
+  45246 9u wx3
+  45276 9} v
+  45287 9}(v
+  4529c ^WWWWW
+  45307 0SSSSS
+  45349 _^[]
+  4536f 0SSSSS
+  453bd _^[]
+  453ca SVW3
+  453e3 0WWWWW
+  453f3 _^[]
+  45408 f99t
+  4540d AAKu
+  4541c AAFFf;
+  45444 QSVW
+  45725 u19=@F
+  457c4 @_^]
+  45841 u WPS
+  4586a u&WVS
+  45915 WWWWW
+  4592a j0WV
+  45a58 PWWW
+  45b2e V$9}
+  45d0f 9^$u
+  45d46 SSSSS
+  45d55 _^[]
+  45dcc wIVSP
+  45f04 FVSj
+  4638f VVVVV
+  463c0 @uwW
+  46429 VVVVV
+  464c9 VVVVV
+  464fa @uwS
+  46563 VVVVV
+  467b6 SSSSS
+  467f1 tGHt.Ht&
+  4680a ^SSSSS
+  46898 ;t0;
+  46ebc VVVVV
+  46f0f t+9u
+  4705c WWWWW
+  47083 WWWWW
+  470a9 WWWWW
+  470f3 WWWWW
+  4714f WWWWW
+  47171 WWWWW
+  47198 WWWWW
+  471be WWWWW
+  4724f slj1X+
+  47275 WWWWW
+  4729c WWWWW
+  472c8 j1X+
+  472ec WWWWW
+  47313 WWWWW
+  47350 WWWWW
+  47377 WWWWW
+  473aa WWWWW
+  473d1 WWWWW
+  473fd WWWWW
+  47424 WWWWW
+  4744a WWWWW
+  4748f WWWWW
+  474b6 WWWWW
+  474dc WWWWW
+  4753d WWWWW
+  4756c WWWWW
+  47593 WWWWW
+  475b9 WWWWW
+  475e0 WWWWW
+  47606 WWWWW
+  47770 tR:Q
+  4777c t<:Q
+  47788 t&:Q
+  4798a |!=2
+  47c92 WWWWW
+  47cba [_^]
+  483d9 <$Xf
+  485ab <$tL
+  48772 QQSVWd
+  489a5 QSVW
+  48bfc Y__^[
+  48c46 SVW3
+  48c5f 0WWWWW
+  48c6f _^[]
+  48c8a AAFFf;
+  48cca _^[]
+  48ce3 0WWWWW
+  48d1d @@BBf;
+  48d24 t&Ku
+  48d31 @@BBf;
+  48d95 @AA;E
+  48e7b Y__^[
+  48f73 9csm
+  48f81 t h0
+  49030 BBFF
+  4908a Sj Z
+  49094 0;1t|
+  4aa26 SSSSS
+  4aa39 _^[]
+  4aa65 WWWWW
+  4aaec SVWf
+  4ab36 SVWt*
+  4ac15 WWWWW
+  4ad30 WVS3
+  4adf1 ^SSSSS
+  4ae15 ^SSSSS
+  4ae5e j-Xf
+  4ae8e AA@3
+  4aec0 IGG;
+  4b128 t&:a
+  4b9f8 VVVVV
+  4ba3c PPPPP
+  4ba53 <v8V
+  4ba7f VVVVV
+  4baa3 VVVVV
+  4bac8 VVVVV
+  4bc5e QWVP
+  4bc6e SSSSS
+  4bcc9 ,0GG
+  4bd1f uWS3
+  4c207 ueSj
+  4c714 @_^[
+  4c743  VW}
+  4c8a1 j?^;
+  4cb42 Y_^[]
+  4cbd2 _^[]
+  4cc81 Wj6Y
+  4cced Fpt"
+  4ce8a SSSSS
+  4ce9a ^_[]
+  4cecb <.u4
+  4ceee SSSSS
+  4cf35 PVj@
+  4cf4b _trP
+  4cf6b ,uRP
+  4cf87 PPPPP
+  4cfc3 _^[]
+  4cfe7 SSSSS
+  4cffb PhHB
+  4d01d PhDB
+  4d0b2 PPPPP
+  4d1ac ^H_[
+  4d232 >CuW
+  4d23a uQhTB
+  4d258 VVVVV
+  4d342 @PVW
+  4d35a VVVVV
+  4d3bd VVVVV
+  4d4f1 PPPPP
+  4d7d7 ChLB
+  4d819 VVVVV
+  4d87a vSSSh
+  4d909 VWw$
+  4da17 SSSSS
+  4dafd Ph`N
+  4dd3d WWWW
+  4e4a2 j0Xf
+  4e5aa RPSW
+  4e5f8 90tN
+  4e678 j Xf
+  4e6f0 WSj0
+  4e80c PPPPP
+  4e981 PPPPP
+  4e9b4 VVVV
+  4f0f1 j0Xf
+  4f1f9 RPSW
+  4f247 90tN
+  4f2c7 j Xf
+  4f33f WSj0
+  4f957 0A@@Ju
+  4fc65 t	AA
+  4fd9d PPPPP
+  4fdc8 @u^V
+  4fe6b , <Xw
+  4fee9 t%HHt
+  50128 HHtXHHt
+  50218 HHty+
+  50625 RPSW
+  50670 90tV
+  50685 >If90t
+  50775 WSj0
+  50821 WSj 
+  508d2 SSSSS
+  50902 SSSSS
+  50982 HH_^[
+  5099b SSSSS
+  509d9 VhP,
+  509fd SSSSS
+  50abc u,9E
+  50b0e u,9E
+  50b79 jThh
+  50b9b j@j ^V
+  50c2a [j@j 
+  50c86 9=xT
+  50e7f >=Yt1j
+  50e92 tNVSP
+  50ea5 PPPPP
+  50edd Y[_^
+  50fd3 >"u&
+  5101f < tK<	tG
+  511bd @@f9
+  511c4 @@f9
+  511d1 SSS+
+  511d9 @PWSS
+  511f6 t!SS
+  512f6 S99t
+  51575 VW|[;
+  515e9 _^[]
+  51648 VVVVV
+  51835 j@j 
+  519d5 jd[j
+  51a7d PPPPP
+  51a9a PPPPP
+  51ab7 PPPPP
+  51b5a _^[]
+  51b73 0SSSSS
+  51dc2 oV f
+  51dc7 o^0f
+  51ddf of@f
+  51de4 onPf
+  51de9 ov`f
+  51dee o~pf
+  51f48 uNSW
+  51fe5 VVVVV
+  520c8 PPPPP
+  520f3 @u^V
+  5222a t$HHt
+  5246b HHtYHHt
+  5255c HHty+
+  52964 RPSW
+  529af 90tW
+  52ab5 WSj0
+  52b61 WSj 
+  52bc6 VVVV
+  52ce9 ~,WPV
+  52da7 98t^
+  52db1 tVPV
+  52dd0 t/9U
+  52ef2 VVVVV
+  52f5d VVVVV
+  53470 VVhU
+  53627 WWWWW
+  53792 WWWWW
+  537d3 WWWWW
+  5385a SVW3
+  53a46 ;5xT
+  53a5a SSSSS
+  53b12 SSSSS
+  53b89 tl9]
+  53bb2 tC9]
+  53db1 Ht$C
+  53e9d CC@@
+  53f06 Ht(f
+  53f81 CC+]
+  54019 VVVVV
+  541b2 WWWWW
+  542f4 WWWWW
+  54421 _^[u
+  54451 VVVVV
+  5464d _VVVVV
+  54717 SSSSS
+  54734 80t.
+  547d6 SSSSS
+  548c2 ^WWWWW
+  54b7c SQRP
+  54ba2 jdRP
+  54c28 PPPPP
+  54cd1 Wj0V
+  54d30 SSSSS
+  54deb SSSSS
+  54e4c |-;E
+  54f8e VVVVV
+  5502b VVVVV
+  550c2 SSSSS
+  551f8 j h8
+  5526a t+Ht
+  5527c PPPPP
+  55549 0WWWWW
+  55575 ^f98t
+  55632 VVVVV
+  556e0 tqJtE
+  557ae tNIt?It0It 
+  55914 QQSV
+  56baa u=9U
+  56bec uB9U
+  56c35 u&9U
+  56c62 uY9U
+  575d2 @_^]
+  575e3 =MOC
+  575ea =csm
+  57704 8csm
+  5775a 9csm
+  577f8 ~SSV
+  57974 ~@;H
+  579ed >csm
+  57b2e taSV
+  57b4f YYPV
+  57b66 t)SV
+  57bf7 Hu4j
+  57cf1 >MOC
+  57d49 s[S;7|G;w
+  57e66 9>u&
+  57ef5 YYh@
+  58198 tR99u2
+  581a2 r,9Y
+  581ee @_^[]
+  582eb URPQQhl
+  58316 L$,3
+  583ce UVWS
+  583e0 [_^]
+  58401 SVWj
+  58413 _^[]
+  584af _^[]
+  58543 Y_^[
+  58575 Y_^[
+  5866b v	N+D$
+  586c4 WWWWW
+  58748 uaVj
+  5875d uL9=
+  587c7 VVVVV
+  58800 VVVVV
+  58839 VVVVV
+  588a9 j,h8
+  588ea SSSSS
+  58905 SSSSS
+  58920 SSSSS
+  58969 t!PV
+  589c8 SSSSS
+  58a5a PSj?
+  58a92 PSj?
+  58b12 SSSSS
+  58b5f >:u8FV
+  58bc1 SSSSS
+  58c6a jd_Fj
+  58d92 PPPPP
+  58e02 VVVVV
+  58e60 Pf95
+  58e86 PVVRV
+  58eb9 Pf95<P
+  58f22 VVVVVQRSSj
+  58f36 VVVVV
+  59344 u,VVWV
+  59385 u#9u
+  5940c t VV9u
+  594ee Pj1Q3
+  59580 F Pj*
+  59598 F$Pj+
+  595ad F(Pj,
+  595c2 F,Pj-
+  595d7 F0Pj.
+  595ef F4Pj/
+  59619 F8PjD
+  5962e F<PjE
+  59646 F@PjF
+  5965b FDPjG
+  59670 FHPjH
+  59685 FLPjI
+  5969d FPPjJ
+  596b2 FTPjK
+  596c7 FXPjL
+  596dc F\PjM
+  596f4 F`PjN
+  59709 FdPjO
+  5971e FhPj8
+  59733 FlPj9
+  5974b FpPj:
+  59760 FtPj;
+  59775 FxPj<
+  5978a F|Pj=
+  59ae7 _^[]
+  59be3 {>Vj
+  59d75 v$;5(
+  59e86 C PjPV
+  59e9a C$PjQV
+  59eae C(Pj
+  59ec5 C)Pj
+  59ed9 C*PjTV
+  59eed C+PjUV
+  59f01 C,PjVV
+  59f18 C-PjWV
+  59f2c C.PjRV
+  59f40 C/PjSV
+  5a15a ~-8]
+  5a182 @@8X
+  5a1cb QW@Ph
+  5a1f9 W@Ph
+  5a24c ~S8]
+  5a493 |FVW
+  5a5b8 ,aB<
+  5a88a u49^
+  5a941 u	9F
+  5aabb Vj@h(
+  5abde PPPPP
+  5abed j@Sh
+  5abfc t,j@
+  5ac01 C@Ph
+  5ac2c _^[]
+  5acbe 9] SS
+  5ae36 PPPPPPPP
+  5aee9 VVVVV
+  5b139 ~%9M
+  5b14c QVj	
+  5b169 r 8^
+  5b255 u8SS3
+  5b2d8 9] u
+  5b2ed 9]$SS
+  5b3a4 t)9]
+  5b434 t"SS9]
+  5b483 9] u
+  5b651 Af#E
+  5b6ee ^SSSSS
+  5b76a j"^SSSSS
+  5b7b8 QSWVj
+  5b853 SSSSS
+  5b8a9 _^[]
+  5b945 WWWWW
+  5ba0a <Xt	
+  5bada u+9u
+  5bb8c WWWWW
+  5bbe5 _^[]
+  5bc15 WWWWW
+  5bca6 SSSSS
+  5bfaa SSSSW
+  5c052 SSSSW
+  5c0ee 0SSSSS
+  5c17a @PWV
+  5c188 _^[]
+  5c2b4 PPPPP
+  5c2e0 WVU3
+  5c386 v	N+D$
+  5c41f _VVVVV
+  5c490 SVW3
+  5c632 	X 9} 
+  5c6ec t/Ht
+  5c74b 9] t
+  5c75c _^[]
+  5cd99 @tH9
+  5d645 D$.%
+  5d862 D$ %
+  5d8fd D$.%
+  5db1d D$ %
+  5dbc6 tRHtCHt4Ht%HtFHHt
+  5dced HYYt
+  5dd73 SVWUj
+  5dd88 ]_^[
+  5de14 ;t$,v-
+  5de99 UQPXY]Y[
+  5dedb 95xF
+  5df17 <8=u
+  5e055 SSSSS
+  5e08b SSSSS
+  5e112 95\N
+  5e118 u09u
+  5e124 VVVVV
+  5e167 VW9]
+  5e187 SSSSS
+  5e1c6 SSSSS
+  5e256 95\N
+  5e25c u99u
+  5e268 VVVVV
+  5e2c3 ^SSSSS
+  5e2e7 ^SSSSS
+  5e3cc 0SSSSS
+  5e659 WWWWV
+  5e66b t<Vj
+  5e67c t+WWVPV
+  5e9d6 r"9U
+  5ef1a r"9U
+  5f393 9]$u
+  5f39d SSSSS
+  5f45d <+t(<-t$:
+  5f571 +t HHt
+  5fb69 VVVVV
+  5fb95 VVVVV
+  5fcf3 u	9p
+  5ff90 u	9E
+  602e7 K<5}
+  602f2 ;9u	
+  602f8 0K;]
+  6060b 95tT
+  607e3 SSSSS
+  60820 SSSSS
+  608b6 QQSV3
+  608d2 VVVVj
+  608f3 tCVV
+  60bb2 SVW3
+  60db8 t{~Bj
+  60e02 t1SW
+  60f89 SSSSS
+  60fc6 SSSSS
+  6110f SSSSS
+  61130 tSj=V
+  6116d u`9]
+  611eb Y|R9
+  61226 ?sjj
+  612a3 @Y@P
+  612b2 t\VV
+  612bb @Y@PW
+  612cc SSSSS
+  6137d SSSSS
+  61390 _^[]
+  613b7 SSSSS
+  614f4 ^_[3
+  6190c uXj4
+  61b1e SVWj>3
+  61c2b _^[]
+  61c86 Y~-3
+  61d16 Y~(3
+  61d2b YPWj	
+  61e24 PQVj
+  6212c QRPh
+  622e9 u|9^
+  622ee t,9^
+  6230a ;x4u
+  623d6 SSSSS
+  62411 tGHt.Ht&
+  6242a ^SSSSS
+  624b8 ;t0;
+  62adb VVVVV
+  62b2e t+9u
+  65b90 vids
+  65b9f qYUY2
+  65baf qMJPG
+  65d0f VTIFFOpen
+  65d1c TIFFOpenW
+  65d28 _TIFFVSetField
+  65d38 TIFFAdvanceDirectory
+  65d50 TIFFUnlinkDirectory
+  65d64 TIFFWriteScanline
+  65d78 TIFFWriteEncodedStrip
+  65d90 TIFFWriteRawStrip
+  65da4 TIFFWriteEncodedTile
+  65dbc TIFFWriteRawTile
+  65dd0 TIFFWriteBufferSetup
+  65de8 TIFFAppendToStrip
+  65dfc TIFFClientOpen
+  65e3f C_TIFFMergeFields
+  65e54 for fields array
+  65e68 TIFFMergeFieldInfo
+  65e7c for fields array
+  65e90 TIFFFillStripPartial
+  65ea8 TIFFReadEncodedStrip
+  65ec0 TIFFReadRawStrip
+  65ed4 TIFFFillStrip
+  65ee4 TIFFReadEncodedTile
+  65ef8 TIFFReadRawTile
+  65f08 TIFFFillTile
+  65f18 TIFFReadBufferSetup
+  65f2c TIFFReadDirectory
+  65f40 TIFFReadDirectoryCheckOrder
+  65f5c TIFFReadCustomDirectory
+  65f74 EstimateStripByteCounts
+  65f8c MissingRequired
+  65f9c TIFFFetchDirectory
+  65fb0 TIFFFetchNormalTag
+  65fc4 TIFFFetchStripThing
+  65fd8 TIFFFetchSubjectDistance
+  66130  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+  66210 TIFFComputeStrip
+  66224 TIFFVStripSize64
+  66238 TIFFVStripSize
+  66248 TIFFRawStripSize64
+  6625c TIFFRawStripSize
+  66270 TIFFStripSize
+  66280 TIFFScanlineSize64
+  66294 TIFFScanlineSize
+  662a8 TIFFRasterScanlineSize64
+  662c4 TIFFRasterScanlineSize
+  662dc TIFFTileRowSize
+  662ec TIFFVTileSize64
+  662fc TIFFVTileSize
+  6630c TIFFTileSize
+  6631c TIFFRewriteDirectory
+  66334 TIFFWriteDirectorySec
+  6634c TIFFWriteDirectoryTagSampleformatArray
+  66374 TIFFWriteDirectoryTagShortPerSample
+  66398 TIFFWriteDirectoryTagLongLong8Array
+  663bc TIFFWriteDirectoryTagIfdIfd8Array
+  663e0 TIFFWriteDirectoryTagColormap
+  66400 TIFFWriteDirectoryTagTransferfunction
+  66428 TIFFWriteDirectoryTagSubifd
+  66444 TIFFWriteDirectoryTagCheckedRationalArray
+  66470 TIFFWriteDirectoryTagCheckedSrationalArray
+  6649c TIFFWriteDirectoryTagData
+  664b8 TIFFLinkDirectory
+  664cc TIFFResetField
+  66500 LogL16Decode
+  66510 LogLuvDecode24
+  66520 LogLuvDecode32
+  66530 LogL16InitState
+  66540 LogLuvInitState
+  66550 LogLuvSetupDecode
+  66564 LogLuvSetupEncode
+  66578 LogLuvVSetField
+  665d0 TIFFInitSGILog
+  665e4 B.F@
+  665ec B.f?
+  66c68 Fax3Decode1D
+  66c78 Fax3Decode2D
+  66c94 Fax3SetupState
+  66f04 Fax3Encode
+  6700c InitCCITTFax3
+  6701c Fax4Decode
+  67028 Fax4Encode
+  67034 Fax3DecodeRLE
+  6704f @NeXTDecode
+  6708c ThunderSetupDecode
+  670a0 ThunderDecode
+  670b0 ThunderDecodeRow
+  670c4 PackBitsDecode
+  670d4 LZWSetupDecode
+  670e4 LZWPreDecode
+  670f4 LZWDecode
+  67100 LZWDecodeCompat
+  67110 LZWSetupEncode
+  67120 TIFFInitLZW
+  6712c DumpModeDecode
+  7f540 PredictorSetup
+  7f550 PredictorEncodeTile
+  7f58c CDialog
+  7f808 COleException
+  7f850 CInvalidArgException
+  7f868 CNotSupportedException
+  7f880 CMemoryException
+  7f894 CSimpleException
+  7f8a8 CException
+  7f9b0 CEdit
+  7f9b8 CComboBox
+  7f9c4 CButton
+  7f9cc CStatic
+  7ffc0 CWnd
+  800c0 GetMonitorInfoA
+  800d0 GetMonitorInfoW
+  800e0 EnumDisplayDevicesW
+  800f4 EnumDisplayMonitors
+  80108 MonitorFromPoint
+  8011c MonitorFromRect
+  8012c MonitorFromWindow
+  80140 GetSystemMetrics
+  80164 DISPLAY
+  80554 InitCommonControls
+  80568 InitCommonControlsEx
+  80580 InitNetworkAddressControl
+  8068b FHtmlHelpW
+  80698 hhctrl.ocx
+  80a9c CCmdTarget
+  80ba0 DeactivateActCtx
+  80bb4 ActivateActCtx
+  80bc4 ReleaseActCtx
+  80bd4 CreateActCtxW
+  80c90 CMenu
+  80d34 CWinApp
+  81060 FindActCtxSectionStringW
+  81098 GetSystemDefaultUILanguage
+  810b4 GetUserDefaultUILanguage
+  8122c CWinThread
+  81310 CObject
+  813e0 NotifyWinEvent
+  81408 CGdiObject
+  81414 CPaintDC
+  81424 CUserException
+  81434 CResourceException
+  8161c CArchiveException
+  816d4 CMapPtrToPtr
+  81728 CByteArray
+  81cd8 CObArray
+  81cfc CPtrArray
+  81d68 Unknown exception
+  81d90 Visual C++ CRT: Not enough memory to complete call to strerror.
+  820c0 CorExitProcess
+  820e8 HeapQueryInformation
+  82108 EncodePointer
+  82134 DecodePointer
+  82144 FlsFree
+  8214c FlsSetValue
+  82158 FlsGetValue
+  82164 FlsAlloc
+  82170 runtime error 
+  82184 TLOSS error
+  82194 SING error
+  821a4 DOMAIN error
+  821b8 R6034
+  821bf An application has made an attempt to load the C runtime library incorrectly.
+  8220d Please contact the application's support team for more information.
+  82258 R6033
+  8225f - Attempt to use MSIL code from this assembly during native code initialization
+  822af This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
+  82350 R6032
+  82357 - not enough space for locale information
+  82388 R6031
+  8238f - Attempt to initialize the CRT more than once.
+  823bf This indicates a bug in your application.
+  823ec R6030
+  823f3 - CRT not initialized
+  8240c R6028
+  82413 - unable to initialize heap
+  82434 R6027
+  8243b - not enough space for lowio initialization
+  8246c R6026
+  82473 - not enough space for stdio initialization
+  824a4 R6025
+  824ab - pure virtual function call
+  824cc R6024
+  824d3 - not enough space for _onexit/atexit table
+  82504 R6019
+  8250b - unable to open console device
+  82530 R6018
+  82537 - unexpected heap error
+  82554 R6017
+  8255b - unexpected multithread lock error
+  82584 R6016
+  8258b - not enough space for thread data
+  825b2 This application has requested the Runtime to terminate it in an unusual way.
+  82600 Please contact the application's support team for more information.
+  82648 R6009
+  8264f - not enough space for environment
+  82674 R6008
+  8267b - not enough space for arguments
+  826a0 R6002
+  826a7 - floating point support not loaded
+  826d0 Microsoft Visual C++ Runtime Library
+  82700 <program name unknown>
+  82718 Runtime Error!
+  82728 Program: 
+  82734 LC_TIME
+  8273c LC_NUMERIC
+  82748 LC_MONETARY
+  82754 LC_CTYPE
+  82760 LC_COLLATE
+  8276c LC_ALL
+  827df  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+  8286c (null)
+  82899 ( 8PX
+  828a1 700WP
+  828b1 `h````
+  828b9 xpxxxx
+  82950 Illegal byte sequence
+  82968 Directory not empty
+  8297c Function not implemented
+  82998 No locks available
+  829ac Filename too long
+  829c0 Resource deadlock avoided
+  829dc Result too large
+  829f0 Domain error
+  82a00 Broken pipe
+  82a0c Too many links
+  82a1c Read-only file system
+  82a34 Invalid seek
+  82a44 No space left on device
+  82a5c File too large
+  82a6c Inappropriate I/O control operation
+  82a90 Too many open files
+  82aa4 Too many open files in system
+  82ac4 Invalid argument
+  82ad8 Is a directory
+  82ae8 Not a directory
+  82af8 No such device
+  82b08 Improper link
+  82b18 File exists
+  82b24 Resource device
+  82b34 Unknown error
+  82b44 Bad address
+  82b50 Permission denied
+  82b64 Not enough space
+  82b78 Resource temporarily unavailable
+  82b9c No child processes
+  82bb0 Bad file descriptor
+  82bc4 Exec format error
+  82bd8 Arg list too long
+  82bec No such device or address
+  82c08 Input/output error
+  82c1c Interrupted function call
+  82c38 No such process
+  82c48 No such file or directory
+  82c64 Operation not permitted
+  82c7c No error
+  82cad ('8PW
+  82cb6 700PP
+  82cc8 `h`hhh
+  82cd1 xppwpp
+  82ce4 e+000
+  82cfe GAIsProcessorFeaturePresent
+  82d1c KERNEL32
+  82d28 GetProcessWindowStation
+  82d40 GetUserObjectInformationW
+  82d5c GetLastActivePopup
+  82d70 GetActiveWindow
+  82d80 MessageBoxW
+  82e1c modf
+  82e24 floor
+  82e2c ceil
+  82e34 atan
+  82e3c exp10
+  82e44 acos
+  82e4c asin
+  82e58 log10
+  83327 ?X&eB
+  83357 ?Ltm
+  83372 tLVv
+  83387 ?h6_~
+  833cc 37.=
+  83407 ?7Tf(
+  834ab =\uI=
+  834b9 g:"(
+  834cc $O1=
+  8352c uXO=
+  8353c 1w<=
+  83542 >'eH
+  835cc pnJ=
+  83631 Ht=c
+  839e9 ]vQ<)8
+  83a42 z1}B
+  83a6b X4I+
+  83eb3 |)P!?Ua0
+  83ebc 		!=
+  83ec4 +34?
+  83ed6 ??7;
+  83ef4 MkK?
+  83f24 R_V?
+  83f44 9&\?
+  83f5a Eb2]A=
+  83f6c f#I=
+  83f75 hb?O2
+  83f7c H`3=
+  83f86 c?e2
+  83f95 Le?2
+  83fb5 0h?[
+  83fbb 2ieO=
+  83ffb |W8A=
+  84015 np?z 
+  84024 )(q?
+  84049 }~:f
+  84066 t?,&
+  84086 u?^p?o4
+  84094 !9v?
+  840ac GYM=
+  840c4 Pex?0
+  84104 6K{?
+  8410c E	M=
+  8412c X-F=
+  84135 w}?0
+  84144 y1~?|"
+  8419b V%A+=
+  8423c 4';=
+  8430b q	! 
+  843d3 #D5p
+  84473 La8i
+  844b3 {4Wf
+  845c3 Ai0T
+  845e3 @VNQ
+  84618 p4"%
+  84f2c P'E=
+  8502c ls1=
+  85067 ?PiB
+  8506c {^C=
+  8519c n{;=
+  851dc 3<L=
+  85247 ?|I7Z#
+  8525c aDJ=
+  8526a >,'1D=
+  8527c +NB=
+  852d7 ?g)([|X>=
+  85327 ?|[{
+  8532c ~*L=
+  8535c u!K=
+  853d7 ?IT$7
+  85464 -8 ?
+  85474 .h ?
+  854b4 2 !?
+  854c4 4P!?
+  8550a !y##
+  85514 98"?
+  85524 :h"?bC
+  85564 ? #?
+  85574 @H#?43
+  85584 Ax#?uN}*
+  8559a r7Yr7=
+  855ab .K="=
+  855c4 F0$?3=1
+  855d4 H`$?h|
+  85616 %?uY
+  85624 NH%?
+  85634 Px%?
+  85646 %?\9
+  85666 &?~YK|
+  85673 sU0&?W
+  85684 VX&?
+  85778 4g%6
+  8580a :]=O>
+  85818 #w_j
+  8582b (+E 
+  8583a V~|_
+  85998 !|.4
+  859b8 G"jm
+  85bf8 6(`J
+  85c4b k:UG
+  85d6b UY =
+  85deb Bfe9
+  85e7a CqTR;
+  85ee9 AiFC.
+  85f67 ?5a1
+  85fef <{Q}<
+  86019 hI{L[
+  8606f <8bunz8
+  860df <V/>
+  86127 ?(FN\
+  861ef <'*6
+  86207 ?3xj
+  8626f <)TH
+  8628d K<<H!
+  86359 m1WY$
+  86427 ?#%X.y
+  8647c F||<##
+  8648d $x<e
+  864af <]%>
+  8653a T~OXu
+  86547 ?.)T
+  865d9 zyC7
+  866a2 k7+%
+  866af <@En[vP
+  8689a fUUU
+  86931 ?RbSQ
+  86937 <zQ}<
+  86950 _/:>
+  86977 <8bunz8
+  86a15 cC<-
+  86a36 v<'*6
+  86a77 <)TH
+  86aa7 <$"U
+  86b06 e<bN
+  86b46 {<6w
+  86b97 <\%>
+  86c13 l,kg<i
+  86c87 <'Za
+  86c97 <@En[vP
+  86df9 UUUUU
+  87287 ?Dj0Q:W$=
+  8729b Lyc>=
+  872ab ?C;0=
+  87309 5M[g
+  873ac M_8=
+  873dc /r(=
+  8744b ?4j<=
+  874cb Nl,"=
+  8751c Xg+=
+  87537 ?{fHn
+  8754a 5s3R6=
+  875d7 ?#60
+  87640 bad exception
+  87650 SunMonTueWedThuFriSat
+  87668 JanFebMarAprMayJunJulAugSepOctNovDec
+  87694  Complete Object Locator'
+  876b0  Class Hierarchy Descriptor'
+  876d0  Base Class Array'
+  876e4  Base Class Descriptor at (
+  87700  Type Descriptor'
+  87714 `local static thread guard'
+  87730 `managed vector copy constructor iterator'
+  8775c `vector vbase copy constructor iterator'
+  87788 `vector copy constructor iterator'
+  877ac `dynamic atexit destructor for '
+  877d0 `dynamic initializer for '
+  877ec `eh vector vbase copy constructor iterator'
+  87818 `eh vector copy constructor iterator'
+  87840 `managed vector destructor iterator'
+  87868 `managed vector constructor iterator'
+  87890 `placement delete[] closure'
+  878b0 `placement delete closure'
+  878cc `omni callsig'
+  878dc  delete[]
+  878e8  new[]
+  878f0 `local vftable constructor closure'
+  87914 `local vftable'
+  87924 `RTTI
+  87930 `udt returning'
+  87940 `copy constructor closure'
+  8795c `eh vector vbase constructor iterator'
+  87984 `eh vector destructor iterator'
+  879a4 `eh vector constructor iterator'
+  879c8 `virtual displacement map'
+  879e4 `vector vbase constructor iterator'
+  87a08 `vector destructor iterator'
+  87a28 `vector constructor iterator'
+  87a48 `scalar deleting destructor'
+  87a68 `default constructor closure'
+  87a88 `vector deleting destructor'
+  87aa8 `vbase destructor'
+  87abc `string'
+  87ac8 `local static guard'
+  87ae0 `typeof'
+  87aec `vcall'
+  87af4 `vbtable'
+  87b00 `vftable'
+  87b88 operator
+  87bac  delete
+  87bb4  new
+  87bbc __unaligned
+  87bc8 __restrict
+  87bd4 __ptr64
+  87bdc __clrcall
+  87be8 __fastcall
+  87bf4 __thiscall
+  87c00 __stdcall
+  87c0c __pascal
+  87c18 __cdecl
+  87c20 __based(
+  87db0 GetUserObjectInformationA
+  87dcc MessageBoxA
+  87dd8 USER32.DLL
+  88390  !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+  88510  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+  885f0 HH:mm:ss
+  885fc dddd, MMMM dd, yyyy
+  88610 MM/dd/yy
+  88624 December
+  88630 November
+  8863c October
+  88644 September
+  88650 August
+  88658 July
+  88660 June
+  88668 April
+  88670 March
+  88678 February
+  88684 January
+  886bc Saturday
+  886c8 Friday
+  886d0 Thursday
+  886dc Wednesday
+  886e8 Tuesday
+  886f0 Monday
+  886f8 Sunday
+  8871c united-states
+  8872c united-kingdom
+  8873c trinidad & tobago
+  88750 south-korea
+  8875c south-africa
+  8876c south korea
+  88778 south africa
+  88788 slovak
+  88790 puerto-rico
+  8879c pr-china
+  887a8 pr china
+  887b8 new-zealand
+  887c4 hong-kong
+  887d0 holland
+  887d8 great britain
+  887e8 england
+  887f0 czech
+  887f8 china
+  88800 britain
+  88808 america
+  8881c swiss
+  88824 swedish-finland
+  88834 spanish-venezuela
+  88848 spanish-uruguay
+  88858 spanish-puerto rico
+  8886c spanish-peru
+  8887c spanish-paraguay
+  88890 spanish-panama
+  888a0 spanish-nicaragua
+  888b4 spanish-modern
+  888c4 spanish-mexican
+  888d4 spanish-honduras
+  888e8 spanish-guatemala
+  888fc spanish-el salvador
+  88910 spanish-ecuador
+  88920 spanish-dominican republic
+  8893c spanish-costa rica
+  88950 spanish-colombia
+  88964 spanish-chile
+  88974 spanish-bolivia
+  88984 spanish-argentina
+  88998 portuguese-brazilian
+  889b0 norwegian-nynorsk
+  889c4 norwegian-bokmal
+  889d8 norwegian
+  889e4 italian-swiss
+  889f4 irish-english
+  88a04 german-swiss
+  88a14 german-luxembourg
+  88a28 german-lichtenstein
+  88a3c german-austrian
+  88a4c french-swiss
+  88a5c french-luxembourg
+  88a70 french-canadian
+  88a80 french-belgian
+  88a90 english-usa
+  88a9c english-us
+  88aa8 english-uk
+  88ab4 english-trinidad y tobago
+  88ad0 english-south africa
+  88ae8 english-nz
+  88af4 english-jamaica
+  88b04 english-ire
+  88b10 english-caribbean
+  88b24 english-can
+  88b30 english-belize
+  88b40 english-aus
+  88b4c english-american
+  88b60 dutch-belgian
+  88b70 chinese-traditional
+  88b84 chinese-singapore
+  88b98 chinese-simplified
+  88bac chinese-hongkong
+  88bc0 chinese
+  88bd0 canadian
+  88bdc belgian
+  88be4 australian
+  88bf0 american-english
+  88c04 american english
+  88c18 american
+  88f08 Norwegian-Nynorsk
+  88f20 _nextafter
+  88f2c _logb
+  88f40 frexp
+  88f48 fmod
+  88f50 _hypot
+  88f58 _cabs
+  88f60 ldexp
+  88f68 fabs
+  88f70 sqrt
+  88f78 atan2
+  88f80 tanh
+  88f88 cosh
+  88f90 sinh
+  88f98 CONOUT$
+  88fa0 1#QNAN
+  88fa8 1#INF
+  88fb0 1#IND
+  88fb8 1#SNAN
+  89030 string too long
+  89040 invalid string position
+  8907d =L9o<
+  89090 OLEACC.dll
+  8909c bad allocation
+  89128 map/set<T> too long
+  8913c invalid map/set<T> iterator
+  89190 vector<T> too long
+  89258 CEDCDlg
+  89260 false
+  89268 true
+  89270 ios_base::badbit set
+  89288 ios_base::failbit set
+  892a0 ios_base::eofbit set
+  892d4 Epson Document Camera
+  894ac invalid vector<T> subscript
+  894e4 bad cast
+  89b64 EPSON
+  89b6c Digital Camera
+  89b7c sample.bmp
+  89ba8 DSM_Entry
+  89d7f 9CVersionDlg
+  8a0e0 &R!Z
+  8a0e9 J\U|
+  8a118 TWAIN Driver for Epson Document Camera
+  8a17b raB3G
+  91206 CreateStdAccessibleObject
+  91222 LresultFromObject
+  91806 EnumProcessModules
+  9181c GetModuleFileNameExW
+  91832 PSAPI.DLL
+  9183e MultiByteToWideChar
+  91854 SizeofResource
+  91866 LockResource
+  91876 LoadResource
+  91886 FindResourceW
+  91896 CreateToolhelp32Snapshot
+  918b2 Process32FirstW
+  918c4 Process32NextW
+  918d6 CloseHandle
+  918e4 OpenProcess
+  918f2 FreeLibrary
+  91900 Sleep
+  91908 GetTempPathA
+  91918 GlobalAlloc
+  91926 GlobalLock
+  91934 GlobalUnlock
+  91944 GlobalFree
+  91952 GetWindowsDirectoryW
+  9196a LoadLibraryW
+  9197a GetProcAddress
+  9198c GetUserDefaultLCID
+  919a2 CreateFileW
+  919b0 CreateFileA
+  919be WriteFile
+  919ca WideCharToMultiByte
+  919e0 FreeResource
+  919f0 MulDiv
+  919fa lstrlenW
+  91a06 LocalFree
+  91a12 FormatMessageW
+  91a24 SetLastError
+  91a34 GetLastError
+  91a44 GetVersionExA
+  91a54 GetModuleHandleW
+  91a68 lstrcmpW
+  91a74 LoadLibraryA
+  91a84 CompareStringW
+  91a96 GetVersionExW
+  91aa6 GlobalDeleteAtom
+  91aba GlobalFindAtomW
+  91acc GlobalAddAtomW
+  91ade GetCurrentThreadId
+  91af4 GetModuleFileNameW
+  91b0a InterlockedDecrement
+  91b22 InterlockedExchange
+  91b38 CompareStringA
+  91b4a LoadLibraryExW
+  91b5c GetLocaleInfoW
+  91b6e lstrcmpA
+  91b7a EnumResourceLanguagesW
+  91b94 ConvertDefaultLocale
+  91bac GetCurrentThread
+  91bc0 GetCurrentProcessId
+  91bd6 LocalAlloc
+  91be4 LeaveCriticalSection
+  91bfc TlsGetValue
+  91c0a EnterCriticalSection
+  91c22 GlobalReAlloc
+  91c32 GlobalHandle
+  91c42 InitializeCriticalSection
+  91c5e TlsAlloc
+  91c6a TlsSetValue
+  91c78 LocalReAlloc
+  91c88 DeleteCriticalSection
+  91ca0 TlsFree
+  91caa SetErrorMode
+  91cba GetModuleHandleA
+  91cce GlobalFlags
+  91cdc lstrlenA
+  91ce8 FileTimeToSystemTime
+  91d00 InterlockedIncrement
+  91d18 WritePrivateProfileStringW
+  91d36 ReadFile
+  91d42 SetFilePointer
+  91d54 FlushFileBuffers
+  91d68 SetEndOfFile
+  91d78 GetCurrentProcess
+  91d8c FileTimeToLocalFileTime
+  91da6 TerminateProcess
+  91dba UnhandledExceptionFilter
+  91dd6 SetUnhandledExceptionFilter
+  91df4 IsDebuggerPresent
+  91e08 HeapFree
+  91e14 HeapAlloc
+  91e20 GetCommandLineA
+  91e32 GetFileInformationByHandle
+  91e50 PeekNamedPipe
+  91e60 GetFileType
+  91e6e HeapReAlloc
+  91e7c WriteConsoleW
+  91e8c GetStdHandle
+  91e9c RtlUnwind
+  91ea8 RaiseException
+  91eba ExitProcess
+  91ec8 HeapSize
+  91ed4 GetModuleFileNameA
+  91eea HeapCreate
+  91ef8 HeapDestroy
+  91f06 VirtualFree
+  91f14 VirtualAlloc
+  91f24 GetCPInfo
+  91f30 GetACP
+  91f3a GetOEMCP
+  91f46 IsValidCodePage
+  91f58 LCMapStringW
+  91f68 SetHandleCount
+  91f7a GetStartupInfoA
+  91f8c FreeEnvironmentStringsA
+  91fa6 GetEnvironmentStrings
+  91fbe FreeEnvironmentStringsW
+  91fd8 GetEnvironmentStringsW
+  91ff2 QueryPerformanceCounter
+  9200c GetTickCount
+  9201c GetSystemTimeAsFileTime
+  92036 SetStdHandle
+  92046 GetConsoleCP
+  92056 GetConsoleMode
+  92068 GetProcessHeap
+  9207a InitializeCriticalSectionAndSpinCount
+  920a2 GetTimeZoneInformation
+  920bc GetLocaleInfoA
+  920ce EnumSystemLocalesA
+  920e4 IsValidLocale
+  920f4 GetStringTypeA
+  92106 GetStringTypeW
+  92118 LCMapStringA
+  92128 WriteConsoleA
+  92138 GetConsoleOutputCP
+  9214e SetEnvironmentVariableA
+  92166 KERNEL32.dll
+  92176 GetParent
+  92182 GetWindowTextW
+  92194 SendMessageW
+  921a4 EnableWindow
+  921b4 LoadIconW
+  921c0 GetDlgItem
+  921ce KillTimer
+  921da FrameRect
+  921e6 InflateRect
+  921f4 GetSysColor
+  92202 FillRect
+  9220e DrawFrameControl
+  92222 OffsetRect
+  92230 DrawFocusRect
+  92240 LoadImageW
+  9224e DrawIconEx
+  9225c IsWindowVisible
+  9226e InvalidateRect
+  92280 EnumWindows
+  9228e SetTimer
+  9229a SetRect
+  922a4 UpdateWindow
+  922b4 GetSystemMenu
+  922c4 AppendMenuW
+  922d2 GetWindowRect
+  922e2 ScreenToClient
+  922f4 PostMessageW
+  92304 GetTopWindow
+  92314 GetWindowLongW
+  92326 GetWindowThreadProcessId
+  92342 GetWindow
+  9234e SetRectEmpty
+  9235e MessageBoxW
+  9236c GetClientRect
+  9237c EndDialog
+  92388 GetNextDlgTabItem
+  9239c IsWindowEnabled
+  923ae IsWindow
+  923ba DestroyWindow
+  923ca CreateDialogIndirectParamW
+  923e8 SetActiveWindow
+  923fa GetActiveWindow
+  9240c GetDesktopWindow
+  92420 GetSubMenu
+  9242e GetMenuItemCount
+  92442 GetMenuItemID
+  92452 GetMenuState
+  92462 GetSystemMetrics
+  92476 GetWindowPlacement
+  9248c IsIconic
+  92498 SystemParametersInfoA
+  924b0 SetWindowPos
+  924c0 SetWindowLongW
+  924d2 GetMenu
+  924dc PtInRect
+  924e8 CopyRect
+  924f4 CallWindowProcW
+  92506 DefWindowProcW
+  92518 GetDlgCtrlID
+  92528 AdjustWindowRectEx
+  9253e RegisterClassW
+  92550 GetClassInfoW
+  92560 GetClassInfoExW
+  92572 CreateWindowExW
+  92584 SetForegroundWindow
+  9259a SetMenu
+  925a4 GetKeyState
+  925b2 MapWindowPoints
+  925c4 PeekMessageW
+  925d4 GetMessagePos
+  925e4 GetMessageTime
+  925f6 UnhookWindowsHookEx
+  9260c DispatchMessageW
+  92620 GetLastActivePopup
+  92636 GetForegroundWindow
+  9264c SetFocus
+  92658 GetFocus
+  92664 RemovePropW
+  92672 GetPropW
+  9267e SetPropW
+  9268a GetClassNameW
+  9269a GetClassLongW
+  926aa CallNextHookEx
+  926bc SetWindowsHookExW
+  926d0 GetCapture
+  926de WinHelpW
+  926ea SendDlgItemMessageA
+  92700 SendDlgItemMessageW
+  92716 RegisterWindowMessageW
+  92730 IsDialogMessageW
+  92744 SetWindowTextW
+  92756 MoveWindow
+  92764 ShowWindow
+  92772 CheckMenuItem
+  92782 EnableMenuItem
+  92794 ModifyMenuW
+  927a2 LoadBitmapW
+  927b0 GetMenuCheckMarkDimensions
+  927ce SetMenuItemBitmaps
+  927e4 DestroyMenu
+  927f2 PostQuitMessage
+  92804 ValidateRect
+  92814 GetCursorPos
+  92824 TranslateMessage
+  92838 GetMessageW
+  92846 SetCursor
+  92852 UnregisterClassW
+  92866 TabbedTextOutW
+  92878 DrawTextW
+  92884 DrawTextExW
+  92892 GrayStringW
+  928a0 ClientToScreen
+  928b2 GetDC
+  928ba ReleaseDC
+  928c6 BeginPaint
+  928d4 EndPaint
+  928e0 GetSysColorBrush
+  928f4 LoadCursorW
+  92900 USER32.dll
+  9290e SetBkMode
+  9291a GetStockObject
+  9292c CreateSolidBrush
+  92940 DeleteObject
+  92950 CreateCompatibleDC
+  92966 CreateDIBSection
+  9297a SelectObject
+  9298a StretchBlt
+  92998 DeleteDC
+  929a4 GetDeviceCaps
+  929b4 GetClipBox
+  929c2 SetTextColor
+  929d2 SetBkColor
+  929e0 GetObjectW
+  929ee CreateBitmap
+  929fe ExtTextOutW
+  92a0c SaveDC
+  92a16 RestoreDC
+  92a22 SetMapMode
+  92a30 PtVisible
+  92a3c RectVisible
+  92a4a TextOutW
+  92a56 Escape
+  92a60 SetViewportOrgEx
+  92a74 OffsetViewportOrgEx
+  92a8a SetViewportExtEx
+  92a9e ScaleViewportExtEx
+  92ab4 SetWindowExtEx
+  92ac6 ScaleWindowExtEx
+  92ad8 GDI32.dll
+  92ae4 ClosePrinter
+  92af4 DocumentPropertiesW
+  92b0a OpenPrinterW
+  92b18 WINSPOOL.DRV
+  92b28 RegCloseKey
+  92b36 RegQueryValueExW
+  92b4a RegOpenKeyExW
+  92b5a RegDeleteKeyW
+  92b6a RegEnumKeyW
+  92b78 RegOpenKeyW
+  92b86 RegQueryValueW
+  92b98 RegCreateKeyExW
+  92baa RegSetValueExW
+  92bba ADVAPI32.dll
+  92bca ShellExecuteW
+  92bd8 SHELL32.dll
+  92be6 PathFindFileNameW
+  92bfa PathFindExtensionW
+  92c0e SHLWAPI.dll
+  92c1c CoInitializeEx
+  92c2e CoUninitialize
+  92c40 CLSIDFromProgID
+  92c52 CoCreateInstance
+  92c66 CoTaskMemFree
+  92c76 CoInitialize
+  92c84 ole32.dll
+  92c8e OLEAUT32.dll
+  92c9e InterlockedCompareExchange
+  92cf2 edctwn.ds
+  92cfc DS_Entry
+  92e00 %s: %s
+  92e08 %s: Cannot open
+  92e18 %s: Cannot open
+  92e28 Can't allocate space for filename conversion buffer
+  92e5c <unknown>
+  92e68 %s: 
+  92e70 Warning, 
+  92e84 %s: 
+  92e98 %s: Invalid InkNames value; expecting %d names, found %d
+  92ed4 TIFFSetField
+  92ee4 Nonstandard tile width %d, convert file
+  92f0c Nonstandard tile length %d, convert file
+  92f38 %s: Sorry, cannot nest SubIFDs
+  92f58 Unknown
+  92f60 pseudo-
+  92f68 %s: Invalid %stag "%s" (not supported by codec)
+  92f98 %s: Failed to allocate space for list of custom values
+  92fd0 %s: Bad field type %d for "%s"
+  93054 %s: Null count for "%s" (type %d, writecount %d, passcount %d)
+  93094 custom tag binary object
+  930b0 DotRange
+  930f0 Unknown
+  930f8 %s: Bad value %u for "%s" tag
+  93118 Unknown
+  93120 %s: Bad value %u for "%s" tag
+  93140 pseudo-
+  93148 %s: Unknown %stag %u
+  93160 TIFFSetField
+  93170 %s: Cannot modify tag "%s" while writing
+  9319c TIFFSetField
+  931ac Unknown
+  931b4 pseudo-
+  931bc %s: Invalid %stag "%s" (not supported by codec)
+  931ec _TIFFVGetField
+  931fc DotRange
+  9323c Error fetching directory count
+  9325c Error fetching directory link
+  9327c Error fetching directory count
+  9329c Sanity check on directory count failed
+  932c4 Error fetching directory link
+  932e4 %s: Error fetching directory count
+  93308 %s: Error fetching directory link
+  9332c %s: Error fetching directory count
+  93350 Error fetching directory count
+  93370 %s: Error fetching directory link
+  93394 Can not unlink directory in read-only file
+  933c0 Directory %d does not exist
+  93428 Error writing directory link
+  93448 Error writing directory link
+  93468 Can not change "ImageLength" when using separate planes
+  934a0 %lu: Sample out of range, max %lu
+  934c4 Can not grow image by strips when using separate planes
+  934fc Can not grow image by strips when using separate planes
+  93534 Tile %lu out of range, max %lu
+  93554 Tile %lu out of range, max %lu
+  93574 File not open for writing
+  93590 Can not write tiles to a stripped image
+  935b8 Can not write scanlines to a tiled image
+  935e4 Must set "ImageWidth" before writing data
+  93610 Must set "PlanarConfiguration" before writing data
+  93644 tile
+  9364c strip
+  93654 No space for %s arrays
+  9366c No space for output buffer
+  936f8 No space to expand strip arrays
+  93758 Seek error at scanline %lu
+  93774 Maximum TIFF file size exceeded
+  93794 Write error at scanline %lu
+  937b0 Tag 
+  937b8 "%s": Bad mode
+  937f4 %s: Out of memory (TIFF structure)
+  93818 One of the client procedures is NULL pointer.
+  93848 Cannot read TIFF header
+  93860 Error writing TIFF header
+  9387c Not a TIFF file, bad magic number %d (0x%x)
+  938a8 Not a TIFF file, bad version number %d (0x%x)
+  938d8 Cannot read TIFF header
+  938f0 Not a TIFF file, bad BigTIFF offsetsize %d (0x%x)
+  93924 Not a TIFF file, bad BigTIFF unused %d (0x%x)
+  939a0 Integer overflow in %s
+  939b8 Integer overflow in %s
+  939d0 Failed to allocate memory for %s (%ld elements of %ld bytes each)
+  93a1f =No space for "TransferFunction" tag
+  93a48 SubfileType
+  93a54 OldSubfileType
+  93a64 ImageWidth
+  93a70 ImageLength
+  93a7c BitsPerSample
+  93a8c Compression
+  93a98 PhotometricInterpretation
+  93ab4 Threshholding
+  93ac4 CellWidth
+  93ad0 CellLength
+  93adc FillOrder
+  93ae8 DocumentName
+  93af8 ImageDescription
+  93b0c Make
+  93b14 Model
+  93b1c StripOffsets
+  93b2c Orientation
+  93b38 SamplesPerPixel
+  93b48 RowsPerStrip
+  93b58 StripByteCounts
+  93b68 MinSampleValue
+  93b78 MaxSampleValue
+  93b88 XResolution
+  93b94 YResolution
+  93ba0 PlanarConfiguration
+  93bb4 PageName
+  93bc0 XPosition
+  93bcc YPosition
+  93bd8 FreeOffsets
+  93be4 FreeByteCounts
+  93bf4 GrayResponseUnit
+  93c08 GrayResponseCurve
+  93c1c ResolutionUnit
+  93c2c PageNumber
+  93c38 ColorResponseUnit
+  93c4c TransferFunction
+  93c60 Software
+  93c6c DateTime
+  93c78 Artist
+  93c80 HostComputer
+  93c90 WhitePoint
+  93c9c PrimaryChromaticities
+  93cb4 ColorMap
+  93cc0 HalftoneHints
+  93cd0 TileWidth
+  93cdc TileLength
+  93ce8 TileOffsets
+  93cf4 TileByteCounts
+  93d04 SubIFD
+  93d1c InkSet
+  93d24 InkNames
+  93d30 NumberOfInks
+  93d40 DotRange
+  93d4c TargetPrinter
+  93d5c ExtraSamples
+  93d6c SampleFormat
+  93d7c SMinSampleValue
+  93d8c SMaxSampleValue
+  93d9c ClipPath
+  93da8 XClipPathUnits
+  93db8 XClipPathUnits
+  93dc8 YClipPathUnits
+  93dd8 YCbCrCoefficients
+  93dec YCbCrSubsampling
+  93e00 YCbCrPositioning
+  93e14 ReferenceBlackWhite
+  93e28 XMLPacket
+  93e34 Matteing
+  93e40 DataType
+  93e4c ImageDepth
+  93e58 TileDepth
+  93e64 ImageFullWidth
+  93e74 ImageFullLength
+  93e84 TextureFormat
+  93e94 TextureWrapModes
+  93ea8 FieldOfViewCotangent
+  93ec0 MatrixWorldToScreen
+  93ed4 MatrixWorldToCamera
+  93ee8 Copyright
+  93ef4 RichTIFFIPTC
+  93f04 Photoshop
+  93f10 EXIFIFDOffset
+  93f20 ExposureTime
+  93f30 FNumber
+  93f38 ExposureProgram
+  93f48 SpectralSensitivity
+  93f5c ISOSpeedRatings
+  93f6c OptoelectricConversionFactor
+  93f8c ExifVersion
+  93f98 DateTimeOriginal
+  93fac DateTimeDigitized
+  93fc0 ComponentsConfiguration
+  93fd8 CompressedBitsPerPixel
+  93ff0 ShutterSpeedValue
+  94004 ApertureValue
+  94014 BrightnessValue
+  94024 ExposureBiasValue
+  94038 MaxApertureValue
+  9404c SubjectDistance
+  9405c MeteringMode
+  9406c LightSource
+  94078 Flash
+  94080 FocalLength
+  9408c SubjectArea
+  94098 MakerNote
+  940a4 UserComment
+  940b0 SubSecTime
+  940bc SubSecTimeOriginal
+  940d0 SubSecTimeDigitized
+  940e4 FlashpixVersion
+  940f4 ColorSpace
+  94100 PixelXDimension
+  94110 PixelYDimension
+  94120 RelatedSoundFile
+  94134 FlashEnergy
+  94140 SpatialFrequencyResponse
+  9415c FocalPlaneXResolution
+  94174 FocalPlaneYResolution
+  9418c FocalPlaneResolutionUnit
+  941a8 SubjectLocation
+  941b8 ExposureIndex
+  941c8 SensingMethod
+  941d8 FileSource
+  941e4 SceneType
+  941f0 CFAPattern
+  941fc CustomRendered
+  9420c ExposureMode
+  9421c WhiteBalance
+  9422c DigitalZoomRatio
+  94240 FocalLengthIn35mmFilm
+  94258 SceneCaptureType
+  9426c GainControl
+  94278 Contrast
+  94284 Saturation
+  94290 Sharpness
+  9429c DeviceSettingDescription
+  942b8 SubjectDistanceRange
+  942d0 ImageUniqueID
+  94ad0 ICC Profile
+  94adc GPSIFDOffset
+  94aec FaxRecvParams
+  94afc FaxSubAddress
+  94b0c FaxRecvTime
+  94b18 FaxDcs
+  94b20 StoNits
+  94b28 InteroperabilityIFDOffset
+  94b44 DNGVersion
+  94b50 DNGBackwardVersion
+  94b64 UniqueCameraModel
+  94b78 LocalizedCameraModel
+  94b90 CFAPlaneColor
+  94ba0 CFALayout
+  94bac LinearizationTable
+  94bc0 BlackLevelRepeatDim
+  94bd4 BlackLevel
+  94be0 BlackLevelDeltaH
+  94bf4 BlackLevelDeltaV
+  94c08 WhiteLevel
+  94c14 DefaultScale
+  94c24 BestQualityScale
+  94c38 DefaultCropOrigin
+  94c4c DefaultCropSize
+  94c5c ColorMatrix1
+  94c6c ColorMatrix2
+  94c7c CameraCalibration1
+  94c90 CameraCalibration2
+  94ca4 ReductionMatrix1
+  94cb8 ReductionMatrix2
+  94ccc AnalogBalance
+  94cdc AsShotNeutral
+  94cec AsShotWhiteXY
+  94cfc BaselineExposure
+  94d10 BaselineNoise
+  94d20 BaselineSharpness
+  94d34 BayerGreenSplit
+  94d44 LinearResponseLimit
+  94d58 CameraSerialNumber
+  94d6c LensInfo
+  94d78 ChromaBlurRadius
+  94d8c AntiAliasStrength
+  94da0 ShadowScale
+  94dac DNGPrivateData
+  94dbc MakerNoteSafety
+  94dcc CalibrationIlluminant1
+  94de4 CalibrationIlluminant2
+  94dfc RawDataUniqueID
+  94e0c OriginalRawFileName
+  94e20 OriginalRawFileData
+  94e34 ActiveArea
+  94e40 MaskedAreas
+  94e4c AsShotICCProfile
+  94e60 AsShotPreProfileMatrix
+  94e78 CurrentICCProfile
+  94e8c CurrentPreProfileMatrix
+  94ea4 PerSample
+  94eb0 Indexed
+  94eb8 GlobalParametersIFD
+  94ecc ProfileType
+  94ed8 FaxProfile
+  94ee4 CodingMethods
+  94ef4 VersionYear
+  94f00 ModeNumber
+  94f0c Decode
+  94f14 ImageBaseColor
+  94f24 T82Options
+  94f30 StripRowCounts
+  94f40 ImageLayer
+  9648c Tag 
+  96494 Setting up field info failed
+  964b4 _TIFFSetupFields
+  964c8 Failed to allocate fields array
+  964e8 %s: 
+  964f0 TRUE
+  964f8 FALSE
+  96500 TRUE
+  96508 FALSE
+  96510 field[%2d] %5lu, %2d, %2d, %d, %2d, %5s, %5s, %s
+  96544 Internal error, unknown tag 0x%x
+  96568 TIFFFieldWithTag
+  9657c Internal error, unknown tag %s
+  9659c TIFFFieldWithName
+  965b0 Tag %d
+  965b8 Failed to allocate fields array
+  965d8 Failed to allocate fields array
+  965f8 Setting up field info failed
+  96618 %s %s encoding is not implemented
+  9663c Compression scheme %u %s encoding is not implemented
+  96674 scanline
+  96680 strip
+  96688 tile
+  96690 %s %s decoding is not implemented
+  966b4 Compression scheme %u %s decoding is not implemented
+  966ec scanline
+  966f8 strip
+  96700 tile
+  96708 Compression algorithm does not support random access
+  96740 No space to register compression scheme %s
+  9676c TIFFRegisterCODEC
+  96780 Cannot remove compression scheme %s; not registered
+  967b4 TIFFUnRegisterCODEC
+  967f0 Data buffer too small to hold part of strip %lu
+  96880 Seek error at scanline %lu, strip %lu
+  96908 Read error at scanline %lu; got %I64u bytes, expected %I64u
+  969a8 %lu: Row out of range, max %lu
+  969c8 %lu: Sample out of range, max %lu
+  969ec %lu: Strip out of range, max %lu
+  96a70 Seek error at scanline %lu, strip %lu
+  96a98 Read error at scanline %lu; got %I64u bytes, expected %I64u
+  96ad8 Read error at scanline %lu, strip %lu; got %I64u bytes, expected %I64u
+  96b20 %lu: Strip out of range, max %lu
+  96b48 Compression scheme does not support access to raw uncompressed data
+  96b8c %I64u: Invalid strip byte count, strip %lu
+  96bb8 Integer overflow
+  96bcc Invalid strip byte count %I64u, strip %lu
+  96bf8 Read error on strip %lu; got %I64u bytes, expected %I64u
+  96c34 Integer overflow
+  96c48 Data buffer too small to hold strip %lu
+  96c70 %lu: Tile out of range, max %lu
+  96cf0 Seek error at row %lu, col %lu, tile %lu
+  96d20 Read error at row %lu, col %lu; got %I64u bytes, expected %I64u
+  96d60 Read error at row %lu, col %lu, tile %lu; got %I64u bytes, expected %I64u
+  96dac %lu: Tile out of range, max %lu
+  96dd0 Compression scheme does not support access to raw uncompressed data
+  96e14 Integer overflow
+  96e28 %I64u: Invalid tile byte count, tile %lu
+  96e54 Integer overflow
+  96e68 Data buffer too small to hold tile %lu
+  96ef0 No space for data buffer at scanline %lu
+  96f1c File not open for reading
+  96f38 Can not read tiles from a stripped image
+  96f64 Can not read scanlines from a tiled image
+  970a8 ReadDirEntryArray
+  970e8 Incorrect count for "%s"
+  97104 Incompatible type for "%s"
+  97120 IO error during reading of "%s"
+  97140 Incorrect value for "%s"
+  9715c Cannot handle different values per sample for "%s"
+  97190 Sanity check on size of "%s" value failed
+  971bc Out of memory reading of "%s"
+  971fc Incorrect count for "%s"; tag ignored
+  97224 Incompatible type for "%s"; tag ignored
+  9724c IO error during reading of "%s"; tag ignored
+  9727c Incorrect value for "%s"; tag ignored
+  972a8 Cannot handle different values per sample for "%s"; tag ignored
+  972e8 Sanity check on size of "%s" value failed; tag ignored
+  97320 Out of memory reading of "%s"; tag ignored
+  9736c Failed to read directory at offset %I64u
+  97398 Compression
+  973a4 Unknown field with tag %d (0x%x) encountered
+  973d4 Registering anonymous field with tag %d (0x%x) failed
+  9744c ImageLength
+  97458 Planarconfig tag value assumed incorrect, assuming data is contig instead of chunky
+  974ac tiles
+  974b4 strips
+  974bc Cannot handle zero number of %s
+  974dc TileOffsets
+  974e8 StripOffsets
+  974f8 unknown tagname
+  97508 unknown tagname
+  97518 unknown tagname
+  97528 Photometric tag is missing, assuming data is YCbCr
+  97560 Photometric tag value assumed incorrect, assuming data is YCbCr instead of RGB
+  975b0 BitsPerSample tag is missing, assuming 8 bits per sample
+  975f0 SamplesPerPixel tag is missing, assuming correct SamplesPerPixel value is 3
+  9763c Colormap
+  97648 SamplesPerPixel tag is missing, applying correct SamplesPerPixel value of 3
+  97694 StripByteCounts
+  976a4 Cannot handle zero scanline size
+  976c8 TIFF directory is missing required "StripByteCounts" field, calculating from imagelength
+  97728 Bogus "StripByteCounts" field, ignoring and calculating from imagelength
+  97778 Wrong "StripByteCounts" field, ignoring and calculating from imagelength
+  977c4 Cannot handle zero tile size
+  977e4 Cannot handle zero strip size
+  97804 Invalid TIFF directory; tags are not sorted in ascending order
+  97844 Failed to read custom directory at offset %I64u
+  97874 Unknown field with tag %d (0x%x) encountered
+  978a4 Registering anonymous field with tag %d (0x%x) failed
+  9791c Wrong data type %d for "%s"; tag ignored
+  97948 for "StripByteCounts" array
+  97964 Cannot determine size of unknown tag type %d
+  97994 TIFF directory is missing required "%s" field
+  979c4 for IFD list
+  979d4 unknown tagname
+  97a00 incorrect count for field "%s" (%I64u, expecting %u); tag ignored
+  97a44 unknown tagname
+  97a60 incorrect count for field "%s" (%I64u, expecting %u); tag trimmed
+  97aa4 %s: Seek error accessing TIFF directory
+  97acc %s: Can not read TIFF directory count
+  97af8 Sanity check on directory count failed, this is probably not a valid IFD offset
+  97b48 %s: Can not read TIFF directory count
+  97b70 Sanity check on directory count failed, this is probably not a valid IFD offset
+  97bc0 to read TIFF directory
+  97bd8 %.100s: Can not read TIFF directory
+  97bfc Can not read TIFF directory count
+  97c20 Can not read TIFF directory count
+  97c48 Sanity check on directory count failed, this is probably not a valid IFD offset
+  97c98 Can not read TIFF directory count
+  97cc0 Sanity check on directory count failed, this is probably not a valid IFD offset
+  97d10 Sanity check on directory count failed, zero tag directories not supported
+  97d5c to read TIFF directory
+  97d74 Can not read TIFF directory
+  97d90 to read TIFF directory
+  97da8 No definition found for tag %d
+  97dc8 TIFFFetchNormalTag
+  97efc ASCII value for tag "%s" does not end in null byte
+  97f30 ASCII value for tag "%s" contains null byte in value; value incorrectly truncated during reading due to implementation limitations
+  98474 incorrect count for field "%s", expected 2, got %d
+  98540 incorrect count for field "%s", expected %d, got %d
+  9954c unknown tagname
+  9955c unknown tagname
+  9956c for strip array
+  9957c SubjectDistance
+  99600 for chopped "StripByteCounts" array
+  99624 for chopped "StripOffsets" array
+  99648 %lu: Sample out of range, max %lu
+  9966c TIFFNumberOfStrips
+  99680 Invalid td_samplesperpixel value
+  996a4 Invalid YCbCr subsampling (%dx%d)
+  996c8 Integer overflow
+  996dc %I64u: Invalid strip byte count, strip %lu
+  99708 Integer overflow
+  9971c Integer overflow
+  99730 Invalid td_samplesperpixel value
+  99754 Invalid YCbCr subsampling
+  99770 Integer arithmetic overflow
+  9978c Integer arithmetic overflow
+  997a8 %lu: Col out of range, max %lu
+  997c8 %lu: Row out of range, max %lu
+  997e8 %lu: Depth out of range, max %lu
+  9980c %lu: Sample out of range, max %lu
+  99830 TIFFNumberOfTiles
+  99844 TIFFNumberOfTiles
+  99858 TIFFNumberOfTiles
+  9986c TIFFTileRowSize
+  9987c TIFFTileRowSize
+  9988c Integer overflow
+  998a0 Invalid YCbCr subsampling (%dx%d)
+  998c4 Integer overflow
+  998d8 Integer overflow
+  998f0 None
+  998fc PackBits
+  99908 ThunderScan
+  99914 NeXT
+  9991c JPEG
+  99924 Old-style JPEG
+  99934 CCITT RLE
+  99940 CCITT RLE/W
+  9994c CCITT Group 3
+  9995c CCITT Group 4
+  9996c ISO JBIG
+  99978 Deflate
+  99980 AdobeDeflate
+  99990 PixarLog
+  9999c SGILog
+  999a4 SGILog24
+  999b0 LZMA
+  99aa0 %s compression support is not configured
+  99ad0 Error updating TIFF header
+  99aec Error fetching directory count
+  99b0c Error fetching directory link
+  99b2c Error writing directory link
+  99b4c Error updating TIFF header
+  99b68 Error fetching directory count
+  99b88 Sanity check on tag count failed, likely corrupt TIFF
+  99bc0 Error fetching directory link
+  99be0 Error writing directory link
+  99c00 Error post-encoding before directory write
+  99c2c Error flushing data before directory write
+  9a094 Out of memory
+  9a0a4 Maximum TIFF file size exceeded
+  9a0f4 Out of memory
+  9a104 IO error writing directory
+  9a120 IO error writing directory
+  9a13c Out of memory
+  9a14c Out of memory
+  9a15c Out of memory
+  9a170 Attempt to write value larger than 0xFFFFFFFF in Classic TIFF file.
+  9a1b4 Out of memory
+  9a1c8 Attempt to write value larger than 0xFFFFFFFF in Classic TIFF file.
+  9a20c Out of memory
+  9a21c Out of memory
+  9a22c Out of memory
+  9a534 Out of memory
+  9a544 Out of memory
+  9a708 Maximum TIFF file size exceeded
+  9a728 IO error writing tag data
+  9a794 IO error writing tag data
+  9a7b0 Error writing SubIFD directory link
+  9a7d4 Error writing SubIFD directory link
+  9a7f8 Error writing TIFF header
+  9a814 Error fetching directory count
+  9a834 Error fetching directory link
+  9a854 Error writing directory link
+  9a874 Error writing TIFF header
+  9a890 Error fetching directory count
+  9a8b0 Sanity check on tag count failed, likely corrupt TIFF
+  9a8e8 Error fetching directory link
+  9a908 Error writing directory link
+  9a928 Memory mapped files not currently supported for this operation.
+  9a968 Attempt to reset field on directory not already on disk.
+  9a9a4 %s: Seek error accessing TIFF directory
+  9a9cc %s: Can not read TIFF directory count
+  9a9f4 %s: Can not read TIFF directory count
+  9aa1c %s: Can not read TIFF directory entry.
+  9aa44 %s: Could not find tag %d.
+  9aa60 for field buffer.
+  9aa74 Value exceeds 32bit range of output type.
+  9aaa0 Value exceeds 32bit range of output type.
+  9aacc %s: Seek error accessing TIFF directory
+  9aaf4 Error writing directory link
+  9ab14 Error writing directory link
+  9ab34 %s: Seek error accessing TIFF directory
+  9ab5c %s: Can not write TIFF directory entry.
+  9ac1c Not enough data at row %lu (short %I64d pixels)
+  9ace0 Not enough data at row %lu (short %I64d pixels)
+  9ada4 Not enough data at row %lu (short %I64d pixels)
+  9b0e9 4F> 
+  9b0f0 aoB>"
+  9b111 L7>(
+  9b121 !0>,
+  9b129 !0>,
+  9b149 s">4
+  9b151 s">4
+  9b159 s">4
+  9b308 x^j=|
+  9b310 x^j=|
+  9b318 x^j=|
+  9b320 x^j=|
+  9b3e6 n$Kx
+  9b3fe 8&Kx
+  9b608 No support for converting user data format to LogL
+  9b63c No space for SGILog translation buffer
+  9b6fc SGILog compression cannot handle non-contiguous data
+  9b734 No support for converting user data format to LogLuv
+  9b76c No space for SGILog translation buffer
+  9b794 must be either LogLUV or LogL
+  9b7b8 Inappropriate photometric interpretation %d for SGILog compression; %s
+  9b800 must be either LogLUV or LogL
+  9b820 Inappropriate photometric interpretation %d for SGILog compression; %s
+  9b868 Y, L
+  9b870 XYZ, Luv
+  9b87c SGILog compression supported only for %s, or raw data
+  9b8d8 Unknown data format %d for LogLuv compression
+  9b908 Unknown encoding %d for LogLuv compression
+  9b934 SGILogDataFmt
+  9b944 SGILogEncode
+  9b9e8 Merging SGILog codec-specific tags failed
+  9ba14 %s: No space for LogLuv state block
+  9ba68 tile
+  9ba70 strip
+  9ba78 Bad code word at line %u of %s %u (x %u)
+  9baa4 tile
+  9baac strip
+  9bab4 Uncompressed data (not supported) at line %u of %s %u (x %u)
+  9baf4 tile
+  9bafc strip
+  9bb04 Premature EOL
+  9bb14 Line length mismatch
+  9bb2c %s at line %u of %s %u (got %u, expected %u)
+  9bb5c tile
+  9bb64 strip
+  9bb6c Premature EOF at line %u of %s %u (x %u)
+  9bb98 Fractional scanlines cannot be read
+  9bbbc Fractional scanlines cannot be read
+  9bc10 Bits/sample must be 1 for Group 3/4 encoding/decoding
+  9bc48 Row pixels integer overflow (rowpixels %u)
+  9bc74 for Group 3/4 run arrays
+  9bc90 No space for Group 3/4 reference line
+  9be54 Fractional scanlines cannot be written
+  9bea4 FaxMode
+  9beac FaxFillFunc
+  9beb8 BadFaxLines
+  9bec4 CleanFaxData
+  9bed4 ConsecutiveBadFaxLines
+  9beec Group3Options
+  9befc Group4Options
+  9bfc8   Group 4 Options:
+  9bfdc %suncompressed data
+  9bff0   Group 3 Options:
+  9c004 %s2-d encoding
+  9c018 %sEOL padding
+  9c02c %suncompressed data
+  9c040  (%lu = 0x%lx)
+  9c050   Fax Data:
+  9c05c  clean
+  9c064  receiver regenerated
+  9c07c  uncorrected errors
+  9c090  (%u = 0x%x)
+  9c0a0   Bad Fax Lines: %lu
+  9c0b8   Consecutive Bad Fax Lines: %lu
+  9c0dc Merging common CCITT Fax codec-specific tags failed
+  9c110 InitCCITTFax3
+  9c120 No space for state block
+  9c13c Merging CCITT Fax 3 codec-specific tags failed
+  9c16c TIFFInitCCITTFax3
+  9c180 Fractional scanlines cannot be read
+  9c1a4 Fractional scanlines cannot be written
+  9c1cc Merging CCITT Fax 4 codec-specific tags failed
+  9c1fc TIFFInitCCITTFax4
+  9c210 Fractional scanlines cannot be read
+  9c234 Fractional scanlines cannot be read
+  9c258 Not enough data for scanline %ld
+  9c280 Wrong bitspersample value (%d), Thunder decoder only supports 4bits per sample.
+  9c2d0 Not enough
+  9c2dc Too much
+  9c2e8 %s data at scanline %lu (%I64u != %I64u)
+  9c314 Fractional scanlines cannot be read
+  9c338 Discarding %lu bytes to avoid buffer overrun
+  9c368 Discarding %lu bytes to avoid buffer overrun
+  9c398 Terminating PackBitsDecode due to lack of data.
+  9c3c8 Not enough data for scanline %lu
+  9c3f0 No space for LZW state block
+  9c43c No space for LZW code table
+  9c484 Old-style LZW codes, convert file
+  9c4a8 Bogus encoding, loop in the code table; scanline %d
+  9c54c LZWDecode: Strip %d not terminated with EOI code
+  9c580 LZWDecode: Strip %d not terminated with EOI code
+  9c5b4 LZWDecode: Corrupted LZW table at scanline %d
+  9c5e4 Corrupted LZW table at scanline %d
+  9c608 Corrupted LZW table at scanline %d
+  9c630 Wrong length of decoded string: data probably corrupted at scanline %d
+  9c6a4 Not enough data at scanline %d (short %I64d bytes)
+  9c704 LZWDecode: Strip %d not terminated with EOI code
+  9c738 LZWDecode: Strip %d not terminated with EOI code
+  9c76c LZWDecode: Corrupted LZW table at scanline %d
+  9c79c Corrupted LZW table at scanline %d
+  9c7c0 Corrupted LZW table at scanline %d
+  9c7e8 Wrong length of decoded string: data probably corrupted at scanline %d
+  9c870 Not enough data at scanline %d (short %I64d bytes)
+  9c8d0 No space for LZW hash table
+  9ca18 No space for LZW state block
+  9ca68 Not enough data for scanline %lu, expected a request for at most %I64d bytes, got a request for %I64d bytes
+  9cad8 Horizontal differencing "Predictor" not supported with %d-bit samples
+  9cb20 Floating point "Predictor" not supported with %d data format
+  9cb60 "Predictor" value %d not supported
+  9d1c0 Out of memory allocating %ld byte temp buffer.
+  9d264 Predictor
+  9d370   Predictor: 
+  9d380 none 
+  9d388 horizontal differencing 
+  9d3a4 floating point predictor 
+  9d3c0 %u (0x%x)
+  9d3f8 Merging Predictor codec-specific tags failed
+  9d428 TIFFPredictorInit
+  9d474 .PAVCException@@
+  9d490 .?AVCAfxStringMgr@@
+  9d4ac .?AUIAtlStringMgr@ATL@@
+  9d4cc .?AVCOleException@@
+  9d4e8 .?AVCException@@
+  9d504 .PAVCOleException@@
+  9d520 .PAVCObject@@
+  9d538 .PAVCMemoryException@@
+  9d558 .PAVCSimpleException@@
+  9d578 .PAVCNotSupportedException@@
+  9d5a0 .PAVCInvalidArgException@@
+  9d5c4 .?AVCSimpleException@@
+  9d5e4 .?AVCMemoryException@@
+  9d604 .?AVCNotSupportedException@@
+  9d62c .?AVCInvalidArgException@@
+  9d998 .?AVCMenu@@
+  9da4c .?AVXAccessible@CWnd@@
+  9da6c .?AVXAccessibleServer@CWnd@@
+  9da94 .?AV_AFX_HTMLHELP_STATE@@
+  9dab8 .?AVCNoTrackObject@@
+  9dad8 .?AVCTestCmdUI@@
+  9daf4 .?AVCCmdUI@@
+  9db0c .PAVCUserException@@
+  9db30 .?AV?$IAccessibleProxyImpl@VCAccessibleProxy@ATL@@@ATL@@
+  9db74 .?AUIAccessible@@
+  9db90 .?AUIDispatch@@
+  9dba8 .?AUIAccessibleProxy@@
+  9dbc8 .?AV?$CMFCComObject@VCAccessibleProxy@ATL@@@@
+  9dc00 .?AVCAccessibleProxy@ATL@@
+  9dc28 .?AV?$CComObjectRootEx@VCComSingleThreadModel@ATL@@@ATL@@
+  9dc6c .?AVCComObjectRootBase@ATL@@
+  9dc94 .?AUIOleWindow@@
+  9dcbc .?AV_AFX_THREAD_STATE@@
+  9dcdc .?AVAFX_MODULE_THREAD_STATE@@
+  9dd04 .?AVAFX_MODULE_STATE@@
+  9dd24 .?AVCDllIsolationWrapperBase@@
+  9dd4c .?AVCComCtlWrapper@@
+  9dd6c .?AVCCommDlgWrapper@@
+  9dd8c .?AVCShellWrapper@@
+  9dda8 .?AV_AFX_BASE_MODULE_STATE@@
+  9ddd0 .?AVCGdiObject@@
+  9de78 .?AUCThreadData@@
+  9de94 .?AVCHandleMap@@
+  9deb0 .PAVCResourceException@@
+  9ded4 .?AVCResourceException@@
+  9def8 .?AVCUserException@@
+  9df18 .?AVCDC@@
+  9df2c .?AVCPaintDC@@
+  9df44 .PAVCArchiveException@@
+  9df64 .?AVCArchiveException@@
+  9df84 .?AVCMapPtrToPtr@@
+  9dfc4 .?AVCByteArray@@
+  9e00c .?AVCObArray@@
+  9e074 .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+  9e0cc .?AVCPtrArray@@
+  9e0e8 .?AVtype_info@@
+  9e5a7 ?pow
+  9e5d0 sqrt
+  9e966                           
+  9ea46 abcdefghijklmnopqrstuvwxyz
+  9ea66 ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  9eb6a                           
+  9ec51 abcdefghijklmnopqrstuvwxyz
+  9ec71 ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  9f0e1 atan2
+  9f13c .?AVbad_exception@std@@
+  9f712 kU'9
+  9f762 HMXB
+  9f7c7 ?Zd;
+  9f80f ?/L[
+  9f81e S;uD
+  9f83e z?aUY
+  9f856 D?$?
+  9f86e U>c{
+  9f880 zc%C1
+  9f8aa .:3q
+  9f8d3 -64OS
+  9f8f4 NKeb
+  9f924 .?AV_Locimp@locale@std@@
+  9f958 Copyright (c) 1992-2004 by P.J. Plauger, licensed by Dinkumware, Ltd. ALL RIGHTS RESERVED.
+  9f9bc .?AVCEDCCapUIControllable@@
+  9f9e0 .?AVCEDCContainer@@
+  9f9fc .?AVCEDCContainerBool@@
+  9fa1c .?AVCEDCCapDeviceOnline@@
+  9fa80 .PAD
+  9fa90 .PAX
+  9faa0 .?AVCEDCCapabilityMgr@@
+  9fac0 .?AVlength_error@std@@
+  9fae0 .?AVlogic_error@std@@
+  9fb00 .?AVexception@std@@
+  9fb1c .?AVout_of_range@std@@
+  9fb3c .?AVbad_alloc@std@@
+  9fb58 .?AVCEDCContainerFix32@@
+  9fb7c .?AVCEDCContainerInt@@
+  9fb9c .?AVCComboBox@@
+  9fbb4 .?AVCButton@@
+  9fbcc .?AVCStatic@@
+  9fbe4 .?AV?$numpunct@_W@std@@
+  9fc04 .?AVCObject@@
+  9fc1c .?AVCCmdTarget@@
+  9fc38 .?AVCWnd@@
+  9fc4c .?AVCDialog@@
+  9fc64 .?AVCEDCDlg@@
+  9fc7c .?AVCUVCState@@
+  9fc98 .?AV?$num_put@_WV?$ostreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@
+  9fcf0 .?AV?$ctype@_W@std@@
+  9fd10 .?AUctype_base@std@@
+  9fd30 .?AVfacet@locale@std@@
+  9fd50 .?AV?$basic_ostringstream@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@
+  9fda8 .?AV?$basic_stringbuf@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@
+  9fdf8 .?AV?$basic_ostream@_WU?$char_traits@_W@std@@@std@@
+  9fe34 .?AV?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@
+  9fe74 .?AV?$basic_ios@_WU?$char_traits@_W@std@@@std@@
+  9feac .?AV?$_Iosb@H@std@@
+  9fec8 .?AVios_base@std@@
+  9fee4 .?AVruntime_error@std@@
+  9ff04 .?AVfailure@ios_base@std@@
+  9ff28 .?AVbad_cast@std@@
+  9ff44 .?AVCEDCICapYResolution@@
+  9ff68 .?AVCEDCICapXResolution@@
+  9ff8c .?AVCEDCICapPhysicalHeight@@
+  9ffb4 .?AVCEDCICapPhysicalWidth@@
+  9ffd8 .?AVCEDCICapSupportedCaps@@
+  9fffc .?AVCEDCICapSupportedSizes@@
+  a0024 .?AVCEDCICapImageFileFormat@@
+  a004c .?AVCEDCCapXferCount@@
+  a006c .?AVCEDCICapBitOrder@@
+  a008c .?AVCEDCCapBitDepth@@
+  a00ac .?AVCEDCICapPixelType@@
+  a00cc .?AVCEDCICapUnits@@
+  a00e8 .?AVCEDCICapCompression@@
+  a010c .?AVCEDCICapPlanarChunky@@
+  a0130 .?AVCEDCICapPixelFlavor@@
+  a0154 .?AVCEDCICapXferMech@@
+  a0174 .?AVCEDCTwainMgr@@
+  a0190 .?AVCWinThread@@
+  a01ac .?AVCWinApp@@
+  a01c4 .?AVCEDCTwnApp@@
+  a0214 .?AVCEdit@@
+  a0228 .?AVCVersionDlg@@
+  a0244 .?AUIUnknown@@
+  a025c .?AUISampleGrabberCB@@
+  a027c .?AVCEDCSampleCB@@
+  a0298 .?AVCDirectShowWrapper@@
+  a02bc .?AVIEDCCameraControl@@
+  a02dc .?AVCImageInfo@@
+  a02f8 .?AVCEDCUVCControl@@
+  a0318 .?AVCResolution@@
+  a0334 .?AVCUVCDeviceInfo@@
+  a0354 .?AVCUVCMediaFormat@@
+  a0374 .?AVCImageReference@@
+  a26c8 wwww
+  a2768 wwww
+  a2ef2 				
+  a2f56 				
+  a2f77 				
+  a805b `1X.
+  a8166 Hr,g
+  a816b Oo`.
+  a8188 Hr,g
+  a8358 Hr,g
+  a836e Hr,g
+  a84a5 O(uW0f0D0
+  a84b7 }g0M0~0[0
+  a84c1 0g0W0_0
+  a8763 V:NvQ
+  a876d ^ck(W
+  a87cf _ck(W
+  a87db Vdk!q
+  a8a65 0_0K0
+  a8a73 0f0D0~0[0
+  a8a9d }W0f0O0`0U0D0
+  a8f69 [irU\
+  a8f89 [irU\
+  a9005 v_j#
+  a9015 \*g#
+  a9027 v_j#
+  a92ce ]0n0
+  aa073 NQ0f0
+  aa07e Y0y0f0n0
+  aa10b 0o0B0
+  aa111 0~0[0
+  aa127 0f0D0j0D0
+  aa13d 0F0h0W0~0W0_0
+  aa15d 0)R(ug0M0~0[0
+  aa16b 0g0W0_0
+  aa182 W0f0D0~0Y0
+  aa19b 0L0zv
+  aa1a1 uW0~0W0_0
+  aa1af _peL0ckW0O0B0
+  aa1bd 0~0[0
+  aa1e7 TL0ckW0O0B0
+  aa1f3 0~0[0
+  aa20e O0S0h0k01YWeW0~0W0_0
+  aa235 OX[k01YWeW0~0W0_0
+  aa250 x0n0	Y
+  aa25b OX[W0~0Y0K0?
+  aa26a zzn0
+  aa279 0n0\O
+  aa27f bk01YWeW0~0W0_0
+  aa299 0L0'YM0Y0N0f0
+  aa2a8 Q0~0[0
+  aa2b4 pS7R
+  aa2c3 Yg0M0~0[0
+  aa2cd 0g0W0_0
+  aa2dd 0n0w
+  aa2e3 Rk01YWeW0~0W0_0
+  aa311 0g0Y0
+  aa328 k01YWeW0~0W0_0
+  aa344 n0_0
+  aa34e g0M0~0[0
+  aa379 0o0JRd
+  aa383 0f0D0~0Y0
+  aa38d 0~0_0
+  aa3a3 0L0B0
+  aa3c3 0JRd
+  aa3cb 0~0W0_0
+  aa3fe ~0_0o0 
+  aa41a o0JRd
+  aa423 0~0[0
+  aa429 0g0W0_0
+  aa434 S0n0
+  aa441 0k0o0
+  aa45c g0Y0L0S0n0
+  aa474 d0K0
+  aa479 0~0[0
+  aa47f 0g0W0_0
+  aa48a S0n0
+  aa497 0o0 k=
+  aa4d1 0f0D0~0Y0
+  aa4db 0S0n0
+  aa4f1 c'`n0j0D0
+  aa503 0n0 
+  aa513 0g0D0
+  aa51e '`L0B0
+  aa525 0~0Y0
+  aa532 tepe
+  aa53b RW0f0O0`0U0D0
+  aa54c peW[
+  aa555 RW0f0O0`0U0D0
+  aa578 ~0g0n0tepe
+  aa587 RW0f0O0`0U0D0
+  aa5aa ~0g0n0peW[
+  aa5b9 RW0f0O0`0U0D0
+  aa5d7 Qg0eQ
+  aa5dd RW0f0O0`0U0D0
+  aa5f9 bW0f0O0`0U0D0
+  aa61c ~0g0n0tepe
+  aa62b RW0f0O0`0U0D0
+  aa63c ckn0tepe
+  aa649 RW0f0O0`0U0D0
+  aa660 Bf;R
+  aa669 RW0f0O0`0U0D0
+  aa685 RW0f0O0`0U0D0
+  aa6a5 RW0f0O0`0U0D0
+  aa6b6 Bf;R
+  aa6bf RW0f0O0`0U0D0
+  aa6d9 RW0f0O0`0U0D0
+  aa6f5 gW0j0D0
+  aa707 _g0Y0
+  aa716 S0n0
+  aa726 d0K0
+  aa72b 0~0[0
+  aa745 TL0ckW0D0K0i0F0K0
+  aa75a W0f0`0U0D0
+  aa76b RHQn0
+  aa781 0n0zzM0
+  aa792 W0f0D0~0Y0
+  aa7a9 O(u-Nn0_0
+  aa7bd 0~0[0
+  aa7d1 O(u-N~0_0o0
+  aa7e5 \(un0_0
+  aa7f7 0~0[0
+  aa811 0-Nk0
+  aa819 gW0j0D0
+  aa825 0L0zv
+  aa82b uW0~0W0_0
+  aa847 0-Nk0
+  aa84f gW0j0D0
+  aa85b 0L0zv
+  aa861 uW0~0W0_0
+  aa8a6 W0~0Y0K0?
+  aa925 0~0[0
+  aa945 0k0o0
+  aa951 0~0[0
+  aa985 0~0[0
+  aa9aa L0!q
+  aa9af Rg0Y0
+  aa9c3 Ok01YWeW0~0W0_0
+  aa9f7 0o0B0
+  aa9fd 0~0[0
+  aaa03 0g0W0_0
+  aaa14 x0n0
+  aaa1f 0-Nk0
+  aaa2f 0L0zv
+  aaa35 uW0~0W0_0
+  aaa4c d0K0
+  aaa51 0~0[0
+  aaa57 0g0W0_0
+  aaa68 k0ckW0O0j0D0
+  aaa77 0L0+T~0
+  aaa7f 0f0D0~0Y0
+  aaa8e D0f0D0
+  aaaa1 YY0N0
+  aaab8 Q0~0[0
+  aaabf 0g0W0_0
+  aaad0 x0n0
+  aaadf b&TU0
+  aaae5 0~0W0_0
+  aaaf0 ckW0O0j0D0
+  aab0b 0L0 
+  aab23 0f0D0~0W0_0
+  aab33 s(Wn0
+  aab4c o0JRd
+  aab52 g0M0~0[0
+  aab5b 0g0W0_0
+  aab71 bg0M0~0[0
+  aab7b 0g0W0_0
+  aab83 0]0n0
+  aab93 0o0D0c0q0D0g0Y0
+  aabb3 0k01YWeW0~0W0_0
+  aabcc x0n0
+  aabd7 0-Nk0
+  aabf7 0L01XJTU0
+  aac01 0~0W0_0
+  aac12 x0n0
+  aac1d 0-Nk0qQ	gU
+  aac29 SL0zv
+  aac2f uW0~0W0_0
+  aac42 x0n0
+  aac4d 0-Nk0
+  aac5b SL0zv
+  aac61 uW0~0W0_0
+  aac74 x0n0
+  aac7f 0-Nk0
+  aac8b 0L0D0c0q0D0k0j0
+  aac9b 0~0W0_0
+  aacac n0+g>\
+  aacc3 0F0h0W0~0W0_0
+  aacdb 0o0B0
+  aace1 0~0[0
+  aace7 0g0W0_0
+  aacf8 x0n0
+  aad03 0-Nk0
+  aad13 0L0zv
+  aad19 uW0~0W0_0
+  aad35 0-Nk0
+  aad41 0F0h0W0~0W0_0
+  aad58 n0+g>\
+  aad6f 0F0h0W0~0W0_0
+  aad8f 0-Nk0
+  aad9b 0F0h0W0~0W0_0
+  aadb2 n0b_
+  aadb7 _L0ckW0O0B0
+  aadc3 0~0[0
+  aadd9 gW0j0D0
+  aadf1 0g0D0~0Y0
+  aae07 Nckj0
+  aae19 0g0D0~0Y0
+  ab390 <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  ab3db   <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+  ab413     <security>
+  ab423       <requestedPrivileges>
+  ab440         <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+  ab4a0       </requestedPrivileges>
+  ab4be     </security>
+  ab4cf   </trustInfo>
+  ab4df </assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADD
+  ab608 &080c0n0
+  ab61b 1%1S1a1
+  ab627 1?2U2
+  ab631 2C3P3
+  ab667 :7:B:r:;<
+  ab688 30@0
+  ab6a7 :*:[:h:
+  ab6af >/?<?
+  ab6c5 1F1X1u1
+  ab6dd 2 2f2
+  ab6ef 3 3$3(3,3034383<3R3
+  ab711 4!4o4
+  ab719 4V5h5
+  ab721 6#6.696K6W6b6
+  ab741 8$8V8h8
+  ab74d 9$9B9S9f9
+  ab75f :)?8?L?
+  ab781 0&181
+  ab791 2'222x2
+  ab7ab 4F4X4
+  ab7b7 515B5U5s5
+  ab7d1 <R=d=p={=
+  ab7e3 =8>C>n>y>
+  ab7ef >9?D?s?~?
+  ab80b 0&090v0
+  ab815 1*1;1N1f1u1
+  ab877 2)3B3e3
+  ab883 3&434A4i4v4
+  ab8cf ;U<`<u<
+  ab8f9 > ?6?c?
+  ab90b 0)080@0G0V0]0i0p0
+  ab927 091M1
+  ab931 292L2g2
+  ab939 2#3>3
+  ab949 4S5d5
+  ab957 536B6O6
+  ab96d 8m8)9<9^9
+  ab98d =T>_>
+  ab9af 4I5S5i5{5
+  ab9d7 :F=f=
+  ab9df >c>p>s?
+  ab9fb 000A0[0
+  aba15 78738B8V8
+  aba29 9"909
+  aba39 <&<:>a>
+  aba43 >:?e?
+  aba5b 081=2
+  aba67 4,4z4
+  aba7b 7#727F7
+  aba8f =S?b?q?
+  abaad =S>d>
+  abac1 ?+?E?
+  abad7 132D2j2q2
+  abb01 3M4[4u4
+  abb15 727V7h7
+  abb3f 2,333D3H3L3P3
+  abb4d 385H5
+  abb61 :#:[:f:~:
+  abb6f :C;K;
+  abb75 ;%=a=
+  abb8b 0#0(0-020n0
+  abba9 161l1|1
+  abbb5 2t3x3|3
+  abbe9 6 6$6(6
+  abc03 9Q9h9
+  abc13 9::Q:w:
+  abc1f ;];v;
+  abc2d <5<F<X<
+  abc43 =A=L=
+  abc4f =?>R>m>{>
+  abc61 >.?F?X?x?
+  abc78 %0V0h0
+  abc87 061H1t1
+  abc97 2(2T2_2y2
+  abca9 313K3b3s3
+  abcb7 444?4Y4p4
+  abcc9 5&5=5N5
+  abcd5 616S6^6
+  abce9 747N7e7
+  abcff 9+9D9[9z9
+  abd11 :,:7:v:
+  abd1b :6;E;
+  abd2b <<<G<c<u<
+  abd3b <<=S=
+  abd51 ?#?8?@?
+  abd65 040?0Y0p0
+  abd75 0:1f1x1
+  abd93 313H3_3p3
+  abd9d 3V4h4
+  abdad 5;6R6\6s6
+  abdd3 7D7O7i7
+  abde3 8!8;8R8f8}8
+  abdf5 9(9J9a9{9
+  abe09 91:@:n:
+  abe1d ;);@;
+  abe29 <!<;<R<f<}<
+  abe3d =6=H={=
+  abe49 =&>Q>a>q>
+  abe65 ?!?.?5?n?
+  abe85 1'2@2{2
+  abea3 434E4
+  abebb 7*747C7
+  abec5 8#818c8n8
+  abed7 9!9:9!:3:D:q:
+  abee5 :D;J;c;
+  abefb >J>b>w>
+  abf05 ?6?R?
+  abf17 0!0@0[0b0p0y0
+  abf29 0C1Q1j1
+  abf4b 3*343?3e3p3}3
+  abf63 455=5f5x5
+  abf79 666>6J6v6
+  abf8d 7+767W7b7o7w7
+  abfb1 8O8Z8o8z8
+  abfc9 9#9?9J9
+  abfe5 ;B;L;W;f;q;
+  abffb < <A<L<a<t<
+  ac00b <*=5=a=l=y=
+  ac021 >$>9>G>R>k>y>
+  ac039 ?'?7?v?
+  ac057 0)0V0h0
+  ac06f 1,171L1W1r103F3X3
+  ac08d 4)4/484H4S4d4m4x4
+  ac0b1 5,575H5{5
+  ac0cb 6.696D6u6
+  ac0e3 7Y8d8
+  ac0ef 9N9Y9o9~9
+  ac0ff :(:1:<:P:_:p:
+  ac113 :&;i;
+  ac125 <!=0=
+  ac13b >.>E>K>Q>Y>b>k>s>|>
+  ac15f ?$?/?C?S?^?o?x?
+  ac18b 0$0/0@0
+  ac1a1 1%101Y1d1w1
+  ac1c9 335F5
+  ac1d7 7`7f7o7x7
+  ac1e9 7G9T9
+  ac1fb :U:f:|:
+  ac217 <"<2<;<F<R<
+  ac225 =7=B=p=
+  ac239 >6>E>m>x>
+  ac269 0E1J1P1n1	2
+  ac27d 31363<3F3
+  ac289 4#474
+  ac2a9 6+676B6g6
+  ac2bd 9C:P:b:
+  ac2cf ;!;3;Y;s;
+  ac2e7 <0<V<h<
+  ac2fb =A=L=h=s=
+  ac311 >0>V>h>
+  ac325 ?1?<?\?g?x?
+  ac343 0$0V0h0
+  ac357 1A1L1h1s1
+  ac36b 2'282f2x2
+  ac37f 3(3Q3\3j3u3
+  ac397 4J4z4
+  ac3ab 4C5P5k5}5
+  ac3c1 6'6z6
+  ac3d1 ;-<;<E<K<Q<W<
+  ac3f7 6I8&;-;
+  ac3ff ;f<x<G?N?
+  ac427 1b1i1x1
+  ac42f 1"2v2
+  ac43f 3&383i3t3
+  ac451 3k4v4
+  ac45b 5(5V5a5
+  ac47d 7F7X7
+  ac48b 7g8~8
+  ac4a3 ;!;,;P;Y;d;
+  ac4c1 <J<P<>=C=H=M=R=W=\=
+  ac4df ?0?a?
+  ac4f5 0$0:0c0h0
+  ac4ff 0G5L5
+  ac507 5%6:6O6a6s6
+  ac519 :/:S:
+  ac533 =>>C>u>z>L?Q?o?
+  ac54c @0E0g0n0
+  ac55b 1,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+  ac5a9 3 3$3(3,3034383a3n3~3
+  ac5c3 3&5-5k:
+  ac5cd ;5;<;&<3<C<H<
+  ac5ef = =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+  ac644 U0[0n1s1
+  ac64f 1 2%2
+  ac66b 575<5
+  ac677 7'8,8
+  ac67f 8;9@9
+  ac693 <"=)=9=]=C>H>
+  ac6b4 X0]0`1e1
+  ac6c5 3\3a3
+  ac6cb 3,5`5e5z5\7
+  ac6db 7,8\8a8
+  ac6e7 :7<O=
+  ac6f9 ?s?z?
+  ac70d 1B1_1)2.2
+  ac71d 4$4(4,4044484<4@4D4H456;6E6K6Q6o6
+  ac757 :3<><D<J<U<w<
+  ac785 > >$>(>,>
+  ac791 >1?A?
+  ac7a5 0%0G0|0
+  ac7cb 3E3J3
+  ac7df 5 5$5(5,5054585<5@5D5H5L5
+  ac811 7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+  ac88f 8I8c8
+  ac8bb ;!<?<}<
+  ac8c7 <r=y=
+  ac8d9 =@>F>
+  ac8e1 ?L?X?q?
+  ac8fb 010o0
+  ac909 1(1A1|1
+  ac91f 2 2:2D2N2^2n2x2
+  ac937 4v4{4
+  ac953 9`9e9
+  ac95f 9N:S:~:
+  ac96b :n;s;
+  ac973 ;:<?<
+  ac97d =+=V=[=}=
+  ac9b1 181=1^1c1
+  ac9bf 1=2B2K3P3
+  ac9d1 4T5y5
+  ac9d7 6)6T6Y6
+  ac9df 7&7Y7^7
+  ac9f5 >$>6>D>\>r>w>
+  aca0f ?'?C?H?X?\?`?d?h?l?p?t?x?|?
+  aca51 2w2|2
+  aca5b 3;3@3
+  aca6d 455:5[5
+  aca7b 5+798>8[8f8
+  aca8b 8c9w9
+  aca99 :\<a<t<g=n=
+  acaa7 =D>K>
+  acae1 4 4$4W4^4
+  acaed 4X7\7t7x7|7
+  acb03 7\8c8
+  acb19 :';.;
+  acb21 ;$>(>@>D>H>L>P>T>X>
+  acb37 > ?'?
+  acb44 D1H1`1d1h1l1p1t1x1
+  acb59 1B2|4
+  acb75 4p5d7h7
+  acb91 7Q8a9
+  acbb9 < <$<(<,<S<Z<
+  acbcb >	?|?
+  acbd8  0$0<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+  acc11 5,717(808[8Z9a9L:P:T:X:\:`:d:h:l:
+  acc53 = =$=(=,=0=z=
+  acc61 =x>|>
+  acc80 d0h0l0p0t0x0|0
+  acca3 0l1H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+  accd1 3U3Z3
+  acce5 3+404S4X4
+  accf1 5+505
+  acd05 6=6B6Z6_6
+  acd19 72777
+  acd2d 898>8
+  acd3d 8E9J9b9g9
+  acd4d 9!:&:>:C:
+  acd5f :*;/;K;P;e;j;
+  acd77 <o<t<
+  acd87 =y=~=
+  acda7 ?g?l?
+  acdc3 0&0+0V0[0s0x0
+  acddf 1M1R1j1o1
+  acdf5 2	262;2S2X2|2
+  ace45 3 3$3
+  ace4d 3T5Y5
+  ace59 576<6}6
+  ace63 6f7p7
+  ace7b 9!9-929
+  ace93 <!<&<c<h<
+  ace9f <W=\=a=
+  aceab =[>`>
+  acebf 0X0]0
+  acee7 2 2[2`2
+  acef1 2"3'3F6M6
+  acf0b 7R7W7
+  acf15 7G8L8
+  acf1d 82979w9
+  acf2b :c:h:
+  acf35 :3;8;
+  acf4b <X=]=
+  acf6d 1s1x182=2
+  acf8f 6.7e7j7
+  acfa3 9n:s:&;+;
+  acfb5 <Q=V=
+  acfbf >"?'?D?I?
+  acfd8 >0C0r0w0
+  acfe3 0 1%1
+  acfeb 1`2e2
+  acffb 5	5!6&6
+  ad005 6=7B7X8]8
+  ad015 9!:&:
+  ad01d :!;&;
+  ad02d <!<&<
+  ad037 <$=Z=
+  ad058 !1&1
+  ad063 1A2F2a2f2*4/4o4t4
+  ad077 7$8)8
+  ad07f 8$9)9
+  ad093 <$<)<+=0=
+  ad0bb :G;L;d;i;
+  ad0d3 <a<f<
+  ad0f0 '0,0
+  ad0f7 1h2m2K4V4
+  ad109 4 5$5(5,505\5`5d5h5l5p5t5x5|5
+  ad149 :7:<:Z:_:
+  ad155 :3;8;N;S;
+  ad16d =?=D=
+  ad179 >>>C>s>x>
+  ad194 E0J0
+  ad1b7 5R5W5
+  ad1bf 7e8j8
+  ad1cd 9/9J9P9V9q9
+  ad1f1 :s:y:
+  ad211 ;(<m<
+  ad21f =%=H=N=T=o=
+  ad23d >4>B>I>O>`>f>
+  ad25c ,1A1N1W1b1h1t1
+  ad277 2J2p2w2
+  ad289 3,353>3T3
+  ad2c1 7%7-7^7
+  ad2d1 738D8W8_8g8u8
+  ad2e9 9$9.9
+  ad2f3 91:E:Q:
+  ad315 >3>8>
+  ad321 ?T?X?\?`?d?
+  ad334 J0O0l0q0
+  ad33f 0@1E1Y1d1x1|1
+  ad359 2.2=2L2^2v2
+  ad371 3$3[3n3}3
+  ad38b 4v4{4
+  ad39f 6l6q6
+  ad3af 7 7*747>7H7R7\7f7p7
+  ad3c9 7,838J8|8
+  ad3df 8,939J9
+  ad3e9 9E;g;
+  ad3fb >p?t?x?|?
+  ad427 2!3h3S4w495
+  ad43f :	<z<
+  ad449 =`>d>h>l>p>t>x>|>
+  ad4a7 1@1E1
+  ad4b5 2F3K3^3b4g4v4
+  ad4cb 5y6~6
+  ad4d5 7k8p8
+  ad4df 9f9p9
+  ad4e5 9K:a:o:
+  ad4ef ;1;?;q;
+  ad4f9 ;+=3=
+  ad517 0f1k1
+  ad527 2x3|3
+  ad53b 4'4,4:4F4T4`4s4
+  ad557 4#5;5@5k5p5
+  ad56f 676G6W6a6k6u6
+  ad591 :/=v=
+  ad5bb 1 1$1R1W1Q2i2n2
+  ad5fb 8!8a8
+  ad603 8W9M:R:l:p:t:x:
+  ad617 :T;[;
+  ad61f ;)<J<v<
+  ad633 = =$=
+  ad63b >e>o>
+  ad659 2E2J2}2
+  ad66b 2.333r3w3
+  ad679 4[4`4x4}4
+  ad68b 8q8v8
+  ad697 8M9m9r9
+  ad6a5 9!=&=G=L=
+  ad6b7 >l>q>
+  ad6d7 081=1N1
+  ad6e7 22575
+  ad6f9 7(727<7F7P7l7
+  ad709 7l8q8
+  ad713 9"9V9[9
+  ad721 9G:L:@;
+  ad737 ;L<P<T<X<\<
+  ad751 =\=a=
+  ad763 >!>;>
+  ad793 0"0'0
+  ad7a7 1 1%1
+  ad7d1 3H4L4P4T4X4
+  ad7f7 5M6R6j6o6
+  ad81b 8#8(8
+  ad841 :':2:E:P:e:s:
+  ad857 ;/;=;`;k;
+  ad86f <1<D<W<d<
+  ad883 >:>J>q>
+  ad88b >%?e?
+  ad89d 0#090D0Z0
+  ad8a7 0k1z11393K3
+  ad8bd 515|5
+  ad8cd 506>6M6
+  ad8d5 727=7K7g7
+  ad8e3 818U8
+  ad8f1 ;N;v;
+  ad917 ?L?Z?j?
+  ad92c ^0n0
+  ad93d 1N1q1{1
+  ad967 2%2-2<2H2N2T2Z2`2f2l2
+  ad987 3N3\3t3
+  ad9a3 7>7f8
+  ad9a9 8i9x9|9
+  ad9d7 98:?:F:v:
+  ad9e3 :";R;u;
+  ada05 1 1(1f1
+  ada13 1.2H2P2
+  ada21 2@3t3
+  ada2f 4>4t4
+  ada39 5`5*6?6r6L7
+  ada4d 8"9|9
+  ada91 2"2E2
+  adab1 5S5c5
+  adabb 5)656L6
+  adad7 8-828\8y8
+  adaef :	;m;
+  adafb ;<<{<
+  adb1d 4E5O5T5
+  adb33 667;7
+  adb39 798q8
+  adb4d :N;^;e;l;6<
+  adb5b =#=9=@=P=
+  adb67 =#>.>3>
+  adb8d 171J1W1_1
+  adbab 2%3J3[3m3w3
+  adbbb 4.4=4E4W4_4n4s4|4
+  adbdb 6X6n6
+  adbe1 7!8/<3<7<;<?<C<G<K<O<S<W<[<_<c<g<k<o<s<w<{<
+  adc5d =#='=+=/=3=7=;=?=C=G=K=O=S=W=[=_=c=g=k=o=s=w={=h>
+  adc91 ?2?R?
+  adcc9 4<4P6
+  adcd5 6*7T7
+  adce3 8;8o8
+  adced 899d9
+  add11 <8<C<N<~<
+  add1d <&={=
+  add49 0.060<0A0Q0V0^0d0i0p0v0{0
+  add73 141b1y1/2\2i2
+  add8d 444D4
+  add97 5&595E5n5}7
+  adda9 848G8W8
+  addc9 <&<+<0<
+  addd5 <)=.=9=K=P=[=
+  addf1 >">(>/>5>=>D>L>T>b>j>y>
+  ade0f ?6?<?W?w?
+  ade29 0:0?0
+  ade39 1"2\2
+  ade43 2;3i3
+  ade55 3-434
+  ade5f 535A5Q5k5p5
+  ade6d 5+6=6N6d6
+  ade83 7$8>8y8
+  ade8f 9I9Z9`9q9
+  ade9b 9M:R:]:r:w:
+  adea9 :";L;
+  adeb7 <$<4<F<
+  adec3 =/?K?
+  aded8 50:0X0
+  adedf 0 1%1
+  adeeb 1D2z3
+  adef1 3'4m4
+  adef9 4L5u5
+  adf0d 637R7X7
+  adf19 9=9o9
+  adf27 :':?:
+  adf43 =7=c=u=
+  adf51 >4?=?G?`?r?y?
+  adf6f 040}0
+  adf7d 121S1`1
+  adf87 192I2R2d2~2
+  adf9d 3)3=3b3|3
+  adfb5 4,444<4B4L4Q4X4a4j4o4v4{4
+  adfe1 4#5*5>5S5
+  adff3 749(:G:n:
+  adffd ;O;\;
+  ae00f =p=v=
+  ae01d >D>w>
+  ae033 ?!?,?O?m?
+  ae04d 0>0p0
+  ae057 0"1a1
+  ae05f 182W2s2
+  ae07f 4 4?4\4
+  ae08d 565?5|5
+  ae097 6:6L6X6
+  ae0a5 6(7A7x7~7
+  ae0c9 ;,;;;O;[;g;
+  ae0ed 2)3I3{3
+  ae10d 6	6$6F6{6
+  ae121 757R9g9
+  ae129 9F:~:
+  ae135 <F=_=y=
+  ae143 >E>N>b>|>
+  ae14d ?)???
+  ae190  0 121
+  ae19b 262=2U2
+  ae1a3 2`3r3
+  ae1d4 J0U0
+  ae1eb 2?2P2
+  ae1f7 3)31373}3
+  ae20f 4X5z5
+  ae21f 6R7h7
+  ae227 7H8d8
+  ae231 9&9]9
+  ae239 93:9:
+  ae24f ;*<_<x<
+  ae271 = =$=n=t=x=|=
+  ae28b > >A>k>
+  ae2c5 1%1G1N1
+  ae2db 2*262C2g2y2
+  ae2f3 3;3j3
+  ae301 6-6@6R6
+  ae313 :5:@:W:|:
+  ae31d :(;H;M;S;W;];a;g;k;q;u;z;
+  ae349 ;1<=<k<
+  ae373 0L1{1
+  ae37f 2]2f2
+  ae3a3 748R8j<
+  ae3b9 <#=A=H=L=P=T=X=\=`=d=
+  ae3d7 =&>1>L>S>X>\>`>
+  ae3fb ?J?P?T?X?\?
+  ae427 282C2P2
+  ae437 3!3+3
+  ae43d 3=4U4Z4
+  ae447 627e7
+  ae453 9-:J:
+  ae478 S2W2[2_2c2g2k2o2s2w2{2
+  ae4bd 32383A3H3j3
+  ae4d7 4 4)4?4J4d4p4x4
+  ae4f1 5$5)5G5
+  ae4fb 5A6y6
+  ae517 7@8i8
+  ae54f <"<,<5<@<L<Q<a<f<l<r<
+  ae56d <->;>A>L>X>m>t>
+  ae58f ?"?.?4?@?O?U?^?j?x?~?
+  ae5c1 0!0G0
+  ae5dd 1J2Z2`2l2r2
+  ae609 3!3*363;3@3F3J3P3U3[3`3o3
+  ae639 4	4%4J4U4x4<5I5^5p5
+  ae659 6$6d6i6
+  ae66b 7<7f7
+  ae67f 9&9-969I9S9_9h9p9z9
+  ae6a5 :%:9:?:H:[:
+  ae6b3 ;4;B;G;
+  ae6d1 >#>)>.>7>T>Z>e>j>r>x>
+  ae710 #3/3b3
+  ae735 8$9K9T9]9i9u9
+  ae757 <r<x<
+  ae769 ==>>?
+  ae79b 6i8p8
+  ae7bd 2A4E4I4M4Q4U4Y4]4
+  ae7d1 6)6M6]9
+  ae7d9 :$<T<z<b>
+  ae7fd 1H1_1
+  ae807 3*343B3K3U3
+  ae81f 3/4d4w4
+  ae82f 5L6X6k6}6
+  ae84b 7 7G7p7
+  ae889 5+646@6w6
+  ae89d 7 7,7K7X7|7
+  ae8af 7@8H8
+  ae8bd 9D9V9
+  ae8cd :,:d:n:
+  ae8e9 <8=>=T=_=v=
+  ae8fd >/>a>z>
+  ae90d >e?k?
+  ae920 Z0}0
+  ae937 1@1{1
+  ae943 2-2h2
+  ae94f 3&3/3o3
+  ae95d 4J4R4
+  ae963 4452787
+  ae96d 9=;O;\<
+  ae988 41%2
+  ae9a3 8#8D8P8w8
+  ae9ed 3<3z3
+  ae9f7 4@5G5
+  ae9ff 5H6~6
+  aea21 =%===f=
+  aea2b =a>n>
+  aea71 =B>G>
+  aea83 ?!?'?
+  aeaa3 0*000>0G0V0[0e0s0
+  aeabb 2!2'2{2
+  aeac7 2-3]3f3
+  aeadf 4*414:4C4L4U4^4j4v4
+  aeb1b 6L6U6`6
+  aeb31 7#7,757
+  aeb3d 828y8
+  aeb51 :O:W:
+  aeb67 ;+<2<
+  aeb9d 1A2x2
+  aebd3 9N9Z9{9
+  aebe3 ;H;O;x;
+  aebf7 =/=;=I>Q>Y>a>
+  aec0f ?!?x?
+  aec29 0;1H1[1#2I3U4
+  aec45 =C>N>y>
+  aec77 2	3O3U3a3
+  aec83 4S4_4e4k4q4
+  aec8f 475@5F5K5c5}5
+  aecad 6"61686E6e6o6
+  aecbb 6E8R8
+  aecc3 879@9d9j9p9|9
+  aecdf 9$:,:8:E:L:T:\:d:m:v:
+  aed09 :P;U;
+  aed1d =&=,=<=A=Y=_=n=t=
+  aed3f >)>F>
+  aed49 ?&?0?7?R?Z?g?n?
+  aed60 (0G0
+  aed6f 7!7Z7n8y8
+  aed7f 919C9U9g9y9
+  aed91 <X<:=
+  aedab 0E0M0k0s0
+  aedb9 141c1s1
+  aedd7 5(616
+  aede3 7'7x7
+  aeded 798C8[8b8l8t8
+  aee09 ;&;G;i;
+  aee1b =?>Q>^>j>t>|>
+  aee38 .0Q0
+  aee45 3[7b7
+  aee55 8P9^9f9s9
+  aee73 ;/<N>
+  aee83 4,4B4X4`4
+  aee8f 5D6n6
+  aee95 6(799K9]9
+  aeea5 9(:n:v:
+  aeebc %2i3
+  aeecb 4!6<6
+  aeed1 617;7]7
+  aef01 1U1b1A2P2
+  aef1b 4A576?6
+  aef25 7m8s8
+  aef41 =Y>_>o>
+  aef49 ?&?V?
+  aef61 6!6%6)6-6165696=6A6N6(7B7Q7}7
+  aefb1 <U=[=g=v=
+  aefc1 =.>j>
+  aefd4 @1F1L1R1X1^1d1k1u1
+  aeffb 2)2H2e2
+  af009 3#3)383A3
+  af01d 4<4c4l4
+  af02f 5F5S5]5b5
+  af03f 6-7|7
+  af04d 859f93;<;
+  af069 <$<f<v<
+  af077 =#=0=?=D=O=]=
+  af089 >0>K>W>_>
+  af09f >"?.?6?`?m?
+  af0bb 2;2M2`2r2
+  af0cd 676T6_6v6
+  af0e3 7!8D8_8
+  af0f3 9(9[9
+  af0ff :*:[:~:
+  af109 :0;S;
+  af123 =M=h=
+  af12f =)>O>s>
+  af13d ?-?P?s?
+  af155 020R0r0
+  af165 121R1r1
+  af175 2?2b2
+  af181 2?3b3
+  af18f 4"4B4b4
+  af19f 5"5B5b5
+  af1bd 828R8r8
+  af1cb 9O9|9
+  af1dd :*;R;
+  af1ef <*=l=
+  af20d 0:0j0
+  af215 0"1J1z1
+  af221 2"2R2z2
+  af22b 3*3]3
+  af235 3!4J4|4
+  af241 5)6j6
+  af24b 6,7j7
+  af265 9+:l:
+  af26d ;2;s;
+  af27d =R=r=
+  af29d >#>(>.>:>@>D>J>N>T>X>]>b>g>l>q>v>{>
+  af2f1 ? ?&?*?0?4?9?>?C?H?M?R?W?\?a?m?y?
+  af34b 0/0:0A0G0M0Q0W0g0q0}0
+  af381 1&101:1D1N1X1c1g1n1r1x1
+  af3c5 5 5$5(5,5054585<5@5D5H5T5X5\5`5d5h5t5x5
+  af3f8 ,9P9t9
+  af457 0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+  af4d3 1$1(1D1\1t1
+  af4f3 2(24282<2@2D2H2L2
+  af513 3$343@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+  af55b 4(484X4\4`4d4h4l4p4t4x4|4
+  af5c3 5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+  af63b 6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+  af6af 7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+  af72f 8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8h8l8p8t8x8|8
+  af7ad 9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+  af807 :H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+  af873 > >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+  af8f3 ? ?$?(?,?0?
+  af947 0 0$0(0,0004080<0@0L0X0d0
+  af96d 2,2D2\2t2
+  af983 343L3d3|3
+  af997 4$484<4T4
+  af9ab 5 505D5P5`5p5
+  af9d5 6<6@6`6d6
+  af9ef 6l7|7
+  afa0d ; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+  afa5b ;8<H<X<\<`<d<h<l<p<t<x<|<
+  afa9f <l=p=t=x=|=
+  afab9 =H>X>d>t>
+  afaf5 ? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+  afb71 000@0L0P0T0X0\0`0d0
+  afb8f 14181<1@1D5H5L5P5T5X5\5`5d5h5p5t5x5|5
+  afbf9 6 6(6,64686<6@6H6L6P6X6\6`6d6h6l6p6x6|6
+  afc57 7$7(7,707T7X7\7`7d7|7
+  afcb0 004080<0064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+  afd2f 7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+  afd80 (60686@6H6P6X6`6h6p6x6
+  afdbd 7 7(70787@7H7P7X7`7h7p7x7
+  afdfd 8 8(80888@8H8P8X8`8h8p8x8
+  afe3f : :$:(:,:X:\:`:d:
+  afe89 ; ;X;\;`;d;h;l;p;t;x;|;
+  afee5 < <$<(<,<0<4<8<<<@<D<H<L<P<T<
+  aff09 =4=L=d=|=
+  aff37 ? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+  affb9 0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+  b0039 1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+  b00b9 2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+  b0139 3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+  b01b9 4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+  b0239 5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5
+  b028f 6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6
+  b0305 7 7$7(7,7074787<7@7
+  b0347 8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+  b03c7 9 9$9(9,90949
+  b03d5 : :(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+  b0433 ;@;D;
+  b0449 <$<<<@<X<h<l<
+  b0475 = =$=(=0=H=X=\=l=p=t=x=|=
+  b04ad > >$>,>D>T>X>h>l>p>x>
+  b04d9 ? ?0?4?D?H?X?\?`?h?
+  b0511 0,000D0H0L0P0T0X0\0d0|0
+  b0543 1(181<1@1H1`1d1|1
+  b057b 2 2$2(2,2024282<2@2D2H2P2h2x2|2
+  b05b1 3 3$3,3D3H3`3p3t3
+  b05e3 444D4H4X4\4`4h4
+  b0611 5,505@5D5H5L5T5l5|5
+  b0643 6 6064686@6X6h6l6|6
+  b0671 7$7(787<7@7D7H7P7h7x7|7
+  b06a7 8,8084888@8X8h8l8|8
+  b06d9 9 9(9@9D9\9l9p9t9
+  b0707 :$:4:8:H:L:T:l:|:
+  b0735 ;(;,;<;@;D;L;d;t;x;
+  b0769 <$<<<L<P<X<p<
+  b0795 =,=0=4=8=@=X=h=l=|=
+  b07c3 >$>4>8>H>L>\>`>p>t>x>
+  b07f7 ? ?8?H?L?\?`?d?h?l?t?
+  b0833 0,0<0@0P0T0X0\0`0d0l0
+  b0869 1 181H1L1T1l1|1
+  b0893 2$2(2,20282P2`2d2t2x2|2
+  b08c3 3 30343D3H3L3T3l3|3
+  b08f5 4 4$44484<4@4D4L4d4h4
+  b0923 5$5(5,50585P5`5d5t5x5|5
+  b0955 6$6<6L6P6`6d6h6l6t6
+  b0987 7,7<7@7P7T7X7\7d7|7
+  b09b9 8,808@8D8H8L8T8l8|8
+  b09eb 9 9094989<9D9\9l9p9
+  b0a1d : :$:(:,:4:L:\:`:p:t:x:|:
+  b0a53 ;4;D;H;X;\;`;d;h;l;t;
+  b0a87 <,<0<4<8<<<D<\<l<p<
+  b0abf =$=<=L=P=X=p=
+  b0ae9 >(>,>4>L>\>`>p>t>|>
+  b0b13 ?$?4?8?H?L?T?l?|?
+  b0b39 3 3@3H3\3l3t3
+  b0b5d 4$4@4\4
+  b0b81 5$5,5054585<5D5`5l5
+  b0b9d 606P6p6x6
+  b0bb9 787D7x7
+  b0bcf 8$8D8L8`8p8
+  b0beb 9(90989@9L9l9x9
+  b0c09 :$:,:P:\:d:|:
+  b0c27 ;$;,;D;L;T;\;d;x;
+  b0c49 <0<8<P<\<d<|<
+  b0c65 = =4=<=H=h=t=
+  b0c89 >(>H>P>t>
+  b0ca3 ?$?0?8?P?\?|?
+  b0ccb 0<0D0P0x0
+  b0cf1 1$101P1X1l1|1
+  b0d0d 2 2$2(2,242P2X2l2
+  b0d33 3$3D3L3p3|3
+  b0d49 404P4p4
+  b0d59 505P5\5x5
+  b0d6f 6 6@6`6|6
+  b0d85 7(747P7p7
+  b0d97 808P8p8x8|8
+  b0db3 94989T9X9`9h9p9t9|9
+  b0dd7 :0:P:p:
+  b0deb ;$;0;P;\;|;
+  b0e05 < <<<X<\<l<t<
+  b0e33 =$=8=@=D=L=T=\=p=x=
+  b0e61 >$>,>\>p>|>
+  b0e77 ? ?,?4?d?x?
+  b0e99 0(040<0l0
+  b0eb1 101<1D1t1
+  b0ec7 1$282D2L2|2
+  b0edf 2,3@3L3T3
+  b0ef7 444H4T4\4
+  b0f0f 5<5P5\5d5
+  b0f2b 686L6X6`6
+  b0f43 7@7T7`7h7
+  b0f5b 8H8\8h8p8
+  b0f71 9 9P9d9p9x9
+  b0f87 : :(:X:l:x:
+  b0f9f ;(;0;`;t;
+  b0fb5 <$<0<8<h<|<
+  b0fd3 = =,=L=T=`=
+  b0ff1 >$>0>P>\>|>
+  b1013 ?$?0?8?h?|?
+  b1035 0,080@0p0
+  b104f 141@1h1
+  b1065 202D2P2X2
+  b107d 3(30383D3d3l3t3|3
+  b109d 3$444H4\4h4p4
+  b10b7 5 5P5d5p5x5
+  b10cd 6 6(6@6L6l6x6
+  b10f3 7$7D7P7
+  b110d 8@8H8`8t8
+  b112d 9(949T9`9
+  b114d :4:@:`:l:
+  b1163 ;,;@;T;`;h;
+  b117d <H<\<h<p<
+  b1193 =(=<=P=\=d=|=
+  b11b1 > >,>L>X>
+  b11cb ? ?(?X?l?x?
+  b11ef 0,080X0`0h0t0
+  b121d 1$1<1P1\1d1|1
+  b123d 2@2T2`2h2
+  b1255 3 3@3X3l3x3
+  b126f 4$4,484X4`4l4
+  b128d 505<5D5\5h5
+  b12a9 6$606P6X6d6
+  b12c7 707<7D7d7l7t7|7
+  b12e7 8 8,848d8x8
+  b1303 9 989P9`9t9
+  b1321 :$:,:4:<:D:L:X:x:
+  b133f :$;8;D;L;|;
+  b1369 4 5D5h5
+  b1379 6@6d6
+  b1387 7<7`7
+  b1395 888\8
+  b13a3 949X9|9
+  b13b1 :0:T:x:
+  b13bf ;,;P;t;
+  b13cd <(<L<p<
+  b13ed 1 2D2h2
+  b13fd 3@3d3
+  b140b 4<4`4
+  b1419 585\5
+  b1427 646X6|6
+  b1435 707T7x7
+  b1443 8,808P8t8
+  b1453 9(9L9p9
+  b1461 :$:H:l:
+  b146f : ;D;h;
+  b147f <@<d<
+  b148f =<=`=
+  b149d >8>\>
+  b14ab ?4?X?|?
+  b14c1 000T0x0
+  b14cf 1,1P1t1
+  b14dd 2(2L2p2
+  b14eb 3$3H3l3
+  b14f9 3 4D4h4
+  b1509 5@5d5
+  b1517 6<6`6
+  b1549 < <$<,<0<8<<<D<H<P<T<\<`<h<l<t<x<
+  b1578 h6l6
+  b1587 707P7p7
+  b1595 7$8H8`9x:
+  b15b3 < <$<(<,<0<4<8<<<@<D<d<
+  b15d3 =(=l=
+  b15df = >d>
+  b15ed ?D?d?
+  b1611 0 0(000@0P0X0`0p0
+  b162b 1$1<1\1|1
+  b165f 3 3$3(343
+  b1679 8$8,848<8D8L8T8\8d8l8t8|8
+  b16a5 9X:h:x:
+  b16cf 0h0l0p0t0x0|0
+  b1727 1 2$2(2,2024282<2@2D2
+  b175b 3 3$3(3,30343
+  b17bb 5 5$5(5,505@5l5t5|5
+  b17f5 6$6,646<6D6L6
+  b1813 7"7&7*7.72767:7>7B7F7J7N7R7V7Z7^7b7f7j7n7r7v7z7~7
+  b1887 ;@;H;P;
+  b1895 <8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<
+  b18c3 =4=P=t=
+  b18d5 >0>D>\>t>
+  b18e3 ?(?H?
+  b18f4 ,0l0
+  b18ff 0 1<1`1
+  b190f 2D2d2
+  b191d 3(3L3l3
+  b192b 4 4<4T4t4
+  b193d 5,5L5l5

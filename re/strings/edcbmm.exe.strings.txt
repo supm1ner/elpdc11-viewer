@@ -1,0 +1,767 @@
+     4d !This program cannot be run in DOS mode.
+     84 5d)P5d)P5d)P<
+     93 P&d)P<
+     9b PSd)P
+     a2 RP>d)P5d(P
+     b2 DP7d)P<
+     bd d)P+6
+     c3 P4d)P<
+     cb P4d)PRich5d)P
+    1e8 .text
+    20f `.rdata
+    237 @.data
+    260 .rsrc
+    532 t$9E
+    77e j'Xf
+    784 AABBG;
+    86c v+9]
+    89b _^[]
+    a10 ~g;F
+    b37 <0|)<9~
+    b3f <@~!<F~
+    c72 GAHu
+    cc5 GCHu
+    d16 PPPPPPP
+    d20 QPPP
+   1049 .9l$
+   1091 _^][
+   10bf .9l$
+   1107 _^][
+   1131 5<0A
+   1143 PSSj
+   11ae |q9]
+   11b8 PSSj
+   133e SVWh?
+   1366 580A
+   139f bSVh?
+   13e6 G0PPS
+   141e =80A
+   1442 dWh?
+   1492 580A
+   150c WWWj
+   16d2 hh]A
+   1850 PWWW
+   1a10 t$WhT
+   1a5b HtRHtOHtLHtIh
+   1be7 5VW3
+   1bed q(9>u
+   1bf3 VhP5A
+   1c2f h`5A
+   1c34 hd5A
+   1e3c hP4A
+   1e83 8'u0
+   1ec8 <}u 
+   2308 Ph 6A
+   242f E4VP
+   2442 E4VP
+   2457 E4VP
+   2491 u7SSSSSSS
+   249d PSSS
+   24c0 E4PW
+   24d0 E4VP
+   24e3 E4VP
+   24f8 E4VP
+   2510 E4PW
+   251e u5SSSSSSS
+   252a PSSS
+   254b E4PW
+   25ef hL6A
+   25fe h06A
+   26a5 RSSSj
+   26b8 |m9]
+   2760 hL6A
+   276f hh6A
+   27ef t79E
+   2849 _^[]
+   28d0 _^[]
+   28da QQVW
+   29db P$^]
+   2a62 VVVj
+   2db0 h,'A
+   2dcc SVWP
+   30ee Y_^[
+   311d hd'A
+   3139 SVWP
+   3194 h,3A
+   3245 h 3A
+   326b h83A
+   32fa uF9]
+   3397 SSVSSW
+   3457 ?{uFW
+   3538 tn9E
+   356f ?{u5W
+   3614 Y_^[
+   378f _^[]
+   3972 t hT
+   3ab7 h`7A
+   3b05 u	9E
+   3c56 t/9^
+   3c6c Y_^[
+   3e2c hgF@
+   3ff3 s,W3
+   4062 s,W3
+   4148 thS9~
+   41af P([_^]
+   4207 P,^]
+   427c Wh$8A
+   43ac h|3A
+   4403 tvh|8A
+   440f tsht8A
+   4495 VhL8A
+   4712 h`7A
+   481b Y_^[
+   4e3e bj"Xf
+   4e86 j"Yf
+   50e0 bj"Xf
+   5128 j"Yf
+   523c jehP
+   52e2 PSh?
+   52e9 SSShX9A
+   5319 5\0A
+   5326 Sh,9A
+   538c Sh(9A
+   53dd _^[t	
+   5460 t.9Q
+   5496 QQSV
+   565b hX9A
+   5a4f Sj Z
+   5a59 0;1t|
+   7165 YY8]
+   7188 SSSSS
+   71d3 SSSSS
+   7212 tF+u
+   73e1 t	VP
+   745d 0WWWWW
+   74b3 X_^]
+   7525 0SSSSS
+   7567 _^[]
+   7589 _^[]
+   75a2 0WWWWW
+   75dc @@BBf;
+   75e3 t&Ku
+   75f0 @@BBf;
+   7660 0SSSSS
+   76ae _^[]
+   778b Y__^[
+   7883 9csm
+   7a17 h+*A
+   7a2b h4cA
+   7a78 QQSVWd
+   7cab QSVW
+   7ec9 Y__^[
+   7f0d SSSSS
+   7f2c @u]P
+   7fc2  PVj
+   8056 SSSSS
+   80f6 SVWj
+   8291 8csm
+   8367 SSSSS
+   83bd _^[]
+   8437 QSVW
+   8609 tG9}
+   8619 0WWWWW
+   8681 jXh(dA
+   8786 YQPVh
+   880b hPdA
+   8898 t&:a
+   893c ^SSSSS
+   896d ^SSSSS
+   8a8c j"^SSSSS
+   8d3f hpdA
+   8fc5 0A@@Ju
+   90c3 Fh= 
+   920f to=h
+   933d Y_^[]
+   93cd _^[]
+   94c2 Fpt"
+   952c 5l1A
+   9573 hL;A
+   95a7 5l1A
+   95ee hx;A
+   96b0 F\`BA
+   96be t$hL;A
+   96d4 hx;A
+   987a F\=`BA
+   98df Y;=(
+   9991 5t1A
+   9ce8 ^[_3
+   9df1 h eA
+   a1b1 ueSj
+   a6be @_^[
+   a6ed  VW}
+   a84b j?^;
+   aaf4 hx2A
+   aaf9 h`2A
+   ab1a $\2A
+   ab4f h@eA
+   ad93 VVVVV
+   adbc u&hhAA
+   add7 PPPPP
+   adee <v8V
+   ae03 hdAA
+   ae1a VVVVV
+   ae2b h`AA
+   ae3e VVVVV
+   ae63 VVVVV
+   ae75 h8AA
+   b37d h`eA
+   b44b URPQQh
+   b476 L$,3
+   b52e UVWS
+   b540 [_^]
+   b561 SVWj
+   b573 _^[]
+   b60f _^[]
+   b6a3 Y_^[
+   b6d5 Y_^[
+   b82f _^[]
+   b99e @_^]
+   b9af =MOC
+   b9b6 =csm
+   bad0 8csm
+   bb26 9csm
+   bbb1 ~SSV
+   bc54 j,h@fA
+   bd2d ~@;H
+   bda6 >csm
+   bdf2 hhfA
+   bee7 taSV
+   bf08 YYPV
+   bf1f t)SV
+   bfb0 Hu4j
+   c0aa >MOC
+   c102 s[S;7|G;w
+   c21f 9>u&
+   c551 tR99u2
+   c55b r,9Y
+   c5a7 @_^[]
+   c898 uNSW
+   ca8d SVW3
+   ca95 t$9}
+   caa8 WWWWW
+   cbe7 jTh gA
+   cc09 j@j ^V
+   cc98 [j@j 
+   ce4f VVVVV
+   cf8b PPPPP
+   cfb6 @u^V
+   d059 , <Xw
+   d0d7 t%HHt
+   d316 HHtXHHt
+   d406 HHty+
+   d813 RPSW
+   d85e 90tV
+   d873 >If90t
+   d963 WSj0
+   da0f WSj 
+   dbf4 h@gA
+   dc64 wIVSP
+   dd9c FVSj
+   de0f h`gA
+   de34 WWWWW
+   df5b u,9E
+   e300 8csm
+   e36b S99t
+   e4d4 t$<"u	3
+   e569 >=Yt1j
+   e57c tNVSP
+   e58f PPPPP
+   e5c7 Y[_^
+   e6bd >"u&
+   e709 < tK<	tG
+   e8a7 @@f9
+   e8ae @@f9
+   e8bb SSS+
+   e8c3 @PWSS
+   e8e0 t!SS
+   eaf2 _^[]
+   eb0b 0SSSSS
+   ebc9 u8SS3
+   ec4c 9] u
+   ec61 9]$SS
+   ecf1 5@1A
+   ed18 t)9]
+   eda8 t"SS9]
+   edf7 9] u
+   f021 9] SS
+   f3e4 v$;5
+   f406 PPPPPPPP
+   f456 PPPPPPPP
+   f524 ^_[3
+   f6d2 t+Ht
+   f6e4 PPPPP
+   f875 $tSA
+   f88a $`SA
+   f89f $DSA
+   f8bc h,SA
+   f9ba VVVVV
+   f9fe oV f
+   fa03 o^0f
+   fa1b of@f
+   fa20 onPf
+   fa25 ov`f
+   fa2a o~pf
+   fb43 SVWUj
+   fb58 ]_^[
+   fbe4 ;t$,v-
+   fc69 UQPXY]Y[
+   fd52 ~,WPV
+   fe10 98t^
+   fe1a tVPV
+   fe39 t/9U
+   feeb VVVVV
+   fffd WWWWW
+  1003e WWWWW
+  1010a VVVVV
+  10175 VVVVV
+  10688 VVhU
+  107f2 h(hA
+  1083f WWWWW
+  1096f ^SSSSS
+  109eb j"^SSSSS
+  10a39 QSWVj
+  10b6b v	N+D$
+  10bc1 WWWWW
+  10c86 <Xt	
+  10d56 u+9u
+  10df1 hHhA
+  10e1e WWWWW
+  10ea2 uaVj
+  10eb7 uL9=x
+  10fe4 5\1A
+  110e9 WWWWV
+  110fb t<Vj
+  1110c t+WWVPV
+  11179 WWWWW
+  111d2 _^[]
+  111d9 hhhA
+  11202 WWWWW
+  11293 SSSSS
+  11341 VW|[;
+  113b5 _^[]
+  11414 VVVVV
+  1163c ~%9M
+  1164f QVj	
+  1166c r 8^
+  118fc WWWWW
+  119b8 @h<TA
+  119f9 %D1A
+  11de2 h *A
+  12298 TypeLib
+  122a0 Software
+  122ac SYSTEM
+  122b4 SECURITY
+  122c4 Mime
+  122cc Hardware
+  122d8 Interface
+  122e4 FileType
+  122f0 Component Categories
+  12308 CLSID
+  12310 AppID
+  12318 Delete
+  12320 NoRemove
+  1232c ForceRemove
+  1238e Qn`a
+  12450 HKCR
+  12458 HKCU
+  12460 HKLM
+  1246c HKPD
+  12474 HKDD
+  1247c HKCC
+  12484 HKEY_CLASSES_ROOT
+  12498 HKEY_CURRENT_USER
+  124ac HKEY_LOCAL_MACHINE
+  124c0 HKEY_USERS
+  124cc HKEY_PERFORMANCE_DATA
+  124e4 HKEY_DYN_DATA
+  124f4 HKEY_CURRENT_CONFIG
+  12508 RPCSS
+  12510 Bad service request
+  125e0 .tlb
+  125e8 \Implemented Categories
+  12600 \Required Categories
+  12618 CLSID\
+  1262f FUnRegisterTypeLibForUser
+  12668 RegisterTypeLibForUser
+  126c8 Service stopped
+  126d8 Handler not installed
+  12733 FLXA
+  127c3 F\ZA
+  127ec -Service
+  127f8 ServiceParameters
+  1280c EDCBMM
+  12814 LocalService
+  12824 {545D53AD-737A-4A2F-8133-7458E2E4FCDC}
+  1284c {545D53AD-737A-4a2f-8133-7458E2E4FCDC}
+  12874 Service
+  1287c RegServer
+  12888 UnregServer
+  12930 USB Extension Unit Interface Handler
+  12958 SYSTEM\CurrentControlSet\Control\NodeInterfaces\{5A215226-3289-4156-894A-5C557CDF9664}
+  12a11 =L9o<
+  12a4c bad allocation
+  12a90 SetThreadStackGuarantee
+  12ae7  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+  12b4c EncodePointer
+  12b78 DecodePointer
+  12b88 FlsFree
+  12b90 FlsSetValue
+  12b9c FlsGetValue
+  12ba8 FlsAlloc
+  12bb4 CorExitProcess
+  12bdc runtime error 
+  12bf0 TLOSS error
+  12c00 SING error
+  12c10 DOMAIN error
+  12c20 R6034
+  12c27 An application has made an attempt to load the C runtime library incorrectly.
+  12c75 Please contact the application's support team for more information.
+  12cc0 R6033
+  12cc7 - Attempt to use MSIL code from this assembly during native code initialization
+  12d17 This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
+  12db8 R6032
+  12dbf - not enough space for locale information
+  12df0 R6031
+  12df7 - Attempt to initialize the CRT more than once.
+  12e27 This indicates a bug in your application.
+  12e54 R6030
+  12e5b - CRT not initialized
+  12e74 R6028
+  12e7b - unable to initialize heap
+  12e9c R6027
+  12ea3 - not enough space for lowio initialization
+  12ed4 R6026
+  12edb - not enough space for stdio initialization
+  12f0c R6025
+  12f13 - pure virtual function call
+  12f34 R6024
+  12f3b - not enough space for _onexit/atexit table
+  12f6c R6019
+  12f73 - unable to open console device
+  12f98 R6018
+  12f9f - unexpected heap error
+  12fbc R6017
+  12fc3 - unexpected multithread lock error
+  12fec R6016
+  12ff3 - not enough space for thread data
+  1301a This application has requested the Runtime to terminate it in an unusual way.
+  13068 Please contact the application's support team for more information.
+  130b0 R6009
+  130b7 - not enough space for environment
+  130dc R6008
+  130e3 - not enough space for arguments
+  13108 R6002
+  1310f - floating point support not loaded
+  13138 Microsoft Visual C++ Runtime Library
+  13168 <program name unknown>
+  13180 Runtime Error!
+  13190 Program: 
+  131b0 Unknown exception
+  131d4 bad exception
+  131f4 (null)
+  13221 ( 8PX
+  13229 700WP
+  13239 `h````
+  13241 xpxxxx
+  132d8  Complete Object Locator'
+  132f4  Class Hierarchy Descriptor'
+  13314  Base Class Array'
+  13328  Base Class Descriptor at (
+  13344  Type Descriptor'
+  13358 `local static thread guard'
+  13374 `managed vector copy constructor iterator'
+  133a0 `vector vbase copy constructor iterator'
+  133cc `vector copy constructor iterator'
+  133f0 `dynamic atexit destructor for '
+  13414 `dynamic initializer for '
+  13430 `eh vector vbase copy constructor iterator'
+  1345c `eh vector copy constructor iterator'
+  13484 `managed vector destructor iterator'
+  134ac `managed vector constructor iterator'
+  134d4 `placement delete[] closure'
+  134f4 `placement delete closure'
+  13510 `omni callsig'
+  13520  delete[]
+  1352c  new[]
+  13534 `local vftable constructor closure'
+  13558 `local vftable'
+  13568 `RTTI
+  13574 `udt returning'
+  13584 `copy constructor closure'
+  135a0 `eh vector vbase constructor iterator'
+  135c8 `eh vector destructor iterator'
+  135e8 `eh vector constructor iterator'
+  1360c `virtual displacement map'
+  13628 `vector vbase constructor iterator'
+  1364c `vector destructor iterator'
+  1366c `vector constructor iterator'
+  1368c `scalar deleting destructor'
+  136ac `default constructor closure'
+  136cc `vector deleting destructor'
+  136ec `vbase destructor'
+  13700 `string'
+  1370c `local static guard'
+  13724 `typeof'
+  13730 `vcall'
+  13738 `vbtable'
+  13744 `vftable'
+  137cc operator
+  137f0  delete
+  137f8  new
+  13800 __unaligned
+  1380c __restrict
+  13818 __ptr64
+  13820 __clrcall
+  1382c __fastcall
+  13838 __thiscall
+  13844 __stdcall
+  13850 __pascal
+  1385c __cdecl
+  13864 __based(
+  13fa0  !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+  14120  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+  14200 HH:mm:ss
+  1420c dddd, MMMM dd, yyyy
+  14220 MM/dd/yy
+  14234 December
+  14240 November
+  1424c October
+  14254 September
+  14260 August
+  14268 July
+  14270 June
+  14278 April
+  14280 March
+  14288 February
+  14294 January
+  142cc Saturday
+  142d8 Friday
+  142e0 Thursday
+  142ec Wednesday
+  142f8 Tuesday
+  14300 Monday
+  14308 Sunday
+  1432c GetProcessWindowStation
+  14344 GetUserObjectInformationA
+  14360 GetLastActivePopup
+  14374 GetActiveWindow
+  14384 MessageBoxA
+  14390 USER32.DLL
+  143c5 ('8PW
+  143ce 700PP
+  143e0 `h`hhh
+  143e9 xppwpp
+  143fc SunMonTueWedThuFriSat
+  14414 JanFebMarAprMayJunJulAugSepOctNovDec
+  1443c CONOUT$
+  15baa MultiByteToWideChar
+  15bc0 WideCharToMultiByte
+  15bd6 lstrlenW
+  15be2 RaiseException
+  15bf4 InitializeCriticalSection
+  15c10 DeleteCriticalSection
+  15c28 GetLastError
+  15c38 InterlockedDecrement
+  15c50 lstrlenA
+  15c5c lstrcmpiA
+  15c68 GetModuleFileNameA
+  15c7e CloseHandle
+  15c8c GetCurrentProcess
+  15ca0 GetCurrentThread
+  15cb4 InterlockedIncrement
+  15ccc GetProcAddress
+  15cde GetModuleHandleW
+  15cf2 GetCurrentThreadId
+  15d08 IsDBCSLeadByte
+  15d1a EnterCriticalSection
+  15d32 LeaveCriticalSection
+  15d4a GetCommandLineA
+  15d5c FreeLibrary
+  15d6a SizeofResource
+  15d7c LoadResource
+  15d8c FindResourceA
+  15d9c LoadLibraryExA
+  15dae GetModuleHandleA
+  15dc2 HeapDestroy
+  15dd0 HeapAlloc
+  15ddc HeapFree
+  15de8 HeapReAlloc
+  15df6 HeapSize
+  15e02 GetProcessHeap
+  15e12 KERNEL32.dll
+  15e22 CharNextA
+  15e2e CharNextW
+  15e3a LoadStringA
+  15e48 PostThreadMessageA
+  15e5e DispatchMessageA
+  15e72 GetMessageA
+  15e7e USER32.dll
+  15e8c RegDeleteKeyA
+  15e9c RegDeleteValueA
+  15eae RegCloseKey
+  15ebc RegCreateKeyExA
+  15ece RegOpenKeyExA
+  15ede RegQueryValueExA
+  15ef2 RegSetValueExA
+  15f04 RegQueryInfoKeyA
+  15f18 CopySid
+  15f22 GetLengthSid
+  15f32 IsValidSid
+  15f40 InitializeSecurityDescriptor
+  15f60 SetSecurityDescriptorOwner
+  15f7e SetSecurityDescriptorGroup
+  15f9c GetTokenInformation
+  15fb2 CloseServiceHandle
+  15fc8 OpenServiceA
+  15fd8 OpenSCManagerA
+  15fea StartServiceA
+  15ffa CreateServiceA
+  1600c DeleteService
+  1601c ControlService
+  1602e DeregisterEventSource
+  16046 ReportEventA
+  16056 RegisterEventSourceA
+  1606e SetServiceStatus
+  16082 RegEnumKeyExA
+  16092 OpenProcessToken
+  160a6 OpenThreadToken
+  160b8 RegisterServiceCtrlHandlerA
+  160d6 StartServiceCtrlDispatcherA
+  160f2 ADVAPI32.dll
+  16102 CoTaskMemAlloc
+  16114 CoTaskMemRealloc
+  16128 CoRevokeClassObject
+  1613e CoRegisterClassObject
+  16156 CoTaskMemFree
+  16166 CoCreateInstance
+  1617a StringFromGUID2
+  1618c CoUninitialize
+  1619e CoInitializeSecurity
+  161b6 CoInitialize
+  161c4 ole32.dll
+  161ce OLEAUT32.dll
+  161de RtlUnwind
+  161ea VirtualProtect
+  161fc VirtualAlloc
+  1620c GetSystemInfo
+  1621c VirtualQuery
+  1622c GetStartupInfoA
+  1623e GetCPInfo
+  1624a GetACP
+  16254 GetOEMCP
+  16260 IsValidCodePage
+  16272 TlsGetValue
+  16280 TlsAlloc
+  1628c TlsSetValue
+  1629a TlsFree
+  162a4 SetLastError
+  162b4 TerminateProcess
+  162c8 UnhandledExceptionFilter
+  162e4 SetUnhandledExceptionFilter
+  16302 IsDebuggerPresent
+  16316 VirtualFree
+  16324 HeapCreate
+  16332 Sleep
+  1633a ExitProcess
+  16348 WriteFile
+  16354 GetStdHandle
+  16364 SetHandleCount
+  16376 GetFileType
+  16384 FreeEnvironmentStringsA
+  1639e GetEnvironmentStrings
+  163b6 FreeEnvironmentStringsW
+  163d0 GetEnvironmentStringsW
+  163ea QueryPerformanceCounter
+  16404 GetTickCount
+  16414 GetCurrentProcessId
+  1642a GetSystemTimeAsFileTime
+  16444 LCMapStringA
+  16454 LCMapStringW
+  16464 GetStringTypeA
+  16476 GetStringTypeW
+  16488 GetLocaleInfoA
+  1649a InitializeCriticalSectionAndSpinCount
+  164c2 LoadLibraryA
+  164d2 SetFilePointer
+  164e4 GetConsoleCP
+  164f4 GetConsoleMode
+  16506 FlushFileBuffers
+  1651a SetStdHandle
+  1652a WriteConsoleA
+  1653a GetConsoleOutputCP
+  16550 WriteConsoleW
+  16560 CreateFileA
+  16650 .?AVCAtlException@ATL@@
+  16670 .?AVCComModule@ATL@@
+  16690 .?AV?$CAtlModuleT@VCComModule@ATL@@@ATL@@
+  166c4 .?AVCAtlModule@ATL@@
+  166e4 .?AU_ATL_MODULE70@ATL@@
+  16704 .?AVCRegObject@ATL@@
+  16724 .?AUIRegistrarBase@@
+  16744 .?AUIUnknown@@
+  1675c .?AVCComClassFactory@ATL@@
+  16780 .?AUIClassFactory@@
+  167a0 .?AV?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@
+  167e4 .?AVCComObjectRootBase@ATL@@
+  1680c .?AVCServiceModule@@
+  1682c .?AV?$CComObjectNoLock@VCComClassFactory@ATL@@@ATL@@
+  1686c .?AV?$CComObject@VCEDCBMMAccess@@@ATL@@
+  1689c .?AVCEDCBMMAccess@@
+  168b8 .?AV?$CComObjectRootEx@VCComSingleThreadModel@ATL@@@ATL@@
+  16900 .?AV?$CComCoClass@VCEDCBMMAccess@@$1?CLSID_EDCBMMAccess@@3U_GUID@@B@ATL@@
+  16958 .?AV?$IDispatchImpl@UIEDCBMMAccess@@$1?IID_IEDCBMMAccess@@3U_GUID@@B$1?LIBID_EDCBMMLib@@3U3@B$00$0A@VCComTypeInfoHolder@ATL@@@ATL@@
+  169e4 .?AUIEDCBMMAccess@@
+  16a00 .?AUIDispatch@@
+  16a18 .?AV?$CComContainedObject@VCEDCBMMAccess@@@ATL@@
+  16a70 .?AV?$CComAggObject@VCEDCBMMAccess@@@ATL@@
+  16aa8 .?AVtype_info@@
+  16adc .?AVbad_alloc@std@@
+  16af8 .?AVexception@std@@
+  16b9e                           
+  16c7e abcdefghijklmnopqrstuvwxyz
+  16c9e ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  16da2                           
+  16e89 abcdefghijklmnopqrstuvwxyz
+  16ea9 ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  174a0 .?AVbad_exception@std@@
+  17dcc HKCR
+  17dd5 	NoRemove AppID
+  17dea 		{545D53AD-737A-4A2F-8133-7458E2E4FCDC} = s 'EDCBMM'
+  17e21 		'EDCBMM.EXE'
+  17e36 			val AppID = s {545D53AD-737A-4A2F-8133-7458E2E4FCDC}
+  17e7b PHKCR
+  17e85 	EDCBMM.EDCBMMAccess.1 = s 'EDCBMMAccess Class'
+  17eba 		CLSID = s '{6E51B66C-6160-439F-B14A-73B5AD727CB4}'
+  17ef4 	EDCBMM.EDCBMMAccess = s 'EDCBMMAccess Class'
+  17f27 		CLSID = s '{6E51B66C-6160-439F-B14A-73B5AD727CB4}'
+  17f5d 		CurVer = s 'EDCBMM.EDCBMMAccess.1'
+  17f87 	NoRemove CLSID
+  17f9c 		ForceRemove {6E51B66C-6160-439F-B14A-73B5AD727CB4} = s 'EDCBMMAccess Class'
+  17ff0 			ProgID = s 'EDCBMM.EDCBMMAccess.1'
+  18017 			VersionIndependentProgID = s 'EDCBMM.EDCBMMAccess'
+  1804e 			ForceRemove 'Programmable'
+  1806d 			LocalServer32 = s '%MODULE%'
+  1808e 			val AppID = s '{545D53AD-737A-4A2F-8133-7458E2E4FCDC}'
+  180c9 			'TypeLib' = s '{479C96F9-FF99-4D80-9EC9-BF89F437E60B}'
+  18110 MSFT
+  18406 Qn`a
+  1848e stdole2.tlbWWW
+  186a7 ~EDCBMMLibWWW
+  186c0 EDCBMMAccessd
+  186d8 IEDCBMMAccessWWWd
+  186f4 RegistryDeleteNodeInterfacesKeyW
+  18720 plRetVald
+  18733 %CreateNodeInterfacesKeyForELPDCBMWWW
+  1875a EDCBMM 1.0 
+  18772 EDCBMMAccess Class
+  18786 IEDCBMMAccess InterfaceWWW
+  187ae Created by MIDL version 7.00.0500 at Thu Sep 10 15:54:12 2015
+  18c48 <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  18c93   <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+  18ccb     <security>
+  18cdb       <requestedPrivileges>
+  18cf8         <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+  18d58       </requestedPrivileges>
+  18d76     </security>
+  18d87   </trustInfo>
+  18d97 </assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPAD

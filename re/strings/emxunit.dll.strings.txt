@@ -1,0 +1,5679 @@
+     50 This program must be run under Win32
+    2f8 .text
+    31f `.data
+    348 .tls
+    370 .idata
+    397 @.edata
+    3bf @.rsrc
+    3e7 @.reloc
+    602 fb:C++HOOK
+    630 =y#F
+    66c =y#F
+    6a5 =y#F
+    6ae =y#F
+    6e7 =h#F
+    6f8 =y#F
+    774 WVPP
+    989 ZYYd
+    a99 5T:F
+    ae0 TComModule *
+    afc TInitOle *
+    bb2 hz$F
+    d18 char *
+    dba t!h6
+    dc1 hS%F
+    dc6 hI%F
+    f0c CComObjectNoLock<CComClassFactory> *
+    f3d t!hr
+   1136 t!h6
+   1220 CComObject<TExtensionUnitImpl> *
+   125a t!h6
+   1344 CComAggObject<TExtensionUnitImpl> *
+   1768 hQ&F
+   1a6c System::AnsiString
+   1a9c TRegistry *[2]
+   1ade u!hU
+   1b15 u!hX
+   1bc4 TTypedComServerRegistrarT<TExtensionUnitImpl>
+   1c18 CComAutoCriticalSection *
+   1c63 hr(F
+   1c68 hj(F
+   1c98 t!h"
+   1dc7 hX)F
+   1dcc hG)F
+   1ed5 ;Qtv
+   1efa u!he
+   1f34 u!hh
+   1fc2 QhTUF
+   2051 h&*F
+   208b hp*F
+   2090 h_*F
+   228a YPhDWF
+   2295 h4WF
+   23d4 hT+F
+   23d9 hA+F
+   254c u!h7
+   2586 u!h:
+   25b0 u!h;
+   25b7 h+,F
+   2688 ATL::CComPtr<ICatRegister>
+   272e hl,F
+   2733 hd,F
+   2948 ATL::CComBSTR
+   2994 ATL::CComPtr<ITypeLib>
+   2b00 CComBSTR *
+   2b55 jLh#-F
+   2b79 jMhe-F
+   2b80 h\-F
+   2c60 TATLModule<ATL::CComModule>
+   2cf4 TTypedComServerRegistrarT<TExtensionUnitImpl> *
+   2f75 Ph".F
+   2fcf h(.F
+   2fea Ph1.F
+   304a h2.F
+   3068 YPh;.F
+   31f8 TComInterface<ITypeLib,&GUID_NULL>
+   3258 TComInterface<ITypeInfo,&GUID_NULL>
+   32b8 TOleString
+   3300 TAPtr<char>
+   33e4 TComServerRegistrarT<TExtensionUnitImpl> *
+   344c CComPtr<ICatRegister> *
+   34a4 hA.F
+   34a9 h<.F
+   34dd hz.F
+   3538 CComPtr<ITypeLib> *
+   36f4 TComInterface<ITypeLib,&GUID_NULL> *
+   3760 h</F
+   3765 h4/F
+   37b4 TComInterface<ITypeInfo,&GUID_NULL> *
+   3819 hu/F
+   38d6 YPh<0F
+   39b8 h<$F
+   39d6 YPh=0F
+   3a09 t hM0F
+   3a3d t hW0F
+   3a71 t h^0F
+   3aa7 hc0F
+   3ae1 hh0F
+   3afd 8hp0F
+   3b1b hz0F
+   3d10 TAPtr<char> *
+   3e39 hH1F
+   3e3e h81F
+   3eb7 u!hW
+   3ee0 u!hX
+   3f54 ATL::CRegKey
+   3ff7 u!hT
+   434c hW2F
+   4351 hK2F
+   4598 TComServerRegistrarT<TExtensionUnitImpl>
+   4624 TPtrBase<char>
+   465c ATL::CComModule
+   46b0 ATL::CComAutoCriticalSection
+   46e8 TRegistry *
+   4724 ATL::CComAggObject<TExtensionUnitImpl>
+   47a0 ATL::CComObject<TExtensionUnitImpl>
+   480c ATL::CComObjectNoLock<ATL::CComClassFactory>
+   485c char
+   4894 TInitOleT<int>
+   48cc TOleString *
+   48e8 CRegKey *
+   49c4 h)3F
+   4a63 FIDispatch
+   4ab2 #;Emxunit_tlb::IExtensionUnit
+   4b14 Emxunit_tlb::IKsNodeControl
+   4b64 ATL::CComContainedObject<TExtensionUnitImpl>
+   4cef hs4F
+   4dbf FIUnknown
+   4e03 FIClassFactory
+   4e58 ATL::CComClassFactory
+   4ede u!h/
+   4ee5 hl3F
+   4eea hb3F
+   4f4b u!h:
+   502a j5hO5F
+   5335 u!hS	
+   54bd u!h:	
+   54f6 !h?	
+   54fc h;4F
+   5501 h/4F
+   55a8 ATL::CComObjectRootEx<ATL::CComMultiThreadModel>
+   561c TExtensionUnitImpl
+   5688 ATL::CComObjectRootEx<ATL::CComSingleThreadModel>
+   5700 Registry::TRegistry
+   5744 ATL::_ATL_MODULE
+   5768 TRegistrarBaseT<TExtensionUnitImpl>
+   57ce |!h_
+   5810 =x$F
+   584b h.6F
+   5850 h#6F
+   587a hf6F
+   5997 h<7F
+   5a3e t!h.
+   5a45 h}7F
+   5a4a hu7F
+   5aef u!hP
+   5b12 hDUF
+   5b30 u!hQ
+   5b3c hB8F
+   5c4c YPhtUF
+   5d85 hTj@
+   5d8c h$j@
+   5f26 hTj@
+   5f8c ATL::CComPtr<ITypeInfo>
+   5fe0 ATL::CComPtr<ITypeInfo2>
+   6014 AnsiString *
+   60f8 CComTypeInfoHolder::stringdispid ( *)[]
+   61d4 CComPtr<ITypeInfo> *
+   622c h'9F
+   6231 h"9F
+   62cc CComPtr<ITypeInfo2> *
+   6324 he9F
+   6329 h`9F
+   6404 CComTypeInfoHolder::stringdispid[]
+   6458 System::TObject
+   6494 ATL::CComObjectRootBase
+   64c4 ATL::CComCoClass<TExtensionUnitImpl,&Emxunit_tlb::CLSID_ExtensionUnit>
+   652c ATL::IDispatchImpl<Emxunit_tlb::IExtensionUnit,&Emxunit_tlb::IID_IExtensionUnit,&Emxunit_tlb::LIBID_emxunit,1,0,ATL::CComTypeInfoHolder>
+   6644 ATL::CComTypeInfoHolder::stringdispid
+   67f8 Exception &
+   6bf4 h:HF
+   6c30 huHF
+   6c35 hsHF
+   6dab YPhdUF
+   6e4c ATL::CComPtr<ICreateErrorInfo>
+   6ea8 ATL::CComPtr<IErrorInfo>
+   6f0c CComPtr<ICreateErrorInfo> *
+   6f68 hpIF
+   6f6d hkIF
+   6fc8 CComPtr<IErrorInfo> *
+   70b4 Sysutils::Exception
+   7160 Exception *
+   71c5 TOrderedList
+   722d TStack
+   7311 ZYYd
+   7317 h$}@
+   7335 	IBindHost
+   7355 UrlMon
+   7379 ZYYd
+   742d THintAction<~@
+   743e THintAction
+   7454 StdActns
+   7479 Hint
+   74d5 ZYYd
+   7549 TChangeLinkX
+   755a TImageIndex
+   7601 TCustomImageList
+   761a TCustomImageList
+   7635 ImgList
+   77d1 ZYYd
+   788e ZYYd
+   7987 R`_^[
+   79dd s,VV3
+   7a3f ZYYd
+   7a5a _^[Y]
+   7ade ZYYd
+   7afb ZYYd
+   7bbb ZYYd
+   7bd6 ^[Y]
+   7e63 S0_^[]
+   7f35 |mF3
+   7fa6 ZYYd
+   7fc3 ZYYd
+   7fe0 ZYYd
+   81b6 R ;C$|
+   81c2 R,;C(}!
+   81ec ZYYd
+   8207 ^[Y]
+   8210 :V4t
+   8238 SVWU
+   827e VX]_^[
+   8288 SVWU
+   829d |&G3
+   82c5 ]_^[
+   83cb ZYYd
+   83e8 ZYYd
+   84ac [YY]
+   84bc Bitmap
+   86e7 ZYYd
+   8714 ZYYd
+   8731 ZYYd
+   87b9 ZYYd
+   8831 $;D$
+   88bd ZYYd
+   8965 ZYYd
+   898a TContainedActionH
+   89a5 ActnList
+   89ca Category
+   89da TActionLink
+   89f0 ActnList
+   8abd TContainedAction
+   8b6b TCustomActionList
+   8b82 TCustomActionList
+   8b9e ActnList
+   8c65 TCustomAction
+   8c7a TCustomAction
+   8c92 ActnList
+   8d49 TActionLinkSV
+   8e66 R0^[
+   8fd3 ^[Y]
+   9042 |$C3
+   9068 ^[YY]
+   90d4 ;P,u
+   90f7 u*;~,u
+   915f FL^[
+   9193 R0GNu
+   91cc SVWU
+   91f4 |,F3
+   9203 f;hhu
+   9224 ]_^[
+   9428 SVWU
+   9445 |1G3
+   9472 Q@FOu
+   9487 R0]_^[
+   9490 SVWU
+   9498 :]XtF
+   94a6 |1G3
+   94d3 QDFOu
+   94e1 R0]_^[
+   94e8 SVWU
+   94f0 :]YtF
+   94fe |1G3
+   952b QHFOu
+   9539 R0]_^[
+   9540 SVWU
+   9548 ;k\tF
+   9556 |1G3
+   9583 QLFOu
+   9591 R0]_^[
+   9598 SVWU
+   95b5 |1G3
+   95e2 QPFOu
+   95f7 R0]_^[
+   9600 SVWU
+   9608 ;kdtF
+   9616 |1G3
+   9643 QTFOu
+   9651 R0]_^[
+   9658 SVWU
+   9660 f;khtG
+   966f |1G3
+   969c QXFOu
+   96ab R0]_^[
+   96b4 SVWU
+   96bc :]jtF
+   96ca |1G3
+   96f7 Q\FOu
+   9705 R0]_^[
+   97b5 ZYYd
+   97ed ZYYd
+   98cb TOleGraphic
+   98de TOleGraphicX
+   98f4 AxCtrls
+   9a25 ZYYd
+   9ab4 YZ_^[
+   9bce ZYYd
+   9c36 ZYYd
+   9cfb ZYYd
+   9d16 ^[Y]
+   9d57 ZYYd
+   9da3 ZYYd
+   9de8 tThX
+   9e48 olepro32.dll
+   9e58 OleCreatePropertyFrame
+   9e70 OleCreateFontIndirect
+   9e88 OleCreatePictureIndirect
+   9ea4 OleLoadPicture
+   9eff ZYYd
+   9f1c ^[Y]
+   9f6d ZYYd
+   9fb0 False
+   9fc0 True
+   a2e0 ZYYd
+   a2fb _^[Y]
+   a4ca ZYYd
+   a501 ZYYd
+   a56d ERegistryException
+   a5de 	TRegistryS
+   a821 ZYYd
+   a982 ZYYd
+   a9a0 ^[YY]
+   aa0c ZYYd
+   aa51 ZYYd
+   aabd EMenuError
+   aace TMenuBreak
+   aae6 mbNone
+   aaed mbBreak
+   aaf5 mbBarBreak
+   ab06 TMenuChangeEvent
+   ab1a Sender
+   ab21 TObject
+   ab2a Source	TMenuItem
+   ab3c Rebuild
+   ab44 Boolean
+   ab52 TMenuDrawItemEvent
+   ab68 Sender
+   ab6f TObject
+   ab78 ACanvas
+   ab80 TCanvas
+   ab89 ARect
+   ab8f TRect
+   ab96 Selected
+   ab9f Boolean
+   abae TAdvancedMenuDrawItemEvent
+   abcc Sender
+   abd3 TObject
+   abdc ACanvas
+   abe4 TCanvas
+   abed ARect
+   abf3 TRect
+   abfa State
+   ac00 TOwnerDrawState
+   ac16 TMenuMeasureItemEvent
+   ac2f Sender
+   ac36 TObject
+   ac3f ACanvas
+   ac47 TCanvas
+   ac50 Width
+   ac56 Integer
+   ac5f Height
+   ac66 Integer
+   ac76 TMenuItemAutoFlag
+   ac95 maAutomatic
+   aca1 maManual
+   acaa maParent
+   acba TMenuAutoFlag
+   ad81 TMenuActionLink
+   ae66 	TMenuItemt
+   ae75 	TMenuItem
+   ae8a Menus
+   aeac Actionp
+   aecd AutoHotkeysp
+   aef3 AutoLineReduction
+   af1f Bitmap
+   af40 Break
+   af60 Caption
+   af82 Checked
+   afa4 SubMenuImages
+   afcc Default
+   afee Enabled
+   b010 GroupIndex
+   b035 HelpContext
+   b05b HintT
+   b07a ImageIndex
+   b09e 	RadioItem
+   b0c3 ShortCut
+   b0e6 Visible ^C
+   b108 OnClickL
+   b12a OnDrawItem
+   b14f OnAdvancedDrawItem
+   b17c OnMeasureItem
+   b23b TMenuD
+   b246 TMenu
+   b256 Menus
+   b278 Items
+   b308 	TMainMenu
+   b319 	TMainMenu
+   b32e Menus
+   b350 AutoHotkeys
+   b376 AutoLineReduction
+   b3a1 	AutoMerge
+   b3c6 BiDiMode
+   b3e9 Images
+   b409 	OwnerDraw
+   b42e ParentBiDiMode
+   b457 OnChange
+   b466 TPopupAlignment
+   b483 paLeft
+   b48a paRight
+   b492 paCenter
+   b4a2 TTrackButton
+   b4bc tbRightButton
+   b4ca tbLeftButton
+   b4de TMenuAnimations
+   b4fb maLeftToRight
+   b509 maRightToLeft
+   b517 maTopToBottom
+   b525 maBottomToTop
+   b533 maNone
+   b542 TMenuAnimation
+   b5e9 TPopupMenu
+   b5fa TPopupMenu
+   b60f Menus
+   b630 	Alignment
+   b655 AutoHotkeys
+   b67b AutoLineReduction
+   b6a6 	AutoPopup
+   b6cb BiDiMode
+   b6ee HelpContext
+   b714 Images<
+   b735 MenuAnimation
+   b75c 	OwnerDraw
+   b781 ParentBiDiMode
+   b7aa TrackButton
+   b7d0 OnChange ^C
+   b7f3 OnPopup
+   b85d TPopupList
+   b8c1 TMenuItemStack
+   b8d8 1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZ
+   bbb4 ZYYd
+   bc4a SVW3
+   bd06 ZYYd
+   bd28 _^[YY]
+   be7e @3:E
+   be9b @3:E
+   bf3a :B,t
+   bf6a :B-t
+   bf9a ;BHt
+   bffe ;B4t
+   c02f f;BTt
+   c062 :B2t
+   c08a ;B0t
+   c10d pH^[
+   c238 ^[Y]
+   c2fa SVW3
+   c525 CDPVj
+   c533 ZYYd
+   c5fe [YY]
+   c63a ZYYd
+   c655 ^[Y]
+   c740 SVWUQ
+   c758 |@F3
+   c75d ;,$}
+   c76b :X3s&
+   c785 :X3v
+   c794 X3ENu
+   c79a Z]_^[
+   c820 ShortCutText
+   c836 SVW3
+   ca03 ZYYd
+   ca8d SVW3
+   ce43 ZYYd
+   d2d5 ZYYd
+   d2f0 _^[Y]
+   d30d SVW3
+   d6c8 ZYYd
+   db7f ZYYd
+   db9a _^[Y]
+   dcbe Y_^[
+   dd4a SVW3
+   df0a ZYYd
+   df48 :P<t
+   df7b Q8^[
+   dfb2 P3:S3u
+   dfcf :^,tB
+   e023 :^-tg
+   e08d Q8_^[
+   e09b :^3t1
+   e124 f;PTt
+   e138 :P2t
+   e148 ;P4t
+   e1e9 ^[Y]
+   e210 SVWU
+   e218 :].tJ
+   e234 |%G3
+   e265 Q8]_^[
+   e27c SVWU
+   e2b3 CP;h
+   e2c5 @3:F3v
+   e322 Q8]_^[
+   e393 Q8_^[
+   e49c Vx^[
+   e5c0 Q8^[
+   e5ea R<FKu
+   e66f :S1t
+   e9b0 ;Ppu
+   ea60 |1F3
+   ea8d W8CNu
+   eaa4 _^[]
+   eab2 SVW3
+   ebb5 ZYYd
+   ef04 |2C3
+   ef32 W`FKu
+   f013 ZYYd
+   f048 ZYYd
+   f0a8 :P/t
+   f0dc SVWU
+   f20f $YZ]_^[
+   f218 :P0t
+   f283 QSVW
+   f310 _^[Y]
+   f3cf QSVW
+   f3ff ;C(t
+   f433 |$F3
+   f45c _^[Y]
+   f494 SVWUQ
+   f4fb Z]_^[
+   f666 @X;E
+   f6d5 ZYYd
+   f702 _^[YY]
+   f798 ZYYd
+   f811 D$(P
+   f9b0 :P4t
+   fa10 ZYYd
+   fab3 f#C f
+   facd S0^[]
+   fae0 ;P<u
+   fb3c ;w<u
+   fc84 ZYYd
+   fe2b QSVW
+   fec7 _^[Y]
+   fed0 :P$t
+   fee4 :P5t
+   ff5c :PLt
+   ff7f QSVW
+   ffcc _^[Y]
+   fff8 I\;J(u
+  1004b QSVW
+  1006a ZYYd
+  1008b _^[Y]
+  1009a SVW3
+  10178 |tC3
+  103b4 ZYYd
+  103e3 ZYYd
+  104d2 ZYYd
+  104fe ZYYd
+  1051b ZYYd
+  10551 |>C3
+  10569 R4;F
+  105ad ZYYd
+  10774 SVWU
+  1083f YZ]_^[
+  10848 SVWU
+  10859 |#F3
+  1087e ]_^[
+  1096a S0_^[
+  109ac <&uO
+  10a10 SVWU
+  10a6e ]_^[
+  10ab4 ZYYd
+  10ad6 ^[YY]
+  10bc8 ZYYd
+  10c88 ZYYd
+  10cae EInvalidGraphicOperation
+  10cd1 Graphics
+  10ce2 TFontStylesBase
+  10cfe TPenMode
+  10d14 pmBlack
+  10d1c pmWhite
+  10d24 pmNop
+  10d2a pmNot
+  10d30 pmCopy	pmNotCopy
+  10d41 pmMergePenNot
+  10d4f pmMaskPenNot
+  10d5c pmMergeNotPen
+  10d6a pmMaskNotPen
+  10d77 pmMerge
+  10d7f pmNotMerge
+  10d8a pmMask	pmNotMask
+  10d9b pmXor
+  10da1 pmNotXor
+  10db2 TBrushStyle
+  10dcb bsSolid
+  10dd3 bsClear
+  10ddb bsHorizontal
+  10de8 bsVertical
+  10df3 bsFDiagonal
+  10dff bsBDiagonal
+  10e0b bsCross
+  10e13 bsDiagCross
+  10e25 	TFillMode
+  10e3d fmAlternate	fmWinding
+  10e5a TColor
+  10eb9 EInvalidGraphic
+  10f15 EInvalidGraphicOperation
+  10f36 TFontPitch
+  10f4d 	fpDefault
+  10f58 fpVariable
+  10f63 fpFixed
+  10f71 	TFontName
+  10f82 TFontCharset
+  10f9e TFontStyle
+  10fb6 fsBold
+  10fbd fsItalic
+  10fc6 fsUnderline
+  10fd2 fsStrikeOut
+  10fe6 TFontStyles
+  10ffd 	TPenStyle
+  11015 psSolid
+  1101d psDash
+  11024 psDot	psDashDot
+  11034 psDashDotDot
+  11041 psClear
+  11049 psInsideFrame
+  110b9 TGraphicsObject
+  110ce TGraphicsObject
+  110e8 Graphics
+  110fa IChangeNotifier
+  1111f Graphics
+  1119f TFont
+  111aa TFontx
+  111ba Graphics
+  111df CharsetT
+  11201 Color
+  11221 Heightl
+  11242 Name0
+  11261 Pitch
+  11281 Size
+  112a0 Style
+  11301 TPen
+  1130e TPen
+  1131d Graphics
+  11342 Color
+  11362 Mode
+  11381 Style
+  113a1 Width
+  11401 TBrush
+  1140e TBrush
+  1141f Graphics
+  11444 Color
+  11464 Style
+  114d1 TCanvas
+  114de TCanvas
+  114f0 Graphics
+  11515 Brush
+  11535 CopyMode
+  11558 Font
+  11631 TGraphic
+  11642 TGraphic
+  11655 Graphics
+  116d9 TPicture
+  116ea TPicture
+  116fd Graphics
+  11759 TSharedImage
+  117b9 TMetafileImage
+  11874 	TMetafile
+  11885 	TMetafile
+  1189a Graphics
+  118f5 TBitmapImage
+  119bd TBitmap
+  119ca TBitmapP#A
+  119dc Graphics
+  11a39 TIconImage
+  11af1 TIcon
+  11afe TIcon
+  11b0e Graphics
+  11b79 TResourceManager
+  11cd8 ZYYd
+  11cf6 ^[YY]
+  11d6f ZYYd
+  11e01 ZYYd
+  11e1c _^[YY]
+  11e27 QSVW
+  11e6c ZYYd
+  11e87 _^[Y]
+  11edb ZYYd
+  11ef6 ^[Y]
+  11f65 ZYYd
+  11fa0 ^[YY]
+  11fb0 clBlack
+  11fc0 clMaroon
+  11fd4 clGreen
+  11fe4 clOlive
+  11ff4 clNavy
+  12004 clPurple
+  12018 clTeal
+  12028 clGray
+  12038 clSilver
+  1204c clRed
+  1205c clLime
+  1206c clYellow
+  12080 clBlue
+  12090 clFuchsia
+  120a4 clAqua
+  120b4 clWhite
+  120c4 clScrollBar
+  120d8 clBackground
+  120f0 clActiveCaption
+  12108 clInactiveCaption
+  12124 clMenu
+  12134 clWindow
+  12148 clWindowFrame
+  12160 clMenuText
+  12174 clWindowText
+  1218c clCaptionText
+  121a4 clActiveBorder
+  121bc clInactiveBorder
+  121d8 clAppWorkSpace
+  121f0 clHighlight
+  12204 clHighlightText
+  1221c clBtnFace
+  12230 clBtnShadow
+  12244 clGrayText
+  12258 clBtnText
+  1226c clInactiveCaptionText
+  1228c clBtnHighlight
+  122a4 cl3DDkShadow
+  122bc cl3DLight
+  122d0 clInfoText
+  122e4 clInfoBk
+  122f8 clNone
+  1236c ANSI_CHARSET
+  12384 DEFAULT_CHARSET
+  1239c SYMBOL_CHARSET
+  123b4 MAC_CHARSET
+  123c8 SHIFTJIS_CHARSET
+  123e4 HANGEUL_CHARSET
+  123fc JOHAB_CHARSET
+  12414 GB2312_CHARSET
+  1242c CHINESEBIG5_CHARSET
+  12448 GREEK_CHARSET
+  12460 TURKISH_CHARSET
+  12478 HEBREW_CHARSET
+  12490 ARABIC_CHARSET
+  124a8 BALTIC_CHARSET
+  124c0 RUSSIAN_CHARSET
+  124d8 THAI_CHARSET
+  124f0 EASTEUROPE_CHARSET
+  1250c OEM_CHARSET
+  1255a Tj<V
+  125e5 `_^[
+  126b1 Uh?1A
+  126c9 Uh"1A
+  1270e ZYYd
+  12714 h)1A
+  1272b ZYYd
+  12731 hQ1A
+  12751 [YY]
+  127a1 ZYYd
+  127ea Uh]3A
+  12815 Uh53A
+  1291f ZYYd
+  12925 h<3A
+  12944 ZYYd
+  1294a hd3A
+  12974 Default
+  12bb1 Uh#6A
+  12bf2 ZYYd
+  12c0f ZYYd
+  12c15 h56A
+  12c35 [YY]
+  12c85 ZYYd
+  12cf5 UhZ7A
+  12d44 ZYYd
+  12d4a ha7A
+  12eab ZYYd
+  12ec8 ZYYd
+  12eee [YY]
+  12f28 UhY9A
+  12f45 ZYYd
+  12f4b h`9A
+  1307b ZYYd
+  13203 QSVW
+  13276 _^[Y]
+  13492 $YZ^[
+  134b0 YZ^[
+  134ee ZYYd
+  135a0 YZ_^
+  1360f _^[]
+  136eb YZ^[
+  137d7 E8OF
+  1391f UhbCA
+  1394e ZYYd
+  13954 hiCA
+  139f1 ZYYd
+  13a4f UhrEA
+  13aca ZYYd
+  13b54 ZYYd
+  13b5a hyEA
+  13c66 ZYYd
+  13c6c h?HA
+  13ca8 Uh8HA
+  13d43 PVSj
+  13d63 E$PVSj
+  13e0e ZYYd
+  13e14 h?HA
+  13ef6 YZ_^[
+  13f8c UhQJA
+  1403a ZYYd
+  14040 hXJA
+  140db ZYYd
+  140fc [YY]
+  141a8 SVWQ
+  141b9 t6Tj
+  141f3 $Z_^[
+  142b9 ZYYd
+  14373 ZYYd
+  14391 ZYYd
+  14440 ~	;]
+  1444d _^[YY]
+  1447f UhKQA
+  144df Uh=OA
+  14526 ZYYd
+  1452c hDOA
+  145e2 Uh+QA
+  146f1 ZYYd
+  14711 ZYYd
+  14717 h2QA
+  14734 ZYYd
+  1473a hRQA
+  14784 TjTP
+  14820 C ;C$s
+  14853 T_^[
+  148f0 UhaSA
+  14937 ZYYd
+  1493d hhSA
+  14a19 Uh_UA
+  14b27 ZYYd
+  14b2d hfUA
+  14b68 ZYYd
+  14c5a @DPU
+  14c73 [YY]
+  14c80 Data
+  14d88 ZYYd
+  14da5 ZYYd
+  14e08 ZYYd
+  14e0e h#XA
+  14e93 ZYYd
+  14eda TFileFormat
+  14f5d TFileFormatsList
+  14f75 QQQQSV
+  14f8d UhMZA
+  15034 ZYYd
+  1503a hTZA
+  150a4 SVWU
+  150eb ]_^[
+  150f6 SVW3
+  15108 Uhs[A
+  1515f ZYYd
+  15165 hz[A
+  1518d SVW3
+  151ee ZYYd
+  151f4 h	\A
+  15215 =\OF
+  1529b QSVW
+  152f7 Uh(]A
+  15320 ZYYd
+  1533f _^[Y]
+  1541a SVW3
+  15495 ZYYd
+  15507 ZYYd
+  1550d h"_A
+  1561d Ph,_A
+  15639 [YY]
+  15648 Data
+  1579c SVWU
+  1582a ]_^[
+  15860 3TjdP
+  1586a kD$TdP
+  15871 D$PP
+  15950 3TjdP
+  1595a kD$PdP
+  15961 D$LP
+  15a08 SVWQ
+  15a6e Z_^[
+  15a9a  EMFt
+  15ab5 Uh4eA
+  15b1d ZYYd
+  15b23 h;eA
+  15c9c ZYYd
+  15cd4 Uh2gA
+  15d19 ZYYd
+  15d1f h9gA
+  15d39 _^[YY]
+  15d48 .wmf
+  15d97 ?TjdR
+  15da2 D$LPkD$XdPV
+  15df9 P ;p
+  15e87 ?TjdR
+  15e92 D$HPkD$TdPV
+  15f19 |$( EMFt
+  15f2a d_^[
+  15fb4 SVWQ
+  16030 Z_^[
+  1609d ZYYd
+  160bb ^[YY]
+  161c8 ZYYd
+  161e8 ZYYd
+  162ba _^[]
+  16329 TBitmapCanvas
+  1633e TBitmapCanvas
+  16356 Graphics
+  163c2 ZYYd
+  163e8 ZYYd
+  16429 Uh|nA
+  16466 ZYYd
+  16483 ^[Y]
+  16570 ZYYd
+  165b0 UhopA
+  1665b ZYYd
+  16661 hvpA
+  16676 ^[Y]
+  167ca ZYYd
+  16b47 @ ;E
+  16b8e ZYYd
+  16bc8 UhIxA
+  16bd6 Uh8xA
+  16dd7 ZYYd
+  16df5 ZYYd
+  16e1f ZYYd
+  16e25 h?xA
+  16e41 ZYYd
+  16e63 ZYYd
+  16f2f PjTS
+  170ae ZYYd
+  170df ZYYd
+  17158 =$MF
+  171f2 Uhx|A
+  17262 ZYYd
+  172e1 Uh?}A
+  172ec  ;5d
+  17323 @pPj
+  17337 ZYYd
+  17560 ZYYd
+  175d5 ZYYd
+  17645 t%;C
+  1766a C,^[
+  176bb F0p}A
+  176c2 C$^[
+  17790 R HP
+  178b0 SVWU
+  17963 ]_^[
+  179a1 PjTS
+  17a8f ZYYd
+  17ae1 ZYYd
+  17b05 _^[YY]
+  17b10 SVWQ
+  17b32 Z_^[
+  17ca0 (u-f
+  17d79 =$MF
+  17e57 ZYYd
+  17e94 ZYYd
+  17f16 ZYYd
+  17f38 ZYYd
+  17fcc ZYYd
+  17fed ZYYd
+  18099 <$BMt
+  180b4 d_^[
+  180ca s ;~
+  180f2 PjTW
+  1814f ZYYd
+  18180 SVWU
+  181cd t	;G
+  18208 WpRj
+  18297 WpRj
+  182b2 T]_^[
+  182c3 s ;~ t8
+  182e8 |$ T
+  18304 T_^[
+  18359 D$$f
+  1835e D$&f
+  18384 T_^[
+  1839a C ;x
+  18408 FpPj
+  1841b ZYYd
+  1846b s ;~
+  184ac T_^[
+  184bc SVWU
+  185e1 D$*Ph
+  186dc T$"f
+  186e5 T$$f
+  18785 ]_^[
+  1880a ZYYd
+  18af5 ZYYd
+  18bab ZYYd
+  18bdf QSVW
+  18c14 ZYYd
+  18c47 C _^[Y]
+  18d58 \$4Vj
+  18d6c SVWjH
+  18e2d TPatternManagerSV
+  18f45 ZYYd
+  18f63 _^[YY]
+  19043 ZYYd
+  190a3 ZYYd
+  191d9 ZYYd
+  192f2 TCustomFrame
+  19309 Forms
+  19316 TCustomForm
+  1932c Forms
+  1933a TForm
+  1934a FormsO
+  1936c Action4
+  1938d ActiveControl
+  193b5 Align
+  193d5 Anchors
+  193f7 AutoScroll
+  1941c AutoSize
+  1943f BiDiMode
+  19462 BorderIcons
+  19488 BorderStyle,{B
+  194ae BorderWidth
+  194d4 Caption
+  194f6 ClientHeight
+  1951d ClientWidthT
+  19543 Color
+  19563 Constraints
+  19589 Ctl3D
+  195a9 UseDockManagerT
+  195d2 DefaultMonitor
+  195fb DockSite
+  1961e DragKindToB
+  19641 DragMode
+  19664 Enabled
+  19686 ParentFont
+  196ab Font
+  196c9 	FormStyle
+  196ee Height
+  1970f HelpFile
+  19732 HorzScrollBar
+  1975a Icon
+  19779 KeyPreview
+  1979e Menu
+  197bd OldCreateOrderp
+  197e6 ObjectMenuItem
+  1980f ParentBiDiMode
+  19838 PixelsPerInch
+  1985f 	PopupMenu
+  19884 Position
+  198a7 PrintScale
+  198cc Scaled
+  198ed ShowHint
+  19910 VertScrollBar
+  19938 Visible
+  1995a Width
+  1997a WindowStatep
+  199a0 WindowMenu ^C
+  199c5 OnActivate
+  199ea OnCanResize ^C
+  19a10 OnClick
+  19a32 OnClose 
+  19a54 OnCloseQuery,vB
+  19a7b OnConstrainedResize
+  19aa9 OnContextPopup ^C
+  19ad2 OnCreate ^C
+  19af5 OnDblClick ^C
+  19b19 	OnDestroy ^C
+  19b3e OnDeactivate
+  19b65 OnDockDrop@tB
+  19b8a OnDockOver
+  19baf OnDragDrop
+  19bd4 OnDragOver
+  19bf8 	OnEndDockXuB
+  19c1d OnGetSiteInfo ^C
+  19c45 OnHideD^C
+  19c66 OnHelp4rB
+  19c86 	OnKeyDowntrB
+  19cab OnKeyPress4rB
+  19cd0 OnKeyUp
+  19cf2 OnMouseDown
+  19d18 OnMouseMove
+  19d3d 	OnMouseUp
+  19d62 OnMouseWheel
+  19d89 OnMouseWheelDown
+  19db4 OnMouseWheelUp ^C
+  19ddd OnPaint ^C
+  19dff OnResize\
+  19e22 OnShortCut ^C
+  19e47 OnShow
+  19e68 OnStartDock
+  19e8e OnUnDock
+  19e9e TMonitor
+  19eb1 Forms
+  19ebe TTimerMode
+  19ed6 tmShow
+  19edd tmHide
+  19ee9 	THintInfo@
+  19f0a TScrollBarInc
+  19f26 TScrollBarStyle
+  19f42 	ssRegular
+  19f4d ssFlat
+  19f54 ssHotTrack
+  19fb9 TControlScrollBar
+  19fd2 TControlScrollBar
+  19fee Forms
+  1a010 ButtonSizeT
+  1a035 Color
+  1a054 	Increment
+  1a079 Margin
+  1a09a ParentColor
+  1a0c0 Position
+  1a0e3 Range
+  1a103 Smooth
+  1a124 Size 
+  1a143 Style
+  1a162 	ThumbSize
+  1a187 Tracking
+  1a1aa Visible
+  1a1ba TWindowState
+  1a1d4 wsNormal
+  1a1dd wsMinimized
+  1a1e9 wsMaximized@
+  1a327 TScrollingWinControl
+  1a342 TScrollingWinControl@
+  1a361 Forms
+  1a383 HorzScrollBar
+  1a3ab VertScrollBar
+  1a3be TFormBorderStyle
+  1a3dc bsNone
+  1a3e3 bsSingle
+  1a3ec bsSizeable
+  1a3f7 bsDialog
+  1a400 bsToolWindow
+  1a40d bsSizeToolWin
+  1a422 TBorderStyle
+  1a557 TScrollBox
+  1a56a TScrollBox
+  1a57f Forms1
+  1a5a1 Align
+  1a5c1 Anchors
+  1a5e3 AutoScroll
+  1a608 AutoSize
+  1a62b BiDiMode
+  1a64e BorderStyle
+  1a674 Constraints
+  1a69a DockSitepkB
+  1a6bd DragCursor
+  1a6e2 DragKindToB
+  1a705 DragMode
+  1a728 EnabledT
+  1a74a Color
+  1a76a Ctl3D
+  1a78a Font
+  1a7a9 ParentBiDiMode
+  1a7d2 ParentColor
+  1a7f8 ParentCtl3D
+  1a81e ParentFont
+  1a843 ParentShowHint
+  1a86b 	PopupMenu
+  1a890 ShowHint
+  1a8b3 TabOrder
+  1a8d6 TabStop
+  1a8f8 Visible
+  1a91a OnCanResize ^C
+  1a940 OnClick,vB
+  1a962 OnConstrainedResize
+  1a990 OnContextPopup ^C
+  1a9b9 OnDblClick
+  1a9de OnDockDrop@tB
+  1aa03 OnDockOver
+  1aa28 OnDragDrop
+  1aa4d OnDragOver
+  1aa71 	OnEndDock
+  1aa95 	OnEndDrag ^C
+  1aaba OnEnter ^C
+  1aadc OnExitXuB
+  1aafd OnGetSiteInfo
+  1ab25 OnMouseDown
+  1ab4b OnMouseMove
+  1ab70 	OnMouseUp
+  1ab95 OnMouseWheel
+  1abbc OnMouseWheelDown
+  1abe7 OnMouseWheelUp ^C
+  1ac10 OnResize
+  1ac33 OnStartDock`sB
+  1ac59 OnStartDrag
+  1ac7f OnUnDock
+  1ad9d TCustomFrame
+  1aeb9 TFrame
+  1aec6 TFrame
+  1aed7 Forms0
+  1aef9 Align
+  1af19 Anchors
+  1af3b AutoScroll
+  1af60 AutoSize
+  1af83 BiDiMode
+  1afa6 Constraints
+  1afcc DockSitepkB
+  1afef DragCursor
+  1b014 DragKindToB
+  1b037 DragMode
+  1b05a EnabledT
+  1b07c Color
+  1b09c Ctl3D
+  1b0bc Font
+  1b0db ParentBiDiMode
+  1b104 ParentColor
+  1b12a ParentCtl3D
+  1b150 ParentFont
+  1b175 ParentShowHint
+  1b19d 	PopupMenu
+  1b1c2 ShowHint
+  1b1e5 TabOrder
+  1b208 TabStop
+  1b22a Visible
+  1b24c OnCanResize ^C
+  1b272 OnClick,vB
+  1b294 OnConstrainedResize
+  1b2c2 OnContextPopup ^C
+  1b2eb OnDblClick
+  1b310 OnDockDrop@tB
+  1b335 OnDockOver
+  1b35a OnDragDrop
+  1b37f OnDragOver
+  1b3a3 	OnEndDock
+  1b3c7 	OnEndDrag ^C
+  1b3ec OnEnter ^C
+  1b40e OnExitXuB
+  1b42f OnGetSiteInfo
+  1b457 OnMouseDown
+  1b47d OnMouseMove
+  1b4a2 	OnMouseUp
+  1b4c7 OnMouseWheel
+  1b4ee OnMouseWheelDown
+  1b519 OnMouseWheelUp ^C
+  1b542 OnResize
+  1b565 OnStartDock`sB
+  1b58b OnStartDrag
+  1b5b1 OnUnDock
+  1b5c1 	IDesigner
+  1b5e1 Forms
+  1b5ee IOleForm
+  1b60c Forms
+  1b61a TFormStyle
+  1b632 fsNormal
+  1b63b fsMDIChild	fsMDIForm
+  1b650 fsStayOnTop
+  1b662 TBorderIcon
+  1b67b biSystemMenu
+  1b688 biMinimize
+  1b693 biMaximize
+  1b69e biHelp
+  1b6aa TBorderIcons
+  1b6c1 	TPosition
+  1b6d9 poDesigned	poDefault
+  1b6ee poDefaultPosOnly
+  1b6ff poDefaultSizeOnly
+  1b711 poScreenCenter
+  1b720 poDesktopCenter
+  1b730 poMainFormCenter
+  1b741 poOwnerFormCenter
+  1b75a TDefaultMonitor
+  1b776 	dmDesktop	dmPrimary
+  1b78b dmMainForm
+  1b796 dmActiveForm
+  1b7aa TPrintScale
+  1b7c3 poNone
+  1b7ca poProportional
+  1b7d9 poPrintToFit
+  1b7ee TCloseEvent
+  1b7fd Sender
+  1b804 TObject
+  1b80d Action
+  1b814 TCloseAction$
+  1b826 TCloseQueryEvent
+  1b83a Sender
+  1b841 TObject
+  1b84a CanClose
+  1b853 Boolean
+  1b862 TShortCutEvent
+  1b878 TWMKey
+  1b880 Handled
+  1b888 Boolean
+  1bb43 TCustomForm
+  1bc7d TForm
+  1bde9 TCustomDockForm
+  1bdfe TCustomDockForm
+  1be18 Forms
+  1be3a PixelsPerInch
+  1be95 TMonitor
+  1bf2f TScreen
+  1bf3e TScreen
+  1bf50 Forms
+  1c007 TApplication
+  1c01a TApplication
+  1c031 Forms
+  1c112 SVW3
+  1c170 ZYYd
+  1c193 ZYYd
+  1c20c ;X$t@S
+  1c304 SVWU
+  1c319 |)F3
+  1c33e t:GNu
+  1c353 |#F3
+  1c37c ]_^[
+  1c3be ulj@h
+  1c43f S	_^[]
+  1c45c TPUtilWindow
+  1c669 ZYYd
+  1c68b ^[YY]
+  1c719 ZYYd
+  1c7bd _^[]
+  1c96e |:C3
+  1c9a5 YFKu
+  1cab7 _^[]
+  1caf4 u Uf
+  1ceb0 ;S$t6
+  1cee9 C$^[
+  1cef0 ;P(t
+  1cf0c :P,t
+  1cfec ;S0t6
+  1d025 C0^[
+  1d02c :P4t
+  1d044 ;P8t
+  1d45b |7F3
+  1d483 +W8+W0
+  1d4d4 ZYYd
+  1d64d ZYYd
+  1d688 SVWU
+  1d7d3  ]_^[
+  1d7dc SVWU
+  1d87b ]_^[
+  1d8dd t	Jt
+  1d8fd ZYYd
+  1d93b ZYYd
+  1da8c ZYYd
+  1dc93 ZYYd
+  1dd5a _^[YY]
+  1de1f QSVW
+  1de36 |NC3
+  1de86 _^[Y]
+  1ded6 t	U3
+  1dee0 Y[Y]
+  1dfde ZYYd
+  1e014 ZYYd
+  1e035 ZYYd
+  1e168 Q@j2
+  1e1fd ^[Y]
+  1e326 ZYYd
+  1e35b QSVW
+  1e391 ZYYd
+  1e3c6 _^[Y]
+  1e3cf QSVW
+  1e405 ZYYd
+  1e424 _^[Y]
+  1e468 SVWU
+  1e4d9 uz;~
+  1e56d ]_^[
+  1e60d ;B4t/
+  1e760 ZYYd
+  1e77b ^[Y]
+  1e7f4 PixelsPerInch
+  1e80c TextHeight
+  1e820 IgnoreFontProperty
+  1e8cc SVWU
+  1e944 ]_^[
+  1eacf C<+F
+  1ead9 C8+F
+  1eb5e _^[YY]
+  1eb94 SVWU
+  1ebe5 |7F3
+  1ec21 ]_^[
+  1ec2b :SPt
+  1ecda :^Gt
+  1ed39 ZYYd
+  1edc9 S,_^[]
+  1eee0 @ f#
+  1f004 ZYYd
+  1f033 ZYYd
+  1f10b ZYYd
+  1f137 ZYYd
+  1f154 ZYYd
+  1f1f5 |!C3
+  1f314 QWRj
+  1f324 SVWQ
+  1f385 |-G3
+  1f3b4 Z_^[
+  1f423 ZYYd
+  1f578 SVW3
+  1f5b8 GFKu
+  1f5ea |!C3
+  1f644 SVWUQ
+  1f677 |(C3
+  1f6fb |%C3
+  1f724 $Z]_^[
+  1f7f0 SVWU
+  1f840 WVh0
+  1f864 ]_^[
+  1f8be SVW3
+  1fa58 ZYYd
+  1fb72 ;C`u'
+  1fc1c SVWU
+  1fce4 $;D$
+  1ff62 ]_^[
+  1ff68 SVWQ
+  20168 F(Z_^[
+  202a9 YZ^[
+  202b0 MDICLIENT
+  2039a ZYYd
+  204f8 ZYYd
+  20513 _^[Y]
+  2058b QSVW
+  207d5 ZYYd
+  207ec f#PD
+  2080d _^[Y]
+  20956 ;A8ti
+  209c8 SVWU
+  20a0c ]_^[
+  20b1e ZYYd
+  20b43 ZYYd
+  20b68 SVWU
+  20bb8 $"D$
+  20bf1 $"D$
+  20c0d ]_^[
+  20c4d f#CDf
+  2106b ZYYd
+  21086 _^[Y]
+  2118a ;X8u
+  214ff @ f#
+  21520 ;B8u
+  2152b ;B<u
+  21559 ZYYd
+  21576 ^[Y]
+  21666 SVW3
+  21710 ZYYd
+  21aaf ZYYd
+  21ad4 @`;E
+  21b9a ZYYd
+  21bb9 ZYYd
+  21bd4 _^[YY]
+  21ca6 ZYYd
+  21d2d ;p8u
+  21d6c SVWQ
+  21da3 t"GNu
+  21dc9 $Z_^[
+  21dde UhO(B
+  21e47 ZYYd
+  21e71 _^[YY]
+  21ef2 ZYYd
+  220eb ZYYd
+  22108 ZYYd
+  22119 @<;E
+  221ac ZYYd
+  221d3 QSVW
+  221f3 |CF3
+  22233 YGNu
+  22238 _^[Y]
+  22293 R<GNu
+  222a1 Y_^[]
+  2231b QSVW
+  2233b |NF3
+  2238d _^[Y]
+  2241b QSVW
+  2243b |NF3
+  2248d _^[Y]
+  22506 |-C3
+  22602 _^[]
+  226c6 ^[Y]
+  22791 ZYYd
+  227d4 SVWU
+  227e9 |&G3
+  2281b ]_^[
+  22842 _^[YY]
+  22977 Uh94B
+  22a25 ZYYd
+  22a2b h@4B
+  22a40 [YY]
+  22bb2 C4Vj
+  22c47 ^[Y]
+  22c4c SVWU
+  22cec ]_^[
+  22da8 C\;Cht
+  22dcb CX;Cdt
+  22e70 SVWU
+  22ec5 ]_^[
+  22f47 CP_^[
+  2303f hD;B
+  23085 ;B0u
+  230a2 ZYYd
+  230e4 ZYYd
+  2310c System\CurrentControlSet\Control\Keyboard Layouts\%.8x
+  23144 layout text
+  231c0 SVWU
+  231cb f;s8tsf
+  23228 PWj W
+  23245 C<YZ]_^[
+  2325f Pj<j
+  23291 D$<T
+  2329b D$@Pj
+  23354 R4;P4
+  23372 R0;P0
+  234a2 u	+u
+  234b5 S<;U
+  2358f @K:E
+  235eb CK:E
+  23688 _^[YY]
+  23713 UhbAB
+  2374e ZYYd
+  23754 hiAB
+  237ca ZYYd
+  2387d ZYYd
+  2389f _^[]
+  238fd [YY]
+  2393e _^[]
+  23aa0 TApplication
+  23b44 h<FB
+  23c3c MAINICON
+  23e22 C4Pj
+  23ea5 ZYYd
+  23ecf ;P8u
+  23ed7 X8;P<u
+  23ee5 ;SXu
+  23ef3 ;S\u
+  23f08 ;Slu
+  23f12 sl;PPu
+  23f42 ;B$uGj
+  23f90 _^[]
+  23fc3 Ph(IB
+  2403b YZ^[
+  241f8 |2C3
+  2421d ZYYd
+  24549 8TDS
+  24596 hLRB
+  24810 ZYYd
+  2482d _^[YY]
+  2483c vcltest3.dll
+  2484c RegisterAutomation
+  248b4 t<j@j
+  24a23 ;s$t
+  24b04 SVWU
+  24bb7 ]_^[
+  24bbc SVWU
+  24be6 ]_^[
+  24bec SVWUQ
+  24c4e $Z]_^[
+  24c58 SVWQ
+  24ceb Z_^[
+  24da7 |<G3
+  24de5 _^[]
+  24f63 !SWV
+  24f78 ZYYd
+  25084 ZYYd
+  25204 :Sxt3
+  2523a Ct^[
+  25252 |LF3
+  252d0 ;s<tK
+  252e3 ;{<u
+  2530a ;{<u
+  25322 YZ_^[
+  2532e SVW3
+  253d4 ZYYd
+  253fe ZYYd
+  2551f UhM_B
+  25539 ZYYd
+  2553f hT_B
+  25554 ^[Y]
+  255bb QSVW
+  255da |RF3
+  25636 Y_^[Y]
+  25650 hTBB
+  25698 SVWU
+  256eb ;^Pu0
+  2579e  ]_^[
+  25852 SVWj
+  258a6 Uh_cB
+  25945 ZYYd
+  2594b hfcB
+  25968 ZYYd
+  259ee Bt^[]
+  259fd SVW3
+  25d62 ZYYd
+  25d9c SVWU
+  25e24 YZ]_^[
+  25ec9 ZYYd
+  25f05 Uh%iB
+  25f19 ZYYd
+  25f1f h,iB
+  25f3e TDragMessage
+  25f58 dmDragEnter
+  25f64 dmDragLeave
+  25f70 dmDragMove
+  25f7b dmDragDrop
+  25f86 dmDragCancel
+  25f93 dmFindTarget
+  25fa6 TControlActionLink
+  25fc3 Controls
+  25fd6 TControl
+  25fe9 Controls
+  2600e Left
+  2604b Width
+  2606b HeightpkB
+  2608c Cursor
+  260ad Hint
+  260ba TWinControlActionLink
+  260da Controls
+  260ea THintWindow
+  26100 Controls
+  26112 TForEachZoneProc
+  26126 Zone	TDockZone8kB
+  2613a TDragOperation
+  26156 dopNone
+  2615e dopDrag
+  26166 dopDock
+  26176 TCursor
+  2618e TAlign
+  261a2 alNone
+  261a9 alTop
+  261af alBottom
+  261b8 alLeft
+  261bf alRight
+  261c7 alClient
+  2623d TDragObject
+  262bd TBaseDragControlObject
+  26349 TDragControlObject
+  263e1 TDragDockObject<nB
+  26455 TControlCanvas
+  2646a TControlCanvas<nB
+  26483 Controls
+  26541 TControlActionLink
+  26559 	TDragMode
+  26571 dmManual
+  2657a dmAutomatic
+  2658d 	TDragKind
+  265a5 dkDrag
+  265ac dkDock
+  265b9 	TTabOrder
+  265d2 TCaption
+  265e2 TAnchorKind
+  265fb akLeft
+  26602 akTop
+  26608 akRight
+  26610 akBottom
+  2661e TAnchors
+  26632 TConstraintSize
+  266b1 TSizeConstraints
+  266ca TSizeConstraints
+  266e5 Controls
+  26709 	MaxHeight,pB
+  2672e MaxWidth,pB
+  26750 	MinHeight,pB
+  26775 MinWidth
+  26786 TMouseEvent
+  26795 Sender
+  2679c TObject
+  267a5 Button
+  267ac TMouseButton
+  267ba Shift
+  267c0 TShiftState
+  267cf Integer
+  267da Integer
+  267ea TMouseMoveEvent
+  267fd Sender
+  26804 TObject
+  2680d Shift
+  26813 TShiftState
+  26822 Integer
+  2682d Integer8rB
+  26839 	TKeyEvent
+  26847 Sender
+  2684e TObject
+  2685b Word
+  26861 Shift
+  26867 TShiftState
+  2687a TKeyPressEvent
+  2688c Sender
+  26893 TObject
+  268a0 Char
+  268aa TDragOverEvent
+  268bc Sender
+  268c3 TObject
+  268cc Source
+  268d3 TObject
+  268de Integer
+  268e9 Integer
+  268f2 State
+  268f8 TDragState
+  26904 Accept
+  2690b Boolean
+  2691a TDragDropEvent
+  2692c Sender
+  26933 TObject
+  2693c Source
+  26943 TObject
+  2694e Integer
+  26959 IntegerdsB
+  26966 TStartDragEvent
+  26979 Sender
+  26980 TObject	
+  26989 DragObject
+  26994 TDragObject
+  269a6 TEndDragEvent
+  269b7 Sender
+  269be TObject
+  269c7 Target
+  269ce TObject
+  269d9 Integer
+  269e4 Integer
+  269f2 TDockDropEvent
+  26a04 Sender
+  26a0b TObject
+  26a14 Source
+  26a1b TDragDockObject
+  26a2e Integer
+  26a39 IntegerDtB
+  26a46 TDockOverEvent
+  26a58 Sender
+  26a5f TObject
+  26a68 Source
+  26a6f TDragDockObject
+  26a82 Integer
+  26a8d Integer
+  26a96 State
+  26a9c TDragState
+  26aa8 Accept
+  26aaf Boolean
+  26abe TUnDockEvent
+  26ace Sender
+  26ad5 TObject
+  26ade Client
+  26ae5 TControl
+  26aee 	NewTarget
+  26af9 TWinControl
+  26b06 Allow
+  26b0c Boolean
+  26b1a TStartDockEvent
+  26b2d Sender
+  26b34 TObject	
+  26b3d DragObject
+  26b48 TDragDockObject
+  26b5e TGetSiteInfoEvent
+  26b73 Sender
+  26b7a TObject
+  26b83 DockClient
+  26b8e TControl
+  26b98 InfluenceRect
+  26ba6 TRect
+  26bad MousePos
+  26bb6 TPoint
+  26bbe CanDock
+  26bc6 Boolean
+  26bd6 TCanResizeEvent
+  26be9 Sender
+  26bf0 TObject
+  26bf9 NewWidth
+  26c02 Integer
+  26c0a 	NewHeight
+  26c15 Integer
+  26c1e Resize
+  26c25 Boolean0vB
+  26c32 TConstrainedResizeEvent
+  26c4d Sender
+  26c54 TObject
+  26c5d MinWidth
+  26c66 Integer
+  26c6e 	MinHeight
+  26c79 Integer
+  26c82 MaxWidth
+  26c8b Integer
+  26c93 	MaxHeight
+  26c9e Integer
+  26cae TMouseWheelEvent
+  26cc2 Sender
+  26cc9 TObject
+  26cd2 Shift
+  26cd8 TShiftState
+  26ce5 WheelDelta
+  26cf0 Integer
+  26cf9 MousePos
+  26d02 TPoint
+  26d0a Handled
+  26d12 Boolean
+  26d22 TMouseWheelUpDownEvent
+  26d3c Sender
+  26d43 TObject
+  26d4c Shift
+  26d52 TShiftState
+  26d5f MousePos
+  26d68 TPoint
+  26d70 Handled
+  26d78 Boolean
+  26d86 TContextPopupEvent
+  26d9c Sender
+  26da3 TObject
+  26dac MousePos
+  26db5 TPoint
+  26dbd Handled
+  26dc5 Boolean
+  27049 TControl
+  27105 TWinControlActionLink
+  27122 TImeName
+  27132 TBorderWidth
+  2714e IDockManager
+  27170 Controls
+  27527 TWinControl
+  2753a TWinControl
+  27550 Controls
+  27575 HelpContext
+  2768d TCustomControl
+  276a2 TCustomControl
+  276bb Controls
+  277f1 THintWindowH
+  27848 	TDockZone
+  279c0 	TDockTree
+  27a19 TMouse
+  27b24 crDefault
+  27b38 crArrow
+  27b48 crCross
+  27b58 crIBeam
+  27b68 crSizeNESW
+  27b7c crSizeNS
+  27b90 crSizeNWSE
+  27ba4 crSizeWE
+  27bb8 crUpArrow
+  27bcc crHourGlass
+  27be0 crDrag
+  27bf0 crNoDrop
+  27c04 crHSplit
+  27c18 crVSplit
+  27c2c crMultiDrag
+  27c40 crSQLWait
+  27c54 crNo
+  27c64 crAppStart
+  27c78 crHelp
+  27c88 crHandPoint
+  27c9c crSizeAll
+  27cb0 crSize
+  27d7d ;B$u
+  27e28 	TSiteList
+  27ee2 _^[YY]
+  27f20 SVWQ
+  27f2d tMHu
+  27f7e Z_^[
+  27fc4 SPh 
+  2805f tPHt8
+  280df ZYYd
+  28106 _^[YY]
+  28184 C8^[
+  281a8 _^[]
+  281d9 S _^[]
+  282a7 ^[Y]
+  284db ;B$t'
+  28968 SVW3
+  289b3 ;B8t=
+  28b75 CA tA
+  28e3a YZ_^[
+  28e92 ZYYd
+  28edd ZYYd
+  28fe2 ZYYd
+  291bc ;S8u
+  2925b ZYYd
+  292a7 ZYYd
+  29324 SVWU
+  29364 YZ]_^[
+  293dd YZ_^[
+  29459 ZYYd
+  2947e ZYYd
+  29502 ZYYd
+  29528 ZYYd
+  295e7 ZYYd
+  2965a ;sXt
+  29667 sX^[
+  29729 t1JtPJtq
+  297fe SVW3
+  298a3 ZYYd
+  298d8 %s (%s)
+  29933 ZYYd
+  29979 Z:PYt
+  299de :BGt
+  29a06 ;B0t
+  29a4d Q\^[
+  29b87 ^[Y]
+  29bbf u=V3
+  29c6a ;s$t
+  29c87 Q`^[
+  29d01 YZ_^[
+  29d21 $:CQt
+  29eab u$;~lu
+  29f87 tr;^0u
+  29f8e ;~4u
+  29f96 ;F8u
+  29f9e ;F<tX3
+  29ffb _^[]
+  2a149 C8PR
+  2a24d ZYYd
+  2a296 ;s$t
+  2a2bf Q`_^[
+  2a303 S|_^[
+  2a360 YZ^[
+  2a3a2 YZ^[
+  2a415 ZYYd
+  2a45e YZ_^[
+  2a48a YZ_^[
+  2a4e9 f#C f
+  2a52c SVWU
+  2a663 ]_^[
+  2a674 :VLt
+  2a696 SVW3
+  2a6b2 G@ t;
+  2a712 ZYYd
+  2a72d _^[YY]
+  2a74f C8+D$
+  2a75a C<+D$
+  2a782 ;s$t=;
+  2a80c :PHt
+  2a921 ZYYd
+  2a93c ^[Y]
+  2a944 :POt
+  2a973 ;Ctt
+  2a9d4 :PIt
+  2aa3c ;P`t
+  2aa60 :PJt
+  2aa80 :PPt
+  2aaa0 f;Pht
+  2ac0d C0PV
+  2ac1b C8Pj
+  2ac2a ZYYd
+  2ac92 C@@t2
+  2ad31 @@@u
+  2ae23 K8QRP
+  2ae44 ZYYd
+  2ae7f [YY]
+  2aec5 @OH,
+  2b074 SVWU
+  2b13f ]_^[
+  2b290 PSWV
+  2b2ac ZYYd
+  2b2f4 SVWU
+  2b3dd ]_^[
+  2b5a3 ZYYd
+  2b666 $_^[
+  2b718 SVWQ
+  2b743 Z_^[
+  2b8bb @KH,
+  2b9d1 Ht1Ht
+  2ba3c tJHt
+  2bac6 CN^[
+  2bb3d [YY]
+  2bb4c IsControl
+  2bc1f QSVW
+  2bc56 _^[Y]
+  2bd20 SVWU
+  2bdb6 ]_^[
+  2bf00 SVWQ
+  2bf35 Z_^[
+  2c049 f#C f
+  2c063 ;S8}
+  2c077 ;S8~
+  2c089 ;S<}
+  2c09d ;S<~
+  2c0f7 @@@u
+  2c319 +B<P
+  2c3b3 [YY]
+  2c484 ZYYd
+  2c4a4 _^[YY]
+  2c615 ZYYd
+  2c630 _^[Y]
+  2c66c ^[Y]
+  2c674 SVWU
+  2c71d 8]_^[
+  2c899 L$$3
+  2c8d8 ,_^[
+  2c90c YZ_^[
+  2c931 C ^[
+  2ca6a ZYYd
+  2ca9e ^[YY]
+  2cbd4 |0C3
+  2cc2c ZYYd
+  2cc7c ZYYd
+  2ccec R4;P4
+  2cd0a R0;P0
+  2cee4 ZYYd
+  2cff8 ZYYd
+  2d016 @8;E
+  2d021 R<;U
+  2d115 :XKu
+  2d15a :_Kuk
+  2d211 _^[YY]
+  2d257 :PQu
+  2d266 _^[]
+  2d322 ZYYd
+  2d3c7 ZYYd
+  2d461 |BC3
+  2d494 +W8+W0
+  2d4d1 ZYYd
+  2d545 |.G3
+  2d583 ZYYd
+  2d5f5 |5G3
+  2d6ad s$^[
+  2d6f7 C$^[
+  2d7d0 SVWU
+  2d846 ]_^[
+  2d84c SVWU
+  2d883 ]_^[
+  2d8a8 SVWUQ
+  2d8bf |!C3
+  2d8e2 Z]_^[
+  2d981 SVW3
+  2da82 ZYYd
+  2dc18 ZYYd
+  2dc47 C4Pj
+  2dd10 ZYYd
+  2df86 ZYYd
+  2dfab _^[YY]
+  2dff7 QSVW
+  2e025 ZYYd
+  2e044 ZYYd
+  2e065 _^[Y]
+  2e1e4 ;x$u%
+  2e26a t2HtY
+  2e3a0 ;X$uuj
+  2e42c SVWU
+  2e520 ]_^[
+  2e5d4 |TG3
+  2e5fc @@@t%
+  2e614 @0PS
+  2e655 ZYYd
+  2e6b4 SVWU
+  2e717 $;<$
+  2e79e C8Pj
+  2e7cc G;<$
+  2e8a1 C<@P
+  2e8de  ]_^[
+  2ea0b ZYYd
+  2ebf4 SVWQ
+  2ecac Z_^[
+  2ecc1 f#C f
+  2ef67 ZYYd
+  2ef82 _^[Y]
+  2effe ZYYd
+  2f0b5 _^[]
+  2f0f3 QSVW
+  2f127 _^[Y]
+  2f130 SVWQ
+  2f182 $Z_^[
+  2f236 _^[YY]
+  2f37b ZYYd
+  2f396 ^[Y]
+  2f44d ZYYd
+  2f504 ZYYd
+  2f52f ^[YY]
+  2f560 SVWQ
+  2f5c0 $Z_^[
+  2f630 SVWQ
+  2f690 $Z_^[
+  2f6f8 SVWQ
+  2f75d $Z_^[
+  2f7da YZ_^[
+  2fa05 |tF3
+  2fa7e _^[YY]
+  2fad9 ;X8t#
+  2fb2a ^[Y]
+  2fc18 SVWQ
+  2fc46 $"D$
+  2fc74 Z_^[
+  30000 SVWU
+  30055 YZ]_^[
+  3008c SVWU
+  30119 YZ]_^[
+  30337 ;s0u
+  3033c ;{4u
+  30344 ;C8u
+  30379 PWVj
+  30404 SVWU
+  30420 | F3
+  30442 YZ]_^[
+  30489 ZYYd
+  304a4 ^[Y]
+  304ac SVWU
+  30507 |lF3
+  3057f ]_^[
+  3059c SVWU
+  3066e ]_^[
+  3082c $Z^[
+  308c8 SVWU
+  308f0 |dF3
+  30912 ;P0~
+  3091f ;P4~
+  3092e P8;S
+  30942 P<;S
+  30956 ]_^[
+  309af C8Pj
+  30a6c SVWU
+  30ac0 ]_^[
+  30b90 ZYYd
+  30bab ^[Y]
+  30c1b @t&j
+  30c6f <_^[
+  30c74 SVWUQ
+  30cc3 Z]_^[
+  30d97 G$;E
+  30dae ZYYd
+  30e1f |!C3
+  30e42 ^[YY]
+  30f08 S8_^[]
+  31098 +C8+E
+  310fc +S<+U
+  3128a ZYYd
+  31322 _^[]
+  314cd ZYYd
+  31869 ZYYd
+  319d4 Uh+$C
+  31a0d ZYYd
+  31a13 h2$C
+  31ab2 ZYYd
+  31bb2 ZYYd
+  31bd2 ^YY]
+  31ccf ZYYd
+  31d23 QSVW
+  31d71 _^[Y]
+  31df8 Uh|(C
+  31e67 ZYYd
+  31ec7 _^[]
+  31ed0 f;P`t
+  31eeb QSVW
+  31f40 _^[Y]
+  31f63 t9;wdt4
+  3200d YZ_^[
+  320e2 ^[Y]
+  32197 ZYYd
+  321bc ZYYd
+  32223 ;Bdu
+  3226b ;Bdu
+  322da ;Bdu
+  32329 ;Xdt
+  32332 pd;s
+  32396 F Z+
+  323a2 ;pdu
+  323ad Pd:J
+  323c4 SVWU
+  3244d ]_^[
+  324d5 Uh	/C
+  324f5 ZYYd
+  325db ;Odt"
+  325f0 xd:O
+  325fb I ;Hh|"
+  32612 Rd:B
+  3261d @ ;B } 
+  3278c ZYYd
+  3284c @KH,
+  3292d Y^[]
+  32bd2 Rt_^[
+  32be3 QSVW
+  32c52 ^dVh
+  32c85 ^dVh
+  32ca5 FLVhLIC
+  32cc8 B VhhJC
+  32d4f VhhJC
+  32d5e _^[Y]
+  32fd9 Y_^[]
+  33142 ^[Y]
+  3314e SVW3
+  3315e Uh@=C
+  33182 Uh#=C
+  3330f ZYYd
+  33315 h*=C
+  3332c ZYYd
+  33332 hG=C
+  33428 _^[]
+  33447 @KH,
+  33502 Y[YY]
+  3352a Uhb@C
+  3354b UhE@C
+  33563 Uh(@C
+  33612 ZYYd
+  33618 h/@C
+  33631 ZYYd
+  33637 hL@C
+  3364e ZYYd
+  33654 hi@C
+  33864 ;^du
+  3388d t$;C8u
+  338b1 Rt^[
+  338bd QQQQSVW
+  339d5 VhhJC
+  339ed ;Fdu5
+  33a7e VhhJC
+  33adc VhhJC
+  33af5 ZYYd
+  33be1 WhhJC
+  33c0c :FHu
+  33c1d C ^[
+  33c7b ZYYd
+  33c96 [YY]
+  33cb0 UhKGC
+  33d37 ZYYd
+  33d3d hRGC
+  33d52 ^[YY]
+  33d5e SVW3
+  33d9e Uh@HC
+  33dba |-C3
+  33de3 Q4FKu
+  33e25 YFKu
+  33e2c ZYYd
+  33e32 hGHC
+  33e7d ZYYd
+  33eb6 ;Xdt'
+  33f2e RtY]
+  33f44 C8^[
+  33f50 ;Pdt
+  33f5b :HHu
+  33fbf YZ_^[
+  34026 ShhJC
+  34055 ShhJC
+  34195 R ;S }'
+  34227 [YY]
+  34343 ;BT|
+  3437c ;BP|
+  3439e BP_^[]
+  343ae SVW3
+  343bd UhyQC
+  343f9 ty--
+  34765 ZYYd
+  348be C Z[
+  34a0c h$UC
+  34a21 h<UC
+  34a36 hPUC
+  34a4b hhUC
+  34aa1 ZYYd
+  34ac4 USER32
+  34acc WINNLSEnableIME
+  34adc IMM32.DLL
+  34ae8 ImmGetContext
+  34af8 ImmReleaseContext
+  34b0c ImmGetConversionStatus
+  34b24 ImmSetConversionStatus
+  34b3c ImmSetOpenStatus
+  34b50 ImmSetCompositionWindow
+  34b68 ImmSetCompositionFontA
+  34b80 ImmGetCompositionStringA
+  34b9c ImmIsIME
+  34ba8 ImmNotifyIME
+  34ca7 YZ_^[
+  34e24 Delphi%.8X
+  34e30 ControlOfs%.8X%.8X
+  34e83 ZYYd
+  35159 Uhy[C
+  3516d ZYYd
+  351b1 ZYYd
+  351fc Delphi Picture
+  3520c Delphi Component
+  35226 TDuplicates
+  3523e 	dupIgnore	dupAccept
+  35253 dupError
+  35262 TPersistent
+  35278 Classes
+  3528a TCollectionItemTeC
+  352a4 Classes
+  352b6 TStringItem
+  352da TStringItemList
+  352fe TBasicActionLink
+  35319 Classes
+  3532a TBasicActionHoC
+  35341 Classes
+  35352 TIdentMapEntry
+  35376 TBitSet
+  35389 	TBiDiMode
+  353a1 bdLeftToRight
+  353af bdRightToLeft
+  353bd bdRightToLeftNoAlign
+  353d2 bdRightToLeftReadingOnly
+  353f2 THelpContext
+  3540d 	TShortCut
+  35426 TNotifyEvent
+  35436 Sender
+  3543d TObjectH^C
+  3544a THelpEvent
+  35458 Command
+  35460 Word
+  35466 Data
+  3546b Integer
+  35474 CallHelp
+  3547d Boolean
+  35485 Boolean
+  354d9 EStreamError
+  35535 EFCreateError
+  35591 EFOpenError
+  355e9 EFilerError@`C
+  35641 EReadError
+  35699 EWriteError
+  356f1 EClassNotFound
+  3574d EResNotFound
+  357a9 EListError
+  35801 EBitsError
+  35859 EStringListError
+  358b9 EComponentError
+  35915 EOutOfResourcespcC
+  35971 EInvalidOperation
+  359e1 TList
+  35a35 TThreadList
+  35a8d TBits
+  35afb TPersistent
+  35b7f TCollectionItem
+  35b96 IStringsAdapter
+  35bbb Classes
+  35c93 TStrings
+  35ca2 TStrings
+  35cb5 Classes
+  35d91 TStringList
+  35da2 TStringList
+  35db8 Classes
+  35e21 TStreamthC
+  35e85 THandleStream
+  35ef1 TFileStreamHiC
+  35f59 TCustomMemoryStream
+  35fcd TMemoryStream
+  36039 TResourceStream
+  361d5 TStreamAdapter
+  36241 TFiler
+  362cf TReader
+  362de TComponentName
+  362f2 IDesignerNotify
+  36317 Classes
+  3640b TComponent
+  3641e TComponentlmC
+  36433 Classes
+  36457 Name
+  364e9 TBasicActionLink
+  36599 TBasicAction
+  36614 UhdpC
+  36650 ZYYd
+  36656 hkpC
+  3669c |)F3
+  366c2 QCNu
+  366f7 ZYYd
+  36717 _^[YY]
+  36749 SVW3
+  367e5 ZYYd
+  368c7 ZYYd
+  368e6 ZYYd
+  369de ZYYd
+  36a50 	TIntConst
+  36adf Uh0uC
+  36af1 |%C3
+  36b13 #FKu
+  36b1a ZYYd
+  36b20 h7uC
+  36b3a _^[YY]
+  36b47 QSVW
+  36b7c _^[Y]
+  36bbe _^[YY]
+  36bcb QSVW
+  36bf6 tMWj
+  36c0e Uh<vC
+  36c28 ZYYd
+  36c2e hCvC
+  36c45 _^[Y]
+  36d72 ;5 mC
+  36dd2 ZYYd
+  36e21 @ f#
+  36e70 ZYYd
+  36e90 ZYYd
+  36fbe YZ^[
+  36ff8 ZYYd
+  37013 ^[Y]
+  3712c SVWU
+  3717f ]_^[
+  3722c SVWU
+  37297 ]_^[
+  3730f UhV}C
+  37336 ZYYd
+  3733c h]}C
+  373d8 ZYYd
+  37420 UhO~C
+  3743b ZYYd
+  37441 hV~C
+  3746e TBitEnum
+  374d4 SVWUQ
+  37570 Z]_^[
+  37595 PRQB
+  375a4 SVWQ
+  37602 @< u
+  37610 Z_^[
+  376fe ZYYd
+  37741 SVW3
+  377b9 ZYYd
+  378c1 SVW3
+  37939 ZYYd
+  37964 %s[%d]
+  37a32 ZYYd
+  37ad5 _^[]
+  37b2d ZYYd
+  37b48 _^[Y]
+  37c56 SVW3
+  37c95 |-F3
+  37cbe W8CNu
+  37cc6 ZYYd
+  37ce3 ZYYd
+  37d4d ZYYd
+  37e1d [YY]
+  37e2c Strings
+  37e4e SVW3
+  37e8c |0F3
+  37ec4 ZYYd
+  37f26 YZ^[
+  37f60 ZYYd
+  37f7b _^[Y]
+  37f8a SVW3
+  38026 ZYYd
+  38043 ZYYd
+  380a9 ZYYd
+  380d2 SVW3
+  3818a ZYYd
+  381ba SVW3
+  381e3 |#C3
+  3820d ZYYd
+  38234 SVWU
+  38263 ]_^[
+  3826b QSVW
+  3828c S$_^[Y]
+  382cc ZYYd
+  38359 ZYYd
+  38376 ZYYd
+  38391 ^[YY]
+  3839e SVW3
+  38408 ZYYd
+  38425 ZYYd
+  38440 _^[YY]
+  38448 SVWU
+  38472 ]_^[
+  384e7 ZYYd
+  3850c ZYYd
+  38563 ZYYd
+  385bd ZYYd
+  385d8 ^[Y]
+  38647 ZYYd
+  38662 ^[Y]
+  386eb ZYYd
+  38708 ZYYd
+  38723 [YY]
+  38732 SVW3
+  3878e ZYYd
+  3880c SVWQ
+  3885b $Z_^[
+  38932 Rp^[
+  38988 Rp_^[
+  389b4 SVWU
+  38a14 ]_^[
+  38ae7 $Z^[
+  38b94 Rp_^[
+  38beb Rp_^[
+  38c28 Rp_^[
+  38d60 Rp^[
+  38e87 t-;]
+  38eb8 ZYYd
+  38f1c ZYYd
+  38f3a [YY]
+  391ec SVWU
+  39207 ~,;{
+  39237 ]_^[
+  3928b _^[]
+  392e3 ZYYd
+  39307 QSVW
+  39368 _^[Y]
+  39400 _^[]
+  3949b TPropFixup
+  39500 SVWU
+  39542 ]_^[
+  3954e SVW3
+  395da ZYYd
+  395f8 _^[YY]
+  39608 Owner
+  3978e YF;w
+  39797 ZYYd
+  397bb |*C3
+  397e9 ZYYd
+  39806 ZYYd
+  39825 ZYYd
+  398d1 ZYYd
+  398ee _^[YY]
+  398fb QSVW
+  39959 ZYYd
+  39976 _^[Y]
+  39b04 ZYYd
+  39c2a ZYYd
+  39c47 _^[]
+  39c52 SVW3
+  39d2f ZYYd
+  39d4c ZYYd
+  39dc5 C0_^[
+  39efa ZYYd
+  39f18 [YY]
+  39fac ZYYd
+  39fc7 ^[Y]
+  3a04f SVW3
+  3a0fe ZYYd
+  3a12a ZYYd
+  3a155 _^[]
+  3a15f SVW3
+  3a1ca ZYYd
+  3a1f5 _^[]
+  3a1ff SVW3
+  3a26f ZYYd
+  3a29a _^[]
+  3a2a6 SVW3
+  3a360 ZYYd
+  3a3f9 ZYYd
+  3a425 ZYYd
+  3a44c ZYYd
+  3a4bf ZYYd
+  3a58c ZYYd
+  3a631 $YZ[
+  3a790 False
+  3a7a0 True
+  3a7bc Null
+  3a82a $YZ[
+  3a9a1 ZYYd
+  3a9e6 SVW3
+  3ab2a ZYYd
+  3ab51 ZYYd
+  3ab90 ZYYd
+  3abf2 _^[YY]
+  3ac34 _^[]
+  3ac41 QQQQQQS3
+  3ae03 ZYYd
+  3b0a7 ZYYd
+  3b134 %s_%d
+  3b14b QSVW
+  3b32a ZYYd
+  3b365 ZYYd
+  3b396 ZYYd
+  3b3b5 ZYYd
+  3b3e6 SVW3
+  3b455 ZYYd
+  3b476 ZYYd
+  3b493 _^[YY]
+  3b5e0 ZYYd
+  3b84d ZYYd
+  3b895 ZYYd
+  3b933 ZYYd
+  3b962 SVW3
+  3b9ed ZYYd
+  3babc $Z^[
+  3bc98 SVWQ
+  3bd18 Z_^[
+  3bec0 f#F f
+  3bf78 SVWU
+  3bfcb YZ]_^[
+  3bfd7 QSVW
+  3c037 _^[Y]
+  3c048 Left
+  3c099 K @[
+  3c0eb u6;_
+  3c13b S _^[
+  3c160 SVWUQ
+  3c17f |"C3
+  3c1a7 Z]_^[
+  3c235 YZ_^[
+  3c2e0 SVWUQ
+  3c329 Z]_^[
+  3c421 _^[]
+  3c5ef ;C0t:
+  3c62c R0_^[]
+  3c658 SVWU
+  3c669 |&F3
+  3c691 ]_^[
+  3c6d9 _^[]
+  3c73d ZYYd
+  3c75f ZYYd
+  3c778 _^[]
+  3c7a5 ZYYd
+  3c7c7 ZYYd
+  3c7e0 _^[]
+  3c812 ZYYd
+  3c83f ZYYd
+  3c858 _^[]
+  3c8a1 ZYYd
+  3c8ba _^[]
+  3c9ea ZYYd
+  3ca22 ZYYd
+  3ca69 ZYYd
+  3ca84 ZYYd
+  3cb39 ZYYd
+  3cb52 _^[]
+  3cbb3 ZYYd
+  3cbda _^[]
+  3cc88 ZYYd
+  3cd17 QSVW
+  3cdbf ZYYd
+  3cddc _^[Y]
+  3cdec GetMonitorInfoA
+  3ce70 GetSystemMetrics
+  3cef3 _^[]
+  3cf04 MonitorFromRect
+  3cf98 MonitorFromWindow
+  3d01e _^[]
+  3d030 MonitorFromPoint
+  3d08e >(r^j
+  3d104 GetMonitorInfoA
+  3d114 DISPLAY
+  3d166 >(r^j
+  3d1dc GetMonitorInfoW
+  3d1ec DISPLAY
+  3d23e >(r^j
+  3d2b4 GetMonitorInfo
+  3d2c4 DISPLAY
+  3d3c8 PVhB
+  3d3e8 EnumDisplayMonitors
+  3d45c USER32.DLL
+  3d481 ZYYd
+  3d504 SVhh
+  3d668 comctl32.dll
+  3d678 InitializeFlatSB
+  3d68c UninitializeFlatSB
+  3d6a0 FlatSB_GetScrollProp
+  3d6b8 FlatSB_SetScrollProp
+  3d6d0 FlatSB_EnableScrollBar
+  3d6e8 FlatSB_ShowScrollBar
+  3d700 FlatSB_GetScrollRange
+  3d718 FlatSB_GetScrollInfo
+  3d730 FlatSB_GetScrollPos
+  3d744 FlatSB_SetScrollPos
+  3d758 FlatSB_SetScrollInfo
+  3d770 FlatSB_SetScrollRange
+  3d7a1 ZYYd
+  3d7e1 ZYYd
+  3d8b1 ]$SQRPj
+  3d8c7 QSVW
+  3d956 _^[Y]
+  3d960 Magellan MSWHEEL
+  3d974 MouseZ
+  3d97c MSWHEEL_ROLLMSG
+  3d98c MSH_WHEELSUPPORT_MSG
+  3d9a4 MSH_SCROLL_LINES_MSG
+  3d9d5 ZYYd
+  3d9fa TUnknownList
+  3da1a tagMULTI_QI
+  3da3e TMultiQIArray
+  3da5e TOleEnum
+  3da76 IEnumUnknown
+  3da98 ActiveX
+  3daaa IPersistStream
+  3dace ActiveX
+  3dade IEnumString
+  3daff ActiveX
+  3db0e IEnumStatStg
+  3db30 ActiveX
+  3db42 ILockBytes
+  3db62 ActiveX
+  3db72 IEnumFORMATETC
+  3db96 ActiveX
+  3dba6 tagSTATDATA 
+  3dbca IRootStorage
+  3dbec ActiveX
+  3dbfe IDataAdviseHolder
+  3dc25 ActiveX
+  3dc36 tagINTERFACEINFO
+  3dc5e IMessageFilter
+  3dc82 ActiveX
+  3dc92 IFillLockBytes
+  3dcb6 ActiveX
+  3dcc6 IEnumSTATPROPSETSTG
+  3dcef ActiveX
+  3dcfe tagEXCEPINFO 
+  3dd32 IEnumVariant_D4
+  3dd57 ActiveX
+  3dd65 	ITypeInfo
+  3dd85 ActiveX
+  3dd96 ITypeLib
+  3ddb4 ActiveX
+  3ddc6 ISupportErrorInfo
+  3dded ActiveX
+  3ddfe tagREGKIND
+  3de16 REGKIND_DEFAULT
+  3de26 REGKIND_REGISTER
+  3de37 REGKIND_NONE
+  3de4a IOleObject
+  3de6a ActiveX
+  3de7a IOleInPlaceActiveObject\
+  3dea7 ActiveX
+  3deb6 IOleInPlaceSite\
+  3dedb ActiveX
+  3deea IDropTarget
+  3df0b ActiveX
+  3df1a IConnectionPoint
+  3df40 ActiveX
+  3df52 tagCONNECTDATA
+  3df76 IEnumConnections
+  3df9c ActiveX
+  3dfae IClassFactory2
+  3dfd2 ActiveX
+  3dfe1 	IFontDisp
+  3e001 ActiveX
+  3e012 IPictureDisp
+  3e034 ActiveX
+  3e046 tagQACONTAINER8
+  3e09a IClassFactory
+  3e0bd ActiveX
+  3e0ce IPersist
+  3e0ec ActiveX
+  3e0fe IAdviseSink
+  3e11f ActiveX
+  3e12e IOleClientSite
+  3e152 ActiveX
+  3e162 IOleWindow
+  3e182 ActiveX
+  3e192 IPropertyNotifySink
+  3e1bb ActiveX
+  3e1ca IFont
+  3e1e5 ActiveX
+  3e1f6 IPicture
+  3e214 ActiveX
+  3e226 IOleUndoManager
+  3e24b ActiveX
+  3e279 ZYYd
+  3e2b1 ZYYd
+  3e2e9 ZYYd
+  3e32d ZYYd
+  3e36d ZYYd
+  3e3bd ZYYd
+  3e428 	EOleError
+  3e481 EOleSysError
+  3e4f7 EOleException
+  3e50c Apartment
+  3e520 Free
+  3e530 Both
+  3e58e SVW3
+  3e616 ZYYd
+  3e6b6 ZYYd
+  3e6e8 _^[Y]
+  3e798 ole32.dll
+  3e7a4 CoCreateInstanceEx
+  3e7b8 CoInitializeEx
+  3e7c8 CoAddRefServerProcess
+  3e7e0 CoReleaseServerProcess
+  3e7f8 CoResumeClassObjects
+  3e810 CoSuspendClassObjects
+  3e82d QQQQQQQQSV
+  3e8ea ZYYd
+  3ebcc ZYYd
+  3ebfa ZYYd
+  3ecd1 PVSj
+  3ee7c ZYYd
+  3ef77 PQRht
+  3efb1 PPPP
+  3f166 ZYYd
+  3f479 ZYYd
+  3f49e TSysCharSetn
+  3f4b6 TSearchRecX
+  3f4d6 TFloatFormat
+  3f4ef 	ffGeneral
+  3f4fa ffExponent
+  3f505 ffFixed
+  3f50d ffNumber
+  3f516 ffCurrency$
+  3f526 TMbcsByteType
+  3f541 mbSingleByte
+  3f54e mbLeadByte
+  3f559 mbTrailByteh
+  3f569 	Exception
+  3f57e SysUtils
+  3f58d 	TNameType
+  3f5a5 ntContainsUnit
+  3f5b4 ntRequiresPackage
+  3f5da @v:k
+  3f5e4 INFNANU
+  3f825 QS<$t
+  3f856 $*@@@*$@@@$ *@@* $@@($*)@-$*@@$-*@@$*-@@(*$)@-*$@@*-$@@*$-@@-* $@-$ *@* $-@$ *-@$ -*@*- $@($ *)(* $)U
+  3f8bf @WVS
+  3f93a u f=
+  3f98c <'t$<"t 
+  3f9dc <#t&<0t%<.t,<,t3<'t5<"t1<Et:<et6<;tF
+  3faaa <#t'<0t#<.t
+  3fac2 <Et$<et <;tS
+  3fe95 	TFileName
+  3fefe 	ExceptionT	D
+  3ff55 EAbort
+  3ffa9 EHeapException
+  40005 EOutOfMemory
+  40061 EInOutError
+  400b8 	EExternal
+  40111 EExternalException
+  40170 	EIntError
+  401c9 EDivByZero
+  40221 ERangeErrorx
+  40279 EIntOverflow
+  402d5 EMathError
+  4032d EInvalidOp
+  40385 EZeroDivide
+  403dc 	EOverflow
+  40435 EUnderflow
+  4048d EInvalidPointer
+  404e9 EInvalidCast
+  40545 EConvertError
+  405a1 EAccessViolation
+  40601 EPrivilege
+  40659 EStackOverflow
+  406b4 	EControlC
+  4070d EVariantError
+  40769 EAssertionFailed
+  407c9 EAbstractError
+  40825 EIntfCastError
+  40881 EWin32Error
+  408d9 ESafecallException
+  408fe TActiveThreadArray
+  4097a $TMultiReadExclusiveWriteSynchronizer
+  409de ZYYd
+  409f9 _^[Y]
+  40bdd SWSVj
+  40d40 SVWQ
+  40d50 PWVS
+  40d66 $Z_^[
+  40d6c SVWQ
+  40d7c PWVS
+  40d92 $Z_^[
+  40ddc SVWU
+  40e24 ]_^[
+  410b4 WVS	
+  411b7 (_^[
+  412cc 9w7k
+  415c9 _^[[
+  41601 _^[]
+  41635 _^[]
+  417b0 SVWQ
+  417d3 Z_^[
+  417db QSVW
+  4180b _^[Y]
+  41819 QQQQQQSVW3
+  41824 Uh'#D
+  4190e ZYYd
+  41914 h.#D
+  419c5 ZYYd
+  419e2 ^[Y]
+  41a39 Ph8#D
+  41a62 Pht#D
+  41a6f ZYYd
+  41aa1 QQQQSVW
+  41aae Uh^&D
+  41c45 ZYYd
+  41c4b he&D
+  41c88 yyyy
+  41c98 eeee
+  41ee3 D$HPj
+  41f7a ZYYd
+  41fac _^[Y]
+  4200e Uh\*D
+  42043 ZYYd
+  42049 hc*D
+  4207a _^[YY]
+  420c3 _^[]
+  420dd 	TErrorRec
+  42151 YZ^[
+  4215e TExceptRec
+  421c2 SVW3
+  421d5 UhX,D
+  4223c ZYYd
+  42242 h_,D
+  422c8 ,tY=
+  422e0 t<HtH
+  422ef r3t7
+  42303 t(Ht
+  424e0 ZYYd
+  425df ZYYd
+  4260c C++ Exception
+  426d4 ZYYd
+  42870 SVWU
+  428a0 ]_^[
+  428a8 SVWU
+  4292f ]_^[
+  42934 SVWU
+  4298e WUWSj
+  429cc YZ]_^[
+  42a3c SVWU
+  42a95 F	j*
+  42aa8 t@Uj
+  42aed ]_^[
+  42d5d hX8D
+  42d7a hd8D
+  42da6 ZYYd
+  42de0 m/d/yy
+  42df0 mmmm d, yyyy
+  42e38  AMPM
+  42e48 AMPM 
+  42e64 :mm:ss
+  42e72 SVW3
+  42e95 Uhc9D
+  42f42 ZYYd
+  42f48 hj9D
+  4300a ZYYd
+  43010 h%:D
+  430b0 kernel32.dll
+  430c0 GetDiskFreeSpaceExA
+  431a6 N(;F,t
+  4327b ZYYd
+  43295 ZYYd
+  436b6 ZYYd
+  436d1 Uh4AD
+  43728 ZYYd
+  4372e h;AD
+  43752 Extended
+  43762 Cardinal
+  4377a Single
+  4378a Openstring
+  4379e String
+  437aa HRESULT
+  437c2 TInterfacedObject
+  437de System
+  437ed 	TDateTime
+  437fe TBoundArray
+  438a1 Ht Ht.
+  438ec F$tBD
+  438f3 F DBD
+  439b2 F$DBD
+  439ed F GBD
+  43c33 SVWQ
+  43d38 C$&HD
+  43e69 u3YX
+  43f3c u'ZX
+  43fc8 W4vC
+  4415c Y_^[
+  4419f +Inf
+  441a4 -InfW
+  44225 t"f-
+  4425a |HtE=
+  4428a ,U2ND
+  442ce ,U2ND
+  443b2 @v:k
+  443f9 @aQY
+  44435 E@|o
+  4446d BkU'9
+  44572 USVW3
+  445dd _^[]
+  4461c USVW
+  44658 _^[]
+  44665 USVW3
+  446d1 _^[]
+  44711 USVW
+  44751 _^[]
+  447ba Boolean
+  447cf False
+  447d5 True
+  447e2 Char
+  447f6 Integer
+  4480e Byte
+  44822 Word
+  44836 WideString
+  4488d TObject
+  4489a TObject
+  448ac System
+  448ba IUnknown
+  448d8 System
+  448e5 	IDispatch
+  44905 System
+  44951 F2SD
+  449ad TInterfacedObject
+  449ee u:hD
+  44a84 SVWUQ
+  44aef Z]_^[
+  44af8 SVWU
+  44b80 YZ]_^[
+  44bec SVWU
+  44c5e ]_^[
+  44c64 SVWU
+  44ca5 w;;t$
+  44d17 ]_^[
+  44d1c SVWU
+  44da9 ]_^[
+  44db0 SVWUQ
+  44e27 Z]_^[
+  44e30 SVWU
+  44eb7 YZ]_^[
+  44ec0 SVWU
+  44ef2 uW;{
+  44f98 u:;{
+  44fde ]_^[
+  45075 Uh&[D
+  45107 ZYYd
+  4510d h-[D
+  451e1 ZYYd
+  453cc SVWU
+  4545d YZ]_^[
+  4561c YZ^[
+  45650 SVWU
+  4573f ]_^[
+  45899 ZYYd
+  458c2 _^[YY]
+  458cf QSVW
+  45906 Uh^dD
+  45a3f ZYYd
+  45a45 hedD
+  45a68 _^[Y]
+  45a70 SVWU
+  45bb0 $;L$
+  45bbe $)D$
+  45c38 YZ]_^[
+  45c43 QSVW
+  45cd2 ZYYd
+  45cfb _^[Y]
+  45e4b YZXu
+  45f85 ZYYd
+  45fa2 ^[Y]
+  4607b uDJt
+  460a5 u/Jt
+  460b0 u$Jt
+  460ec uENt
+  46116 u0Nt
+  46121 u%Nt
+  461c3 	w,9
+  461e4 2_^[
+  462d0 hPmD
+  462e5 Uh)mD
+  46304 hlmD
+  46314 ZYYd
+  4631a h0mD
+  46350 SOFTWARE\Borland\Delphi\RTL
+  4636c FPUMaskValue
+  464da SVW3
+  464eb UhboD
+  4654e ZYYd
+  46554 hioD
+  4656b _^[YY]
+  46585 2;0u
+  466a0 SVW1
+  466f0 SVW1
+  467d5 PPRTj
+  46869 YYZX
+  4693b YZXto
+  46947 VWUd
+  4694d SPRQ
+  46952 T$(j
+  46957 PhcsD
+  469f9 SVWU
+  46a2e u	@B
+  46a48 ]_^[
+  46ac6 YZXtl1
+  46ad0 SPRQ
+  46b5b SVWU
+  46b6c ]_^[
+  46b78 ZTUWVSPRTj
+  46bdb ]_^[
+  46c05 d$,1
+  46c96 ZYYd
+  46cb2 _^[]
+  46d78 SVWU
+  46ddf h,UF
+  46e6b Portions Copyright (c) 1983,99 Borland
+  46e92 ]_^[
+  46fc1 ;_^[
+  46fc8 SVWU
+  46ffa PSUj
+  47040 PSUj
+  47052 ]_^[
+  4706c t!R:
+  4709c t-Rf;
+  470a2 t f;J
+  471f0 SVRP
+  47233 Z^[X
+  4726f uXJt
+  4729b uAJt
+  472a2 u:Jt
+  47309 It&S
+  47342 t&J|
+  4738f N|*9
+  473c2 tVSVWU
+  47416 ]_^[
+  47479 ;_^[
+  474f8 SVWU
+  47526 PSUj
+  47564 PSUj
+  47576 ]_^[
+  476d1 ]_^[
+  47719 PSVW
+  47755 _^[X
+  477f2 _^[X
+  47804 SVWU
+  47866 ]_^[
+  47919 ]_^[
+  47920 SVWU
+  4795d ]_^[
+  47a0b ]_^[
+  47a38 SVWU
+  47a6a PSWj
+  47aaa PSWj
+  47abc ]_^[
+  47ae8 SVWU
+  47b51 UWVSj
+  47b66 ]_^[
+  47bd4 r*PRf
+  47cac ZYYd
+  47e41 ZYYd
+  47e61 u^f=
+  47ea6 ZYYd
+  47f10 r	PR
+  482a9 8\u8
+  483c4 kernel32.dll
+  483d4 GetLongPathNameA
+  4849f ZYYd
+  485a4 Software\Borland\Locales
+  485c0 Software\Borland\Delphi\Locales
+  486a7 ZYYd
+  486c7 _^[YY]
+  48702 ZYYd
+  489a6 ZYYd
+  48a98 ZYYd
+  48ba8 std::bad_alloc
+  48c18 bad_alloc *
+  48c54 std::exception
+  48fa5 h YF
+  49034 h=YF
+  49096 w>PR
+  490da ZXYRA
+  490eb w>PQ
+  49130 h`YF
+  49142 hiYF
+  491c7 _^[]
+  4928e h3ZF
+  492a5 hsZF
+  49614 std::bad_cast
+  49634 std::bad_typeid
+  49674 _RWSTDMutex
+  497e2 r!t-
+  4986c G$Jt
+  499ae t?BCIu
+  49a77 AFOu
+  49ad6 _^[]
+  49b73 **BCCxh1
+  49b83 SWVUP
+  49b9c ]^_[
+  49bbb hr\F
+  49bc0 h[\F
+  49be0 h}\F
+  49cf4 _^[YY]
+  49d7a h9]F
+  49da0 hr]F
+  49da5 hD]F
+  49dcb h}]F
+  49e3d h'^F
+  49f28 h<^F
+  49f2d h2^F
+  49fb8 QSVW
+  49fcc h~^F
+  49fd1 hy^F
+  4a051 _^[Y]
+  4a0c0 h"\F
+  4a117 h9\F
+  4a11c h-\F
+  4a13b hP\F
+  4a140 hD\F
+  4a166 _^[]
+  4a16f QSVW
+  4a275 _^[Y]
+  4a481 Y_^[]
+  4a534 std::type_info
+  4a580 type_info_hash
+  4a5d1 =(_F
+  4a5e4 =,_F
+  4a6c7 5(_F
+  4a727 5,_F
+  4a78e [YY]
+  4a810 =H`F
+  4a818 hL`F
+  4a82f RVWS
+  4a850 RVWS
+  4a890 VSWj
+  4a8ae _^[YY]
+  4a992 SVWj
+  4aa1b t	Ht
+  4aa77 _^[]
+  4ace4 _^[]
+  4ad7c SVWU
+  4addb ]_^[
+  4aeae h	fF
+  4aed7 Y^[]
+  4aeed h%fF
+  4b07d ^YY]
+  4b08a h/fF
+  4b1ea L_^[
+  4b2ca PQh|
+  4b32b RQh|
+  4b363 QPh|
+  4b52e h1lF
+  4b557 Y^[]
+  4b591 hQlF
+  4b596 hFlF
+  4b5ef ;K\w
+  4b5fc KPQS
+  4b614 CP[]
+  4b624 {PP|
+  4b639 ;S\v
+  4b64b C\[]
+  4b6e0 %u8F3
+  4be1f 8+u1
+  4c4a7 QSVW
+  4c4d6 t*;]
+  4c5c6 H_^[Y]
+  4c642 tC;]
+  4c744 e@FBC;u
+  4c7d3 USVW3
+  4c83e _^[]
+  4c84b USVW
+  4c887 _^[]
+  4c894 USVW3
+  4c900 _^[]
+  4c90e USVW
+  4c94e _^[]
+  4ca08 M8qF
+  4ca12 M<qF
+  4ca1d M@qF
+  4cb98 h3rF
+  4cba4 hprF
+  4cf2c _^[]
+  4cf3a SVWj
+  4d0be Wj0S
+  4d231 _^[]
+  4d23e SVWj
+  4d323 Ft,f
+  4d3b9 Wj0S
+  4d9f9 ^[YY]
+  4deed ^[YY]
+  4df12 SVWf
+  4df8d GYf=
+  4e1e6 SVWf
+  4e261 GYf=
+  4e687 QSVW
+  4e6c3 _^[Y]
+  4e6d1 h?tF
+  4e6d9 Ph7tF
+  4e6e2 Rh$tF
+  4e75e PhHtF
+  4e77f QSVW
+  4e7ba YPVS
+  4e7cf YPWS
+  4e7de _^[Y]
+  4e866 =ptF
+  4e878 =ltF
+  4e8e1 PSVj
+  4e901 httF
+  4e918 YPVS
+  4e929 hwtF
+  4e937 =ltF
+  4e940 =ltF
+  4e95a =ptF
+  4e9a3 h|tF
+  4eb75 D<"u%
+  4ecde :"u(
+  4eda8 :"u%
+  4ee86 9\u.f
+  4f10f =$uF
+  4f179 u2j(
+  4f1b6 _^[]
+  4f24b _^[]
+  4f4d3 _^[YY]
+  4f5cb [YY]
+  4f990 tAJtR
+  4f9a0 r9t?
+  4f9b6 t/Jt
+  4fe6b QSVW
+  4ff71 _^[Y]
+  50011 tmh2
+  50080 _^[]
+  500a8 @@Pj
+  50184 _^[]
+  502cb u(Tj
+  50413 H@QS
+  504dd QUVWRSPT
+  50510 QSVW
+  5051d VWRSP
+  5059d 0_^[Y]
+  50697 p(PR
+  5076f ;s(t
+  50949 _^[]
+  5095b C(;E
+  5097a S,;U
+  50ca7 SUVW
+  50cc2 _^][
+  50ce4 V(;U
+  50ceb ;^0t
+  50d7e t	;]
+  50e12 j	h)
+  51041 t)dg
+  51294 B@PS
+  51303 SUVW
+  5131e _^][
+  51429 ;K s
+  5146a s(VS
+  514fe _^[]
+  51953 _^[YY]
+  519dc _^[]
+  51c0a ~ ;}
+  51f19 C0hp5E
+  51f30 S8hX5E
+  51f47 K@h<5E
+  52934 EExternal *
+  5294c EMathError *
+  52968 EIntError *
+  52980 EStackOverflow *
+  529a0 EControlC *
+  529b8 EPrivilege *
+  529d4 EAccessViolation *
+  529f4 EUnderflow *
+  52a10 EOverflow *
+  52a28 EZeroDivide *
+  52a44 EInvalidOp *
+  52a60 EIntOverflow *
+  52a7c ERangeError *
+  52a98 EDivByZero *
+  52ab8 Exception *[2]
+  52ad4 EStackOverflow &
+  52af4 EControlC &
+  52b0c EPrivilege &
+  52b28 EAccessViolation &
+  52b48 EUnderflow &
+  52b64 EOverflow &
+  52b7c EZeroDivide &
+  52b98 EInvalidOp &
+  52bb4 EIntOverflow &
+  52bd0 ERangeError &
+  52bec EDivByZero &
+  52c2c Sysutils::EDivByZero
+  52c8c Sysutils::ERangeError
+  52cec Sysutils::EIntOverflow
+  52d4c Sysutils::EInvalidOp
+  52dac Sysutils::EZeroDivide
+  52e0c Sysutils::EOverflow
+  52e68 Sysutils::EUnderflow
+  52ec8 Sysutils::EAccessViolation
+  52f2c Sysutils::EPrivilege
+  52f8c Sysutils::EControlC
+  52fe8 Sysutils::EStackOverflow
+  5304c Sysutils::EIntError
+  530a8 Sysutils::EMathError
+  53108 Sysutils::EExternal
+  5362f ;mugf
+  5363e suYf
+  5364c huKf
+  5365a tu=f
+  53668 mu/f
+  53676 lu!f
+  536f3 hTWF
+  53a50 ATL::CComPtr<IStream>
+  53aa4 ATL::CComPtr<IUnknown>
+  53c6a YPhTUF
+  53ca6 YPhL
+  53cd2 hDUF
+  53e78 ATL::CComPtr<IAxWinHostWindow>
+  53ec0 t!h6
+  543f2 YPhTVF
+  54984 CComPolyObject<CAxHostWindow> *
+  549d4 ATL::CComPtr<IConnectionPointContainer>
+  54a38 ATL::CComPtr<IConnectionPoint>
+  54a94 ATL::CComPtr<IObjectWithSite>
+  54b53 taj j
+  54d98 ATL::CComPolyObject<ATL::CAxHostWindow>
+  54e1c ATL::CComVariant
+  54e77 .IAxWinAmbientDispatch
+  54ed4 IDocHostUIHandler
+  54f2b FIAdviseSink
+  54f6d @Qm6t
+  54f7c IServiceProvider
+  54fd1 =sRIObjectWithSite
+  55027 FIParseDisplayName
+  5507f FIOleContainer
+  550d4 IOleControlSite
+  55127 FIOleWindow
+  55177 FIOleInPlaceSite
+  551cc IOleInPlaceSiteEx
+  55224 IOleInPlaceSiteWindowless
+  55283 FIOleClientSite
+  552d7 .IAxWinHostWindow
+  55320 ATL::CMessageMap
+  5536c ATL::CWindowImpl<ATL::CAxHostWindow,ATL::CWindow,ATL::CWinTraits<1442840576,0> >
+  55408 ATL::CComContainedObject<ATL::CAxHostWindow>
+  568cb YPhTVF
+  56daa hDUF
+  56ea0 YPhTVF
+  5727b hTUF
+  573e0 Rh$VF
+  57526 YPhtVF
+  578b6 YPhTVF
+  57a9d YPh$VF
+  57c54 YPhdWF
+  57e48 YPhTVF
+  5824b YPhTVF
+  586bb Ph$VF
+  587be YPhtVF
+  58b49 YPhTVF
+  58ef3 _^[]
+  59007 _^[]
+  59086 P(^[]
+  590b6 P,^[]
+  590f1 R0^[]
+  5912d R4^[]
+  59169 R8^[]
+  591b7 R<_^[]
+  592dc _^[]
+  59372 VhdVF
+  59420 _^[]
+  596a5 QhDVF
+  59759 QhDVF
+  59801 QhDVF
+  598ba QhDVF
+  5997b QhDVF
+  59a43 QhDVF
+  59adb Qj<P
+  59c3f QhDVF
+  59d15 QhDVF
+  59e87 QSVW
+  59f35 _^[Y]
+  59fa4 _^[]
+  5a0e8 }!h]
+  5a150 t!he
+  5a1b0 t!hl
+  5a4ee _^[YY]
+  5ae57 _^[]
+  5ae70 t!hf
+  5af17 _^[]
+  5af37 QSVW
+  5af90 _^[Y]
+  5b057 QSVW
+  5b0c4 _^[Y]
+  5b1b1 YPhTVF
+  5b6c4 t!ha
+  5b756 ;K$t
+  5b7c4 ATL::CAxHostWindow
+  5b908 ATL::CWindowImplBaseT<ATL::CWindow,ATL::CWinTraits<1442840576,0> >
+  5b974 tagVARIANT
+  5bb2f SVWj
+  5bb3d u!h#
+  5bbac _^[]
+  5bbc4 u!hK
+  5bd7e _^[]
+  5be84 ATL::CComPtr<IOleClientSite>
+  5bec0 u!hM
+  5bf0b u!hI
+  5bf57 [YY]
+  5c021 _^[YY]
+  5c0c0 u!hs
+  5c178 ATL::CComQIPtr<IPersistStreamInit,&IID_IPersistStreamInit>
+  5c1f0 ATL::CComQIPtr<IAdviseSink,&ATL::_$HN>
+  5c254 ATL::CComQIPtr<IOleClientSite,&ATL::_$IN>
+  5c2bc ATL::CComQIPtr<IOleClientSite,&ATL::_$FN>
+  5c324 ATL::CComQIPtr<IOleClientSite,&ATL::_$GN>
+  5c38c ATL::CComPtr<IPersistStreamInit>
+  5c3ec ATL::CComPtr<IHTMLDocument2>
+  5c448 ATL::CComPtr<IHTMLElement>
+  5c4a0 ATL::CComPtr<IWebBrowser2>
+  5c4f8 ATL::CComQIPtr<IAdviseSink,&ATL::_$NN>
+  5c55c ATL::CComQIPtr<IOleClientSite,&ATL::_$ON>
+  5c5c4 ATL::CComQIPtr<IOleClientSite,&ATL::_$LN>
+  5c62c ATL::CComQIPtr<IOleClientSite,&ATL::_$MN>
+  5c694 ATL::CComQIPtr<IOleControl,&IID_IOleControl>
+  5c760 u!hQ
+  5c7a0 u!hu
+  5c824 u!h#
+  5c864 CComObject<CComEnum<IEnumUnknown,&IID_IEnumUnknown,IUnknown *,_CopyInterface<IUnknown>,CComMultiThreadModel> > *
+  5cac0 u!hk
+  5cb20 ATL::CComQIPtr<IOleInPlaceActiveObject,&IID_IOleInPlaceActiveObject>
+  5cba3 FIEnumUnknown
+  5cbf8 ATL::CComObject<ATL::CComEnum<IEnumUnknown,&IID_IEnumUnknown,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComMultiThreadModel> >
+  5cd57 YPhTVF
+  5d1e0 u!h"
+  5d213 QSVW
+  5d2c1 _^[Y]
+  5d545 u!h1
+  5d601 u!h1
+  5d918 CComObject<CAxFrameWindow> *
+  5dbd0 CComObject<CAxUIWindow> *
+  5dc2d u!h1
+  5dc81 u!h1
+  5dcda t!hR
+  5dd2a t!hm
+  5de43 _^[YY]
+  5deec CComEnumImpl<IEnumUnknown,&IID_IEnumUnknown,IUnknown *,_CopyInterface<IUnknown> > *
+  5dfc5 _^[]
+  5e49c ATL::CComEnumImpl<IEnumUnknown,&IID_IEnumUnknown,IUnknown *,ATL::_CopyInterface<IUnknown> >
+  5e548 ATL::CComObject<ATL::CAxUIWindow>
+  5e5b4 ATL::CComObject<ATL::CAxFrameWindow>
+  5e624 ATL::CComEnum<IEnumUnknown,&IID_IEnumUnknown,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComMultiThreadModel>
+  5e6ec ATL::CWindowImplRoot<ATL::CWindow>
+  5e8a0 ATL::CComCoClass<ATL::CAxHostWindow,&GUID_NULL>
+  5e900 ATL::IObjectWithSiteImpl<ATL::CAxHostWindow>
+  5e970 ATL::IDispatchImpl<IAxWinAmbientDispatch,&IID_IAxWinAmbientDispatch,&LIBID_ATLLib,1,0,ATL::CComTypeInfoHolder>
+  5ea24 ATL::CComPtr<IOleObject>
+  5ea7c ATL::CComPtr<IOleInPlaceFrame>
+  5ead8 ATL::CComPtr<IOleInPlaceUIWindow>
+  5eb38 ATL::CComPtr<IViewObjectEx>
+  5eb90 ATL::CComPtr<IOleInPlaceObjectWindowless>
+  5ebf8 ATL::CComPtr<IDispatch>
+  5ec4c ATL::CComPtr<IDocHostUIHandlerDispatch>
+  5ecb0 ATL::CComPtr<IFontDisp>
+  5ed04 ATL::CComPtr<IServiceProvider>
+  5ed74 CAxHostWindow *
+  5edb4 ATL::CWindowImpl<ATL::CAxUIWindow,ATL::CWindow,ATL::CWinTraits<1442840576,0> >
+  5eead VWh%
+  5efcb FIOleInPlaceUIWindow
+  5f023 FIOleInPlaceFrame
+  5f07c ATL::CWindowImpl<ATL::CAxFrameWindow,ATL::CWindow,ATL::CWinTraits<1442840576,0> >
+  5f179 VWh5
+  5f741 _^[]
+  5f8a1 _^[]
+  5f8d4 ATL::CWindow
+  5f91c ATL::CAxFrameWindow
+  5f998 ATL::CAxUIWindow
+  5fa23 u!hw
+  5faf5 S(j0S
+  5fb91 C@_^[
+  6001f QSVW
+  6002c t!h}
+  600d6 E$f%
+  60111 _^[Y]
+  60133 QSVW
+  60149 u!hF
+  601bb _^[Y]
+  601ea t$;S
+  6021b _^[]
+  602bc ATL::CComPtr<IOleInPlaceActiveObject>
+  60425 Y^[Y]
+  60574 <$XZ
+  6067f % #G
+  60685 %$#G
+  6068b %(#G
+  60691 %,#G
+  60697 %0#G
+  6069d %4#G
+  606a3 %8#G
+  606a9 %<#G
+  606af %@#G
+  606b5 %D#G
+  606bb %H#G
+  606c1 %L#G
+  606c7 %P#G
+  606cd %T#G
+  606d3 %X#G
+  606d9 %\#G
+  606df %`#G
+  606e5 %d#G
+  606eb %h#G
+  606f1 %l#G
+  606f7 %p#G
+  606fd %t#G
+  60703 %x#G
+  60709 %|#G
+  607ff % $G
+  60805 %$$G
+  608df % &G
+  608e5 %$&G
+  608eb %(&G
+  608f1 %,&G
+  608f7 %0&G
+  608fd %4&G
+  60903 %8&G
+  60909 %<&G
+  6090f %@&G
+  60915 %D&G
+  6091b %H&G
+  60921 %L&G
+  60927 %P&G
+  6092d %T&G
+  60933 %X&G
+  60939 %\&G
+  6093f %`&G
+  60945 %d&G
+  6094b %h&G
+  60951 %l&G
+  60957 %p&G
+  6095d %t&G
+  60963 %x&G
+  60969 %|&G
+  60b03 % *G
+  60b09 %$*G
+  60b0f %(*G
+  60b15 %,*G
+  60b1b %0*G
+  60b21 %4*G
+  60b27 %8*G
+  60b2d %<*G
+  60b33 %@*G
+  60b39 %D*G
+  60b3f %H*G
+  60b45 %L*G
+  60b4b %P*G
+  60b51 %T*G
+  60b57 %X*G
+  60b5d %\*G
+  60b63 %`*G
+  60b69 %d*G
+  60b6f %h*G
+  60b75 %l*G
+  60b7b %p*G
+  60b81 %t*G
+  60b87 %x*G
+  60b8d %|*G
+  60c83 % +G
+  60c89 %$+G
+  60c8f %(+G
+  60c95 %,+G
+  60c9b %0+G
+  60ca1 %4+G
+  60ca7 %8+G
+  60cad %<+G
+  60cb3 %@+G
+  60cb9 %D+G
+  60cbf %H+G
+  60cc5 %L+G
+  60ccb %P+G
+  60cd1 %T+G
+  60cd7 %X+G
+  60cdd %\+G
+  60ce3 %`+G
+  60ce9 %d+G
+  60cef %h+G
+  60cf5 %l+G
+  60cfb %p+G
+  60d01 %t+G
+  60d07 %x+G
+  60d0d %|+G
+  60ded %T,G
+  60df3 %X,G
+  60df9 %\,G
+  60dff %`,G
+  60e05 %d,G
+  60e0b %h,G
+  60e11 %l,G
+  60e17 %p,G
+  60e1d %t,G
+  60e23 %x,G
+  60e29 %|,G
+  61288 Borland C++ - Copyright 1999 Inprise Corporation
+  61314 Nonshared DATA segment required
+  61334 Cannot run multiple instances of a DLL under WIN32s
+  61416 #;06@
+  6143c  /Automation
+  6147a (initFlag & COINIT_MULTITHREADED) == 0
+  614a1 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  614da %s @ %s/%d
+  614e5 _ASSERTE: 
+  614f0 %s failed - %s/%d
+  61508 Press [Y]es to terminate, [N]o to continue and [C]ancel to Debug
+  61549 *ppv == 0
+  61553 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  6158b *ppv == 0
+  61595 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  615cd *ppv == 0
+  615d7 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  6160f *ppv == 0
+  61619 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  61651 \emxunit.dll
+  6165e \SYSTEM\CurrentControlSet\Control\NodeInterfaces\{5A215226-3289-4156-894A-5C557CDF9664}
+  616b6 \SYSTEM\CurrentControlSet\Control\NodeInterfaces\{5A215226-3289-4156-894A-5C557CDF9664}
+  6170f USB Extension Unit Interface Handler
+  61734 CLSID
+  6173e \Software\Empia\UVC Extension Control
+  61764 Version Number
+  61773 FileName Path
+  61781 m_dwRef == 0
+  6178e C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  617c6 pM != 0
+  617ce C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61807 pM->m_pObjMap != 0
+  6181a C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61853 emxunit.ExtensionUnit
+  6186a pM != 0
+  61872 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  618ab pM->cbSize == sizeof(_ATL_MODULE)
+  618cd C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61906 pM != 0
+  6190e C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61947 pM->m_hInst != 0
+  61958 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61991 pM != 0
+  61999 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  619d2 pM->m_pObjMap != 0
+  619e5 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61a1e pM != 0
+  61a26 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61a5f pM->m_hInst != 0
+  61a70 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61aa9 pM->m_pObjMap != 0
+  61abc C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61af5 pEntry->iType == 2
+  61b08 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61b41 pEntry->iType == 2
+  61b54 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61b8d pM != 0
+  61b95 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61bce pM->m_hInst != 0
+  61bdf C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61c18 pM->m_pObjMap != 0
+  61c2b C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61c64 pM != 0
+  61c6c C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61ca5 pM->m_hInstTypeLib != 0
+  61cbd C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61cf6 .tlb
+  61cfb oleaut32.dll
+  61d08 UnRegisterTypeLib
+  61d1a lpw != 0
+  61d23 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlconv.h
+  61d5c lpa != 0
+  61d65 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlconv.h
+  61d9e lpa != 0
+  61da7 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlconv.h
+  61de0 lpw != 0
+  61de9 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlconv.h
+  61e22 %d.%d
+  61e28 \Version
+  61e32 \Typelib
+  61e3c p==0
+  61e41 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61e7a p!=0
+  61e7f C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61eb8 p==0
+  61ebd C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61ef6 p!=0
+  61efb C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  61f34 intf==0
+  61f3c C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  61f75 intf != 0
+  61f7f C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  61fb8 intf==0
+  61fc0 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  61ff9 intf != 0
+  62003 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  6203e ThreadingModel
+  6204d Apartment
+  62057 Single
+  6205e Free
+  62063 Both
+  62068 Neutral
+  62070 Apartment
+  6207a Apartment
+  62085 \CLSID
+  6208d \ProgID
+  6209a C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  620d3 CLSID\
+  620da \LocalServer32
+  620e9 \InprocServer32
+  620f9 m_ptr
+  620ff C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  62138 hKeyParent != 0
+  62148 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  62181 lpszValue != 0
+  62190 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  621c9 m_hKey != 0
+  621d5 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  62212 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  6224b m_hKey == 0
+  62257 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  62290 hKeyParent != 0
+  622a0 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  622d9 lRes == 0L
+  622e4 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  6231d m_hKey != 0
+  62329 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  62362 size != 0
+  6236c C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  623a5 size != 0
+  623af C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\VCL\utilcls.h
+  623e8 m_dwRef != -1L
+  623f7 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  6242f m_dwRef > 0
+  6243b C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  62473 m_pfnCreateInstance != 0
+  6248c C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  624c4 CComClassFactory: asked for non IUnknown interface while creating an aggregated object
+  6251b _GetEntries()[0].pFunc == ((_ATL_CREATORARGFUNC*)1)
+  6254f F:\embeded\UsbApp\exunit\emxunit4\ExtensionUnitImpl.h
+  62585 m_dwRef != -1L
+  62594 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  625cc nBuf < sizeof(szBuffer)
+  625e4 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  6261d ATL: 
+  62623 pThis != 0
+  6262e C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  62666 pEntries->pFunc == ((_ATL_CREATORARGFUNC*)1)
+  62693 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  626cb pThis != 0
+  626d6 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  6270f pEntries->pFunc == ((_ATL_CREATORARGFUNC*)1)
+  6273c C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  62775 !bBlind
+  6277d C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  627b6 m_plibid != 0 && m_pguid != 0
+  627d4 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  6280c Did you forget to pass the LIBID to CComModule::Init?
+  62842 !InlineIsEqualGUID(*m_plibid, GUID_NULL) && "Did you forget to pass the LIBID to CComModule::Init?"
+  628a6 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  628de m_str == 0
+  628e9 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  62922 p==0
+  62927 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  62960 p!=0
+  62965 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  6299e p==0
+  629a3 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  637c6 lpszDesc != 0
+  637d4 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlcom.h
+  6380c (nID >= 0x0200 && nID <= 0xffff) || hRes != 0
+  6383a C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  63875 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  638ae Unknown Error
+  638bc lpa != 0
+  638c5 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlconv.h
+  638fe lpw != 0
+  63907 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlconv.h
+  63940 %s @ %s/%d
+  6394b _ASSERTE: 
+  63956 %s failed - %s/%d
+  6396b p==0
+  63970 C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  639a9 p!=0
+  639ae C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  639e7 p==0
+  639ec C:\PROGRAM FILES\BORLAND\CBUILDER5\INCLUDE\atl\atlbase.h
+  63a28 Press [Y]es to terminate, [N]o to continue and [C]ancel to Debug
+  63a6c &R!Z
+  63a75 J\U|
+  63d04 MS Sans Serif
+  64213 	TPF0
+  64498                                                                 
+  6450c Runtime error     at 00000000
+  6452c Error
+  64534 0123456789ABCDEF
+  64784  i3%
+  64794 %D,3
+  647a5 @Qm6t
+  648cc Illegal mode in _vector_delete_
+  64920 Illegal mode in _vector_new_
+  6493d Illegal dtorMode in _vector_new_
+  64960 borlndmm
+  64969 hrdir_b.c: LoadLibrary != mmdll borlndmm failed
+  64999 borlndmm
+  649a2 @Borlndmm@SysGetMem$qqri
+  649bb @Borlndmm@SysFreeMem$qqrpv
+  649d6 @Borlndmm@SysReallocMem$qqrpvi
+  649f5 borlndmm
+  649fe @Borlndmm@HeapAddRef$qqrv
+  64a18 @Borlndmm@HeapRelease$qqrv
+  64a33 hrdir_b.c: GetMem or FreeMem or ReallocMem from borlndmm failed
+  64a73 hrdir_b.c: FATAL!!! memory has been allocated prior to heap redirector hook!
+  64b64 no named exception thrown
+  64b7e bad exception thrown
+  64b93 bad alloc exception thrown
+  64bae Error
+  64bb4 rwstderr
+  64bf0 <notype>
+  64bf9 id->tpName
+  64c04 xxtype.cpp
+  64c13 xxtype.cpp
+  64c22 xxtype.cpp
+  64c2d tp1->tpName
+  64c39 xxtype.cpp
+  64c44 tp2->tpName
+  64c50 xxtype.cpp
+  64c5b IS_STRUC(base->tpMask)
+  64c72 xxtype.cpp
+  64c7d IS_STRUC(derv->tpMask)
+  64c94 xxtype.cpp
+  64c9f derv->tpClass.tpcFlags & CF_HAS_BASES
+  64cc5 xxtype.cpp
+  64cd0 ((unsigned __far *)vtablePtr)[-1] == 0
+  64cf7 xxtype.cpp
+  64d02 <notype>
+  64d0b topTypPtr != 0 && IS_STRUC(topTypPtr->tpMask)
+  64d39 xxtype.cpp
+  64d44 tgtTypPtr != 0 && IS_STRUC(tgtTypPtr->tpMask)
+  64d72 xxtype.cpp
+  64d7d srcTypPtr == 0 || IS_STRUC(srcTypPtr->tpMask)
+  64dab xxtype.cpp
+  64db6 __isSameTypeID(srcTypPtr, tgtTypPtr) == 0
+  64de0 xxtype.cpp
+  64deb tgtTypPtr != 0 && __isSameTypeID(topTypPtr, tgtTypPtr) == 0
+  64e27 xxtype.cpp
+  64e32 srcTypPtr
+  64e3c xxtype.cpp
+  64e47 ((unsigned __far *)vtablePtr)[-1] == 0
+  64e6e xxtype.cpp
+  64e79 addr
+  64e7e xxtype.cpp
+  64e89 Can't adjust class address (no base class entry found)
+  64ec0 !"Can't adjust class address (no base class entry found)"
+  64efa xxtype.cpp
+  65004 ___CPPdebugHook
+  6504c Stack Overflow!
+  655ec allocating handle lock table
+  65609 creating handle lock
+  6561e hlocks
+  65625 handles.c
+  6562f creating global handle lock
+  65660 ),(((((),(((
+  65684 *(((
+  65840 Error 0
+  65848 Invalid function number
+  65860 No such file or directory
+  6587a Path not found
+  65889 Too many open files
+  6589d Permission denied
+  658af Bad file number
+  658bf Memory arena trashed
+  658d4 Not enough memory
+  658e6 Invalid memory block address
+  65903 Invalid environment
+  65917 Invalid format
+  65926 Invalid access code
+  6593a Invalid data
+  65947 Bad address
+  65953 No such device
+  65962 Attempted to remove current directory
+  65988 Not same device
+  65998 No more files
+  659a6 Invalid argument
+  659b7 Arg list too big
+  659c8 Exec format error
+  659da Cross-device link
+  659ec Too many open files
+  65a00 No child processes
+  65a13 Inappropriate I/O control operation
+  65a37 Executable file in use
+  65a4e File too large
+  65a5d No space left on device
+  65a75 Illegal seek
+  65a82 Read-only file system
+  65a98 Too many links
+  65aa7 Broken pipe
+  65ab3 Math argument
+  65ac1 Result too large
+  65ad2 File already exists
+  65ae6 Possible deadlock
+  65af8 Operation not permitted
+  65b10 No such process
+  65b20 Interrupted function call
+  65b3a Input/output error
+  65b4d No such device or address
+  65b67 Resource temporarily unavailable
+  65b88 Block device required
+  65b9e Resource busy
+  65bac Not a directory
+  65bbc Is a directory
+  65bcc Directory not empty
+  65be0 Unknown error
+  65bf8 creating global stream lock
+  65c14 allocating stream lock table
+  65c31 creating stream lock
+  65c46 strm_locks
+  65c51 streams.c
+  65c5c (null)
+  66021 ($v)
+  66031 %H:%M:%S
+  6603a %m/%d/%y
+  66043 %A, %B %d, %Y
+  66057 Monday
+  6605e Tuesday
+  66066 Wednesday
+  66070 Thursday
+  66079 Friday
+  66080 Saturday
+  66089 Sunday
+  660ac January
+  660b4 February
+  660bd March
+  660c3 April
+  660cd June
+  660d2 July
+  660d7 August
+  660de September
+  660e8 October
+  660f0 November
+  660f9 December
+  66208 printf : floating point formats not linked
+  66233 scanf : floating point formats not linked
+  66270 printf : floating point formats not linked
+  6629b scanf : floating point formats not linked
+  66350 -INF
+  66355 +INF
+  6635a -NAN
+  6635f +NAN
+  663e0 Error: system code page access failure; MBCS table not initialized
+  66424 Assertion failed: 
+  66437 , file 
+  6643f , line 
+  66448 %02d/%02d/%04d %02d:%02d:%02d.%03d 
+  6647c Pure virtual function called
+  6649c Abnormal program termination
+  664d4 No space for copy of command line
+  664f8 No space for copy of command line
+  6658c creating atexit lock
+  666a9 An exception (%08X) occurred during DllEntryPoint or DllMain in module:
+  666f4 creating thread data lock
+  66710 Semaphore error 
+  671a0 ___CPPdebugHook
+  671b0 EDivByZero
+  671bb ERangeError
+  671c7 EIntOverflow
+  671d4 EInvalidOp
+  671df EZeroDivide
+  671eb EOverflow
+  671f5 EUnderflow
+  67200 EAccessViolation
+  67211 EPrivilege
+  6721c EControlC
+  67226 EStackOverflow
+  67235 Bad exception number
+  6724a !"Bad exception number"
+  67262 xx.cpp
+  67269 mask & TM_IS_REF
+  6727a xx.cpp
+  67281 srcmask & TM_IS_REF
+  67295 xx.cpp
+  6729c (ctorMask & 0x0100) != 0 || (ctorMask & 0x0020) == 0
+  672d1 xx.cpp
+  672d8 (ctorMask & 0x0080) == 0
+  672f1 xx.cpp
+  672f8 what?
+  672fe !"what?"
+  67307 xx.cpp
+  6730e what?
+  67314 !"what?"
+  6731d xx.cpp
+  67324 (dtorMask & 0x0080) == 0
+  6733d xx.cpp
+  67344 what?
+  6734a !"what?"
+  67353 xx.cpp
+  6735a (mfnMask & 0x0080) == 0
+  67372 xx.cpp
+  67379 what?
+  6737f !"what?"
+  67388 xx.cpp
+  6738f typeID || (reThrow && (flags & XDF_ISDELPHIEXCEPTION))
+  673c6 xx.cpp
+  673cd cctrAddr
+  673d6 xx.cpp
+  673dd xdp->xdArgBuff
+  673ec xx.cpp
+  673f3 dtorAddr
+  673fc xx.cpp
+  67403 argType
+  6740b xx.cpp
+  67412 __CPPexceptionList
+  67425 xx.cpp
+  6742f xx.cpp
+  67436 xdrPtr->xdERRaddr == xl
+  6744e xx.cpp
+  67455 !tpid || tpid->tpMask & (TM_IS_PTR | TM_IS_REF)
+  67485 xx.cpp
+  6748c dscPtr->xdERRaddr == errPtr
+  674a8 xx.cpp
+  674af dscPtr->xdHtabAdr == hdtPtr
+  674cb xx.cpp
+  674d2 dscPtr->xdArgCopy == 0
+  674e9 xx.cpp
+  674f0 (dscPtr->xdMask & TM_IS_PTR) == 0
+  67512 xx.cpp
+  67519 mask & TM_IS_PTR
+  6752a xx.cpp
+  67531 dscPtr->xdMask & TM_IS_PTR
+  6754c xx.cpp
+  67553 dscPtr->xdTypeID == dscPtr->xdBase
+  67576 xx.cpp
+  6757d hdtPtr->HDcctrAddr
+  67590 xx.cpp
+  67597 dscPtr->xdSize == size
+  675ae xx.cpp
+  675b5 xdrPtr && xdrPtr == *xdrLPP
+  675d1 xx.cpp
+  675d8 bogus context in Local_unwind()
+  675f8 !"bogus context in Local_unwind()"
+  6761b xx.cpp
+  67622 const 
+  67629 volatile 
+  67633 bogus context in _ExceptionHandler()
+  67658 !"bogus context in _ExceptionHandler()"
+  67680 xx.cpp
+  67687 varType->tpClass.tpcFlags & CF_HAS_DTOR
+  676af xx.cpp
+  676b6 varType->tpClass.tpcDtorAddr
+  676d3 xx.cpp
+  676da (errPtr->ERRcInitDtc >= varType->tpClass.tpcDtorCount) || flags
+  6771a xx.cpp
+  67721 varType->tpClass.tpcFlags & CF_HAS_DTOR
+  67749 xx.cpp
+  67753 xx.cpp
+  6775a bl->blOffs == 0
+  6776a xx.cpp
+  67771 dtorCnt < varCount
+  67784 xx.cpp
+  6778b IS_STRUC(blType->tpMask)
+  677a4 xx.cpp
+  677ab IS_STRUC(blType->tpMask)
+  677c4 xx.cpp
+  677cb memType
+  677d3 xx.cpp
+  677da memType->tpClass.tpcFlags & CF_HAS_DTOR
+  67802 xx.cpp
+  67809 varType->tpMask & TM_IS_ARRAY
+  67827 xx.cpp
+  6782e varType->tpArr.tpaElemType->tpClass.tpcFlags & CF_HAS_DTOR
+  67869 xx.cpp
+  67870 vdtCount
+  67879 xx.cpp
+  67880 etdCount <= elemCount || elemCount == 0
+  678a8 xx.cpp
+  678af dtrCount <= vdtCount
+  678c4 xx.cpp
+  678cb IS_CLASS(varType->tpMask)
+  678e5 xx.cpp
+  678ec ((unsigned __far *)vftAddr)[-1] == 0
+  67911 xx.cpp
+  67918 dttPtr->dttFlags & (DTCVF_PTRVAL|DTCVF_RETVAL)
+  67947 xx.cpp
+  6794e dttPtr->dttType->tpMask & TM_IS_PTR
+  67972 xx.cpp
+  67979 dttPtr->dttType->tpPtr.tppBaseType->tpClass.tpcFlags & CF_HAS_DTOR
+  679bc xx.cpp
+  679c3 IS_CLASS(dttPtr->dttType->tpMask) && (dttPtr->dttType->tpClass.tpcFlags & CF_HAS_DTOR)
+  67a1a xx.cpp
+  67a21 dtvtPtr->dttType->tpMask & TM_IS_ARRAY
+  67a48 xx.cpp
+  67a4f varType->tpClass.tpcFlags & CF_HAS_DTOR
+  67a77 xx.cpp
+  67a7e elemType->tpClass.tpcFlags & CF_HAS_DTOR
+  67aa7 xx.cpp
+  67aae varType->tpMask & TM_IS_ARRAY
+  67acc xx.cpp
+  67ad3 varType->tpMask & TM_IS_PTR
+  67aef xx.cpp
+  67af9 xx.cpp
+  67b00 **BCCxh1
+  67b4b F DE
+  67fde ppvObj
+  67fe5 d:\bcb\include\atl\atlhost.h
+  68002 %s @ %s/%d
+  6800d _ASSERTE: 
+  68018 %s failed - %s/%d
+  68030 Press [Y]es to terminate, [N]o to continue and [C]ancel to Debug
+  68072 p==0
+  68077 d:\bcb\include\atl\atlbase.h
+  68094 p==0
+  68099 d:\bcb\include\atl\atlbase.h
+  680b6 p!=0
+  680bb d:\bcb\include\atl\atlbase.h
+  680e2 ForceRemove
+  680ee NoRemove
+  680f7 Delete
+  680fe lpszPathName != 0
+  68110 bcbatllib.cpp
+  6811e CPropertyHelper::GetProperty
+  6813c CPropertyHelper::PutProperty
+  6815a _GetEntries()[0].pFunc == ((_ATL_CREATORARGFUNC*)1)
+  6818e bcbatllib.cpp
+  6819c _GetEntries()[0].pFunc == ((_ATL_CREATORARGFUNC*)1)
+  681d0 bcbatllib.cpp
+  681de CLSID
+  681e4 TYPELIB
+  681ec lpa != 0
+  681f5 d:\bcb\include\atl\atlconv.h
+  68212 lpw != 0
+  6821b d:\bcb\include\atl\atlconv.h
+  68238 WM_ATLGETHOST
+  68246 WM_ATLGETCONTROL
+  68257 AtlAxWin
+  68260 AtlAxWin
+  68269 pThis != 0
+  68274 d:\bcb\include\atl\atlcom.h
+  68290 pEntries->pFunc == ((_ATL_CREATORARGFUNC*)1)
+  682bd d:\bcb\include\atl\atlcom.h
+  682d9 pThis != 0
+  682e4 d:\bcb\include\atl\atlbase.h
+  68301 pEntries->pFunc == ((_ATL_CREATORARGFUNC*)1)
+  6832e d:\bcb\include\atl\atlbase.h
+  6834b !bBlind
+  68353 d:\bcb\include\atl\atlbase.h
+  68370 *ppv == 0
+  6837a d:\bcb\include\atl\atlcom.h
+  68396 p==0
+  6839b d:\bcb\include\atl\atlbase.h
+  683b8 p!=0
+  683bd d:\bcb\include\atl\atlbase.h
+  683da AUTOMATION
+  683e5 p!=0
+  683ea d:\bcb\include\atl\atlbase.h
+  68407 p!=0
+  6840c d:\bcb\include\atl\atlbase.h
+  68429 p==0
+  6842e d:\bcb\include\atl\atlbase.h
+  6844b p!=0
+  68450 d:\bcb\include\atl\atlbase.h
+  6846d p==0
+  68472 d:\bcb\include\atl\atlbase.h
+  6848f p!=0
+  68494 d:\bcb\include\atl\atlbase.h
+  684b1 p==0
+  684b6 d:\bcb\include\atl\atlbase.h
+  684d3 p!=0
+  684d8 d:\bcb\include\atl\atlbase.h
+  684f5 m_dwRef != -1L
+  68504 d:\bcb\include\atl\atlcom.h
+  68520 m_dwRef == 0
+  6852d d:\bcb\include\atl\atlcom.h
+  68549 IObjectWithSiteImpl::GetSite
+  68567 ppvSite
+  6856f d:\bcb\include\atl\atlcom.h
+  6858b pThis->m_pCurrentMsg == &msg
+  685a8 d:\bcb\include\atl\atlwin.h
+  685c4 Invalid message map ID (%i)
+  685e3 d:\bcb\include\atl\atlhost.h
+  68618 IObjectWithSiteImpl::SetSite
+  68636 No ServiceProvider!
+  6864a !hr && "No ServiceProvider!"
+  68667 d:\bcb\include\atl\atlhost.h
+  68684 IOleClientSite::GetContainer
+  686a2 IOleClientSite::ShowObject
+  686bf IOleInPlaceSite::OnUIActivate
+  686de ((HRESULT)(hr) >= 0)
+  686f3 d:\bcb\include\atl\atlhost.h
+  68710 m_spInPlaceFrame
+  68721 d:\bcb\include\atl\atlhost.h
+  6873e m_spInPlaceUIWindow
+  68752 d:\bcb\include\atl\atlhost.h
+  6876f IOleInPlaceSite::OnUIDeactivate
+  68790 _GetEntries()[0].pFunc == ((_ATL_CREATORARGFUNC*)1)
+  687c4 d:\bcb\include\atl\atlhost.h
+  687e1 m_plibid != 0 && m_pguid != 0
+  687ff d:\bcb\include\atl\atlcom.h
+  6881b Did you forget to pass the LIBID to CComModule::Init?
+  68851 !InlineIsEqualGUID(*m_plibid, GUID_NULL) && "Did you forget to pass the LIBID to CComModule::Init?"
+  688b5 d:\bcb\include\atl\atlcom.h
+  688d1 hDCScreen != 0
+  688e0 d:\bcb\include\atl\atlwin.h
+  688fc ::IsWindow(m_hWnd)
+  6890f d:\bcb\include\atl\atlwin.h
+  6892b ::IsWindow(hWndChild)
+  68941 d:\bcb\include\atl\atlhost.h
+  6895e lParam != 0
+  6896a d:\bcb\include\atl\atlhost.h
+  68987 ::IsWindow(m_hWnd)
+  6899a d:\bcb\include\atl\atlwin.h
+  689b6 ::IsWindow(m_hWnd)
+  689c9 d:\bcb\include\atl\atlwin.h
+  689e5 #32770
+  689ec ::IsWindow(m_hWnd)
+  689ff d:\bcb\include\atl\atlwin.h
+  68a1b hDCScreen != 0
+  68a2a d:\bcb\include\atl\atlwin.h
+  68a46 ::IsWindow(m_hWnd)
+  68a59 d:\bcb\include\atl\atlwin.h
+  68a75 ::IsWindow(m_hWnd)
+  68a88 d:\bcb\include\atl\atlwin.h
+  68aa4 ::IsWindow(m_hWnd)
+  68ab7 d:\bcb\include\atl\atlwin.h
+  68ad3 ((HRESULT)(hr) >= 0)
+  68ae8 d:\bcb\include\atl\atlbase.h
+  68b05 ::IsWindow(m_hWnd)
+  68b18 d:\bcb\include\atl\atlwin.h
+  68b34 ::IsWindow(m_hWnd)
+  68b47 d:\bcb\include\atl\atlwin.h
+  68b63 ::IsWindow(m_hWnd)
+  68b76 d:\bcb\include\atl\atlwin.h
+  68b92 ::IsWindow(m_hWnd)
+  68ba5 d:\bcb\include\atl\atlwin.h
+  68bc1 ::IsWindow(m_hWnd)
+  68bd4 d:\bcb\include\atl\atlwin.h
+  68bf0 ::IsWindow(m_hWnd)
+  68c03 d:\bcb\include\atl\atlwin.h
+  68c1f ::IsWindow(m_hWnd)
+  68c32 d:\bcb\include\atl\atlwin.h
+  68c4e m_str == 0
+  68c59 d:\bcb\include\atl\atlbase.h
+  68c76 p!=0
+  68c7b d:\bcb\include\atl\atlbase.h
+  68c98 p==0
+  68c9d d:\bcb\include\atl\atlbase.h
+  68cba m_hWnd != 0
+  68cc6 d:\bcb\include\atl\atlwin.h
+  68ce2 ::IsWindow(m_hWnd)
+  68cf5 d:\bcb\include\atl\atlwin.h
+  68d11 m_hWnd == 0
+  68d1d d:\bcb\include\atl\atlwin.h
+  68d39 ::IsWindow(hWnd)
+  68d4a d:\bcb\include\atl\atlwin.h
+  68d66 p==0
+  68d6b d:\bcb\include\atl\atlbase.h
+  68d88 p!=0
+  68d8d d:\bcb\include\atl\atlbase.h
+  68daa p==0
+  68daf d:\bcb\include\atl\atlbase.h
+  68dcc p==0
+  68dd1 d:\bcb\include\atl\atlbase.h
+  68dee p!=0
+  68df3 d:\bcb\include\atl\atlbase.h
+  68e10 p==0
+  68e15 d:\bcb\include\atl\atlbase.h
+  68e32 p!=0
+  68e37 d:\bcb\include\atl\atlbase.h
+  68e54 p==0
+  68e59 d:\bcb\include\atl\atlbase.h
+  68e76 p!=0
+  68e7b d:\bcb\include\atl\atlbase.h
+  68e98 p==0
+  68e9d d:\bcb\include\atl\atlbase.h
+  68eba p!=0
+  68ebf d:\bcb\include\atl\atlbase.h
+  68edc p!=0
+  68ee1 d:\bcb\include\atl\atlbase.h
+  68efe ppT != 0
+  68f07 d:\bcb\include\atl\atlbase.h
+  68f24 p!=0
+  68f29 d:\bcb\include\atl\atlbase.h
+  68f46 p==0
+  68f4b d:\bcb\include\atl\atlbase.h
+  68f68 ppT != 0
+  68f71 d:\bcb\include\atl\atlbase.h
+  68f8e p==0
+  68f93 d:\bcb\include\atl\atlbase.h
+  68fb0 p==0
+  68fb5 d:\bcb\include\atl\atlbase.h
+  68fd2 pp != 0
+  68fda d:\bcb\include\atl\atlcom.h
+  68ff6 p==0
+  68ffb d:\bcb\include\atl\atlbase.h
+  69018 pp != 0
+  69020 d:\bcb\include\atl\atlcom.h
+  6903c p==0
+  69041 d:\bcb\include\atl\atlbase.h
+  6905e ppT != 0
+  69067 d:\bcb\include\atl\atlbase.h
+  69084 ppT != 0
+  6908d d:\bcb\include\atl\atlbase.h
+  690aa pp != 0 && *pp == 0
+  690be d:\bcb\include\atl\atlbase.h
+  690db m_begin == 0
+  690e8 d:\bcb\include\atl\atlcom.h
+  69104 p!=0
+  69109 d:\bcb\include\atl\atlbase.h
+  69126 p==0
+  6912b d:\bcb\include\atl\atlbase.h
+  69148 p!=0
+  6914d d:\bcb\include\atl\atlbase.h
+  6916a p==0
+  6916f d:\bcb\include\atl\atlbase.h
+  6918c p!=0
+  69191 d:\bcb\include\atl\atlbase.h
+  691ae m_dwRef != -1L
+  691bd d:\bcb\include\atl\atlcom.h
+  691d9 m_dwRef > 0
+  691e5 d:\bcb\include\atl\atlcom.h
+  69201 pp != 0
+  69209 d:\bcb\include\atl\atlcom.h
+  69225 AXWIN UI Window
+  69235 AXWIN Frame Window
+  69248 pProc != 0
+  69253 d:\bcb\include\atl\atlwin.h
+  6926f ATL:%8.8X
+  69279 pProc != 0
+  69284 d:\bcb\include\atl\atlwin.h
+  692a0 p->pWndProc != 0
+  692b1 d:\bcb\include\atl\atlwin.h
+  692cd m_hWnd == 0
+  692d9 d:\bcb\include\atl\atlwin.h
+  692f5 m_hWnd == hWnd
+  69304 d:\bcb\include\atl\atlwin.h
+  69320 pThis != 0
+  6932b d:\bcb\include\atl\atlwin.h
+  6b288 false
+  6b28e true
+  6ba2c _DATA
+  6ba32 DA6-
+  6ba80 __llb-
+  6c71c ADVAPI32.DLL
+  6c729 KERNEL32.DLL
+  6c736 COMCTL32.DLL
+  6c743 GDI32.DLL
+  6c74d USER32.DLL
+  6c758 OLE32.DLL
+  6c762 OLEAUT32.DLL
+  6c76f OLEPRO32.DLL
+  6c77e RegCloseKey
+  6c78c RegCreateKeyExA
+  6c79e RegDeleteKeyA
+  6c7ae RegEnumKeyExA
+  6c7be RegFlushKey
+  6c7cc RegOpenKeyExA
+  6c7dc RegQueryValueExA
+  6c7f0 RegSetValueExA
+  6c802 CloseHandle
+  6c810 CompareStringA
+  6c822 CreateEventA
+  6c832 CreateFileA
+  6c840 CreateThread
+  6c850 DebugBreak
+  6c85e DeleteCriticalSection
+  6c876 DisableThreadLibraryCalls
+  6c892 EnterCriticalSection
+  6c8aa EnumCalendarInfoA
+  6c8be ExitProcess
+  6c8cc FindClose
+  6c8d8 FindFirstFileA
+  6c8ea FindResourceA
+  6c8fa FlushInstructionCache
+  6c912 FormatMessageA
+  6c924 FreeEnvironmentStringsA
+  6c93e FreeLibrary
+  6c94c FreeResource
+  6c95c GetACP
+  6c966 GetCPInfo
+  6c972 GetCommandLineA
+  6c984 GetCurrentDirectoryA
+  6c99c GetCurrentProcess
+  6c9b0 GetCurrentProcessId
+  6c9c6 GetCurrentThreadId
+  6c9dc GetDiskFreeSpaceA
+  6c9f0 GetEnvironmentStrings
+  6ca08 GetFileSize
+  6ca16 GetFileType
+  6ca24 GetLastError
+  6ca34 GetLocalTime
+  6ca44 GetLocaleInfoA
+  6ca56 GetModuleFileNameA
+  6ca6c GetModuleHandleA
+  6ca80 GetOEMCP
+  6ca8c GetProcAddress
+  6ca9e GetProcessHeap
+  6cab0 GetShortPathNameA
+  6cac4 GetStartupInfoA
+  6cad6 GetStdHandle
+  6cae6 GetStringTypeW
+  6caf8 GetSystemInfo
+  6cb08 GetThreadLocale
+  6cb1a GetTickCount
+  6cb2a GetVersion
+  6cb38 GetVersionExA
+  6cb48 GlobalAddAtomA
+  6cb5a GlobalAlloc
+  6cb68 GlobalDeleteAtom
+  6cb7c GlobalFree
+  6cb8a GlobalHandle
+  6cb9a GlobalLock
+  6cba8 GlobalReAlloc
+  6cbb8 GlobalUnlock
+  6cbc8 HeapAlloc
+  6cbd4 HeapDestroy
+  6cbe2 HeapFree
+  6cbee InitializeCriticalSection
+  6cc0a InterlockedDecrement
+  6cc22 InterlockedIncrement
+  6cc3a LeaveCriticalSection
+  6cc52 LoadLibraryA
+  6cc62 LoadLibraryExA
+  6cc74 LoadResource
+  6cc84 LocalAlloc
+  6cc92 LocalFree
+  6cc9e LockResource
+  6ccae MulDiv
+  6ccb8 MultiByteToWideChar
+  6ccce OutputDebugStringA
+  6cce4 RaiseException
+  6ccf6 ReadFile
+  6cd02 RtlUnwind
+  6cd0e SetConsoleCtrlHandler
+  6cd26 SetEndOfFile
+  6cd36 SetErrorMode
+  6cd46 SetEvent
+  6cd52 SetFilePointer
+  6cd64 SetHandleCount
+  6cd76 SetLastError
+  6cd86 SetThreadLocale
+  6cd98 SizeofResource
+  6cdaa Sleep
+  6cdb2 TlsAlloc
+  6cdbe TlsFree
+  6cdc8 TlsGetValue
+  6cdd6 TlsSetValue
+  6cde4 UnhandledExceptionFilter
+  6ce00 VirtualAlloc
+  6ce10 VirtualFree
+  6ce1e VirtualQuery
+  6ce2e WaitForSingleObject
+  6ce44 WideCharToMultiByte
+  6ce5a WriteFile
+  6ce66 lstrcatA
+  6ce72 lstrcmpA
+  6ce7e lstrcpyA
+  6ce8a lstrcpynA
+  6ce96 lstrlenA
+  6cea2 lstrlenW
+  6ceae ImageList_Add
+  6cebe ImageList_BeginDrag
+  6ced4 ImageList_Create
+  6cee8 ImageList_Destroy
+  6cefc ImageList_DragEnter
+  6cf12 ImageList_DragLeave
+  6cf28 ImageList_DragMove
+  6cf3e ImageList_DragShowNolock
+  6cf5a ImageList_Draw
+  6cf6c ImageList_EndDrag
+  6cf80 ImageList_GetBkColor
+  6cf98 ImageList_GetDragImage
+  6cfb2 ImageList_GetIconSize
+  6cfca ImageList_GetImageCount
+  6cfe4 ImageList_Read
+  6cff6 ImageList_Remove
+  6d00a ImageList_ReplaceIcon
+  6d022 ImageList_SetBkColor
+  6d03a ImageList_SetDragCursorImage
+  6d05a ImageList_SetIconSize
+  6d072 ImageList_Write
+  6d084 ImageList_DrawEx
+  6d098 BitBlt
+  6d0a2 CopyEnhMetaFileA
+  6d0b6 CreateBitmap
+  6d0c6 CreateBrushIndirect
+  6d0dc CreateCompatibleBitmap
+  6d0f6 CreateCompatibleDC
+  6d10c CreateDIBSection
+  6d120 CreateDIBitmap
+  6d132 CreateFontIndirectA
+  6d148 CreateHalftonePalette
+  6d160 CreatePalette
+  6d170 CreatePenIndirect
+  6d184 CreateSolidBrush
+  6d198 DeleteDC
+  6d1a4 DeleteEnhMetaFile
+  6d1b8 DeleteObject
+  6d1c8 ExcludeClipRect
+  6d1da GetBitmapBits
+  6d1ea GetBrushOrgEx
+  6d1fa GetClipBox
+  6d208 GetCurrentPositionEx
+  6d220 GetDCOrgEx
+  6d22e GetDIBColorTable
+  6d242 GetDIBits
+  6d24e GetDeviceCaps
+  6d25e GetEnhMetaFileBits
+  6d274 GetEnhMetaFileHeader
+  6d28c GetEnhMetaFilePaletteEntries
+  6d2ac GetObjectA
+  6d2ba GetPaletteEntries
+  6d2ce GetPixel
+  6d2da GetStockObject
+  6d2ec GetSystemPaletteEntries
+  6d306 GetTextExtentPoint32A
+  6d31e GetTextMetricsA
+  6d330 GetWinMetaFileBits
+  6d346 GetWindowOrgEx
+  6d358 IntersectClipRect
+  6d36c LPtoDP
+  6d376 LineTo
+  6d380 MaskBlt
+  6d38a MoveToEx
+  6d396 PatBlt
+  6d3a0 PlayEnhMetaFile
+  6d3b2 RealizePalette
+  6d3c4 RectVisible
+  6d3d2 RestoreDC
+  6d3de SaveDC
+  6d3e8 SelectObject
+  6d3f8 SelectPalette
+  6d408 SetBkColor
+  6d416 SetBkMode
+  6d422 SetBrushOrgEx
+  6d432 SetDIBColorTable
+  6d446 SetEnhMetaFileBits
+  6d45c SetMapMode
+  6d46a SetPixel
+  6d476 SetROP2
+  6d480 SetStretchBltMode
+  6d494 SetTextColor
+  6d4a4 SetViewportOrgEx
+  6d4b8 SetWinMetaFileBits
+  6d4ce SetWindowOrgEx
+  6d4e0 StretchBlt
+  6d4ee UnrealizeObject
+  6d500 ActivateKeyboardLayout
+  6d51a AdjustWindowRectEx
+  6d530 BeginPaint
+  6d53e CallNextHookEx
+  6d550 CallWindowProcA
+  6d562 CharLowerA
+  6d570 CharLowerBuffA
+  6d582 CharNextA
+  6d58e CheckMenuItem
+  6d59e ClientToScreen
+  6d5b0 CreateAcceleratorTableA
+  6d5ca CreateIcon
+  6d5d8 CreateMenu
+  6d5e6 CreatePopupMenu
+  6d5f8 CreateWindowExA
+  6d60a DefFrameProcA
+  6d61a DefMDIChildProcA
+  6d62e DefWindowProcA
+  6d640 DeleteMenu
+  6d64e DestroyCursor
+  6d65e DestroyIcon
+  6d66c DestroyMenu
+  6d67a DestroyWindow
+  6d68a DispatchMessageA
+  6d69e DrawEdge
+  6d6aa DrawFrameControl
+  6d6be DrawIcon
+  6d6ca DrawIconEx
+  6d6d8 DrawMenuBar
+  6d6e6 DrawTextA
+  6d6f2 EnableMenuItem
+  6d704 EnableScrollBar
+  6d716 EnableWindow
+  6d726 EndPaint
+  6d732 EnumThreadWindows
+  6d746 EnumWindows
+  6d754 EqualRect
+  6d760 FillRect
+  6d76c FindWindowA
+  6d77a FrameRect
+  6d786 GetActiveWindow
+  6d798 GetCapture
+  6d7a6 GetClassInfoA
+  6d7b6 GetClassInfoExA
+  6d7c8 GetClassNameA
+  6d7d8 GetClientRect
+  6d7e8 GetClipboardData
+  6d7fc GetCursor
+  6d808 GetCursorPos
+  6d818 GetDC
+  6d820 GetDCEx
+  6d82a GetDesktopWindow
+  6d83e GetDlgItem
+  6d84c GetFocus
+  6d858 GetForegroundWindow
+  6d86e GetIconInfo
+  6d87c GetKeyNameTextA
+  6d88e GetKeyState
+  6d89c GetKeyboardLayout
+  6d8b0 GetKeyboardLayoutList
+  6d8c8 GetKeyboardState
+  6d8dc GetKeyboardType
+  6d8ee GetLastActivePopup
+  6d904 GetMenu
+  6d90e GetMenuItemCount
+  6d922 GetMenuItemID
+  6d932 GetMenuItemInfoA
+  6d946 GetMenuState
+  6d956 GetMenuStringA
+  6d968 GetParent
+  6d974 GetPropA
+  6d980 GetScrollInfo
+  6d990 GetScrollPos
+  6d9a0 GetScrollRange
+  6d9b2 GetSubMenu
+  6d9c0 GetSysColor
+  6d9ce GetSystemMetrics
+  6d9e2 GetTopWindow
+  6d9f2 GetWindow
+  6d9fe GetWindowDC
+  6da0c GetWindowLongA
+  6da1e GetWindowPlacement
+  6da34 GetWindowRect
+  6da44 GetWindowTextA
+  6da56 GetWindowTextLengthA
+  6da6e GetWindowThreadProcessId
+  6da8a InflateRect
+  6da98 InsertMenuA
+  6daa6 InsertMenuItemA
+  6dab8 IntersectRect
+  6dac8 InvalidateRect
+  6dada InvalidateRgn
+  6daea IsChild
+  6daf4 IsDialogMessageA
+  6db08 IsIconic
+  6db14 IsRectEmpty
+  6db22 IsWindow
+  6db2e IsWindowEnabled
+  6db40 IsWindowVisible
+  6db52 IsZoomed
+  6db5e KillTimer
+  6db6a LoadBitmapA
+  6db78 LoadCursorA
+  6db86 LoadIconA
+  6db92 LoadKeyboardLayoutA
+  6dba8 LoadStringA
+  6dbb6 MapVirtualKeyA
+  6dbc8 MapWindowPoints
+  6dbda MessageBoxA
+  6dbe8 OemToCharA
+  6dbf6 OffsetRect
+  6dc04 PeekMessageA
+  6dc14 PostMessageA
+  6dc24 PostQuitMessage
+  6dc36 PostThreadMessageA
+  6dc4c PtInRect
+  6dc58 RedrawWindow
+  6dc68 RegisterClassA
+  6dc7a RegisterClassExA
+  6dc8e RegisterClipboardFormatA
+  6dcaa RegisterWindowMessageA
+  6dcc4 ReleaseCapture
+  6dcd6 ReleaseDC
+  6dce2 RemoveMenu
+  6dcf0 RemovePropA
+  6dcfe ScreenToClient
+  6dd10 ScrollWindow
+  6dd20 SendMessageA
+  6dd30 SetActiveWindow
+  6dd42 SetCapture
+  6dd50 SetClassLongA
+  6dd60 SetCursor
+  6dd6c SetFocus
+  6dd78 SetForegroundWindow
+  6dd8e SetMenu
+  6dd98 SetMenuItemInfoA
+  6ddac SetPropA
+  6ddb8 SetRect
+  6ddc2 SetScrollInfo
+  6ddd2 SetScrollPos
+  6dde2 SetScrollRange
+  6ddf4 SetTimer
+  6de00 SetWindowLongA
+  6de12 SetWindowPlacement
+  6de28 SetWindowPos
+  6de38 SetWindowTextA
+  6de4a SetWindowsHookExA
+  6de5e ShowCursor
+  6de6c ShowOwnedPopups
+  6de7e ShowScrollBar
+  6de8e ShowWindow
+  6de9c SystemParametersInfoA
+  6deb4 TrackPopupMenu
+  6dec6 TranslateMDISysAccel
+  6dede TranslateMessage
+  6def2 UnhookWindowsHookEx
+  6df08 UnregisterClassA
+  6df1c UpdateWindow
+  6df2c WaitMessage
+  6df3a WinHelpA
+  6df46 WindowFromPoint
+  6df58 wsprintfA
+  6df64 GetSystemMenu
+  6df74 CLSIDFromProgID
+  6df86 CLSIDFromString
+  6df98 CoCreateInstance
+  6dfac CoInitialize
+  6dfbc CoRevokeClassObject
+  6dfd2 CoTaskMemAlloc
+  6dfe4 CoTaskMemFree
+  6dff4 CoUninitialize
+  6e006 CreateStreamOnHGlobal
+  6e01e IsEqualGUID
+  6e02c OleInitialize
+  6e03c OleLockRunning
+  6e04e OleUninitialize
+  6e060 ProgIDFromCLSID
+  6e072 StringFromCLSID
+  6e084 CreateErrorInfo
+  6e096 GetErrorInfo
+  6e0a6 LoadRegTypeLib
+  6e0b8 LoadTypeLib
+  6e0c6 RegisterTypeLib
+  6e0d8 SetErrorInfo
+  6e0e8 SysAllocString
+  6e0fa SysAllocStringLen
+  6e10e SysFreeString
+  6e11e SysReAllocStringLen
+  6e134 SysStringLen
+  6e144 VariantChangeTypeEx
+  6e15a VariantClear
+  6e16a VariantCopyInd
+  6e17c OleCreateFontIndirect
+  6e2be emxunit.dll
+  6e2ca @@Emxunit@Finalize
+  6e2dd @@Emxunit@Initialize
+  6e2f2 @@Emxunit_atl@Finalize
+  6e309 @@Emxunit_atl@Initialize
+  6e322 @@Emxunit_tlb@Finalize
+  6e339 @@Emxunit_tlb@Initialize
+  6e352 @Emxunit_tlb@CLSID_ExtensionUnit
+  6e373 @Emxunit_tlb@IID_IExtensionUnit
+  6e393 @Emxunit_tlb@IID_IKsNodeControl
+  6e3b3 @Emxunit_tlb@LIBID_emxunit
+  6e3ce DllCanUnloadNow
+  6e3de DllGetClassObject
+  6e3f0 DllRegisterServer
+  6e402 DllUnregisterServer
+  6e416 ___CPPdebugHook
+  6e604 Y]06
+  6e64c Y]06
+  6e664 Y]06
+  6e6ac Y]06
+  6e6c4 Y]06
+  6e72c Y]06
+  6e744 Y]06
+  6e78c Y]06
+  6e7a4 Y]06
+  6e7bc Y]06
+  6e7d4 Y]06
+  6e7ec Y]06
+  6e804 Y]06
+  6e81c Y]06
+  6e834 Y]06
+  6e84c Y]06
+  6e864 Y]06
+  6e87c Y]06
+  6e894 Y]06
+  6e8ac Y]06
+  6e8c4 Y]06
+  6e8dc Y]06
+  6e8f4 Y]06
+  6e90c Y]06
+  6e924 Y]06
+  6e93c Y]06
+  6e954 Y]06
+  6e96c Y]06
+  6e984 Y]06
+  6e99c Y]06
+  6e9b4 Y]06
+  6e9cc Y]06
+  6e9e4 Y]06
+  6e9fc Y]06
+  6ea14 Y]06
+  6ea2c Y]06
+  6ea44 Y]06
+  6ec58 MSFT
+  6f046 stdole2.tlbWWW
+  6f25e )gemxunitW
+  6f273 5IKsNodeControlWWd
+  6f28f 3IExtensionUnitWW
+  6f2ab _ExtensionUnitWWW
+  6f2c8 put_NodeIdWW
+  6f2df $dwNodeId
+  6f2f4 put_KsControlWWW
+  6f310 pKsControlWWd
+  6f328 get_InfoSize
+  6f33f HpulSizeWd
+  6f354 get_Info
+  6f367 uulSizeWW
+  6f37c pInfoWWWd
+  6f38e 7(get_PropertySize
+  6f3ab PPropertyIdWWd
+  6f3c4 get_Property
+  6f3dc pValueWWd
+  6f3f0 put_Propertyd
+  6f406 sGis_Ready
+  6f41b 4bReadyWWd
+  6f430 endW
+  6f436 emxunit LibraryWWW"
+  6f44a Interface for ExtensionUnit Object
+  6f46e ExtensionUnit CoClassW
+  6ffba HHHGD
+  6ffda HHHDG
+  6fffa HHHGG
+  7000d DGDwDtw
+  7001a HHHGDD
+  7002d GGDwD
+  7003a HHHDGD
+  7004d GDDwD
+  7005a HHHGGD
+  7006d DGDwGH
+  7007a HHHDDD
+  7008e DDwH
+  7009a HHHH
+  700ba HHHH
+  700da HHHH
+  700fa HHHH
+  7011a HHHH
+  71dd8 &=O8
+  7200f >S>]>g>
+  7201f >J?c?
+  72043 3#4.4(444
+  7204d 4:4K4
+  7205f 5#6>6]6t6
+  7207b 9E9J9
+  7208b :;:k:
+  72091 :';>;C;
+  72099 <K<b<g<@=o=
+  720b9 0$0+010:0G0S0g0m0
+  720dd 1%1B1z1
+  720f7 2+2J2_2h2m2r2
+  72127 3*373D3J3
+  72141 0-060g0}0
+  72159 222m2
+  72169 3	4d4
+  72183 6d6i6
+  72197 9<9A9
+  7219d 9R:W:
+  721af <2=7=
+  721b7 =R>T?Y?
+  721cb 0/141m1r1z2@3
+  721db 3L4_4
+  721e1 4X5]5|5
+  721f1 5X6|6
+  721fd 607w9
+  72205 9K:k:O;
+  72217 =+=P=
+  72251 0a1f1
+  7225d 2A2F2}2
+  72275 4@4t4
+  72293 7:8?8
+  7229f 8L9w9
+  722b9 <M=R=~=
+  722dd 1L1X1
+  722ef 22373
+  72309 6.7o7}7
+  72311 8P8p8|8
+  7231b 8S9X9-:2:
+  72327 :)<==B=k=
+  72353 ?00<0H0T0
+  72371 2$20252L2Q2v2{2n3s3
+  72387 3F4K4
+  72397 4*585=5v5
+  723b3 :+:[:
+  723c1 ;-<2<W<
+  723cb <%=*=Y=^=
+  723e7 > >$>(>8>I>M>^>f>
+  72407 ? ?$?(?,?0?4?8?<?D?T?
+  7245d :\;l;
+  72491 < <$<(<b<
+  7249f =*=0=?=s=g=
+  724d7 ><0t0
+  724e9 1>1G1U1Z1_1p1
+  724fb 1/242
+  72505 263R3k3
+  72513 4+4D4w4
+  72521 5'5@5]5c5l5t5
+  72535 51666M6
+  72545 9i9n9
+  7254d 9!:&:U:Z:
+  72561 0*0.0Q1v1
+  7257d 3F4r4
+  72595 6D8P8
+  725cb >/?V?
+  725e3 ?F6N6\6`6t6
+  72623 7 7$7(7,7074787<7@7D7
+  7267d 5 5$5(5,5054585<5@5D5H5L5Z5^5b5f5|5
+  726d5 6 6$6(6,6064686
+  726e7 181`1
+  726fd 2_3S3l3~3
+  72721 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+  7276c H?L?P?T?X?\?`?d?h?
+  7279f 7D767^7
+  727c5 8%8/8:8
+  727d3 979?9M9Y9a9+9t9
+  727ed =S=[=
+  72813 ? ?@?'0
+  72833 2,24282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+  72881 3_3,4
+  72891 6=6_6s6
+  728a0 Q?h?X?x?
+  728e3 <.<2<6<@<K<O<]<
+  72929 =#='=9===5=[=_=c=
+  7294f ><>`>~>
+  7295d ><?-9M9Q9o9s9
+  72979 :&:E9@:L:_:g:k:
+  729a3 ;4;a;
+  729df <X7\7`7d7h7l7p7t7x7|7
+  72a31 8*828J8N8R8V8Z8^8b8p8
+  72a5d 9%9H1
+  72a77 4&4?4F434X4j4p4
+  72ac3 7 7$7(7,7074787<7@7D7H7L7P7T7
+  72afb 7>7O7
+  72b03 8+9[9
+  72b21 >'>3>B>N>Z>
+  72b49 0>0B0:0`0d0h0
+  72b6b 0B1f1n1
+  72b7b 2$2(2,2024282<2@2D2H2L2P2T2X2h2
+  72be7 4a7/:O;
+  72bf1 5t7J8
+  72c1f 6x7b8
+  72c2d 9,:l:
+  72c3d =I=S>y>
+  72c54 $0A0
+  72c63 4-5X5]5e5j5
+  72c77 5b6q6
+  72c7f 6V6O738q8
+  72c9b :E<N<q<z<
+  72cdb 6%919E9Q9V:x:
+  72cef <B=g>
+  72cff :R=o=
+  72d07 =Z>w>
+  72d35 ?=?E?\?d?
+  72d93 ='=+=/=G=O=f=j=n=
+  72dcd >)>->1>I>M>Q>|>l>
+  72df3 >t:x:
+  72e19 :	;<;,;8;H;L;T;X;\;`;d;h;l;p;t;x;|;
+  72e55 <'<+</<F<J<N<
+  72e63 <f<j<n<
+  72e87 6'686k6r6}6_6
+  72ea9 7 888T8l8
+  72edb 909I9l9|9
+  72eef :h:X:R0e0
+  72efd 1-1W1
+  72f2f 5$5,545<5D5L5T5\5d5
+  72f51 5 5(50585@5H5P5X5`5h5l5
+  72f97 5,5L5T5X5\5`5d5h5l5p5t5A6
+  72fb1 6$7v7
+  72fb9 8>8s8
+  72fc7 9P9Z9
+  72fd3 ?+?F?`3d3h3l3p3t3x3|3
+  73017 4 4$4(4,40444T4D4d4l4p4t4x4|4
+  7306f 2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2
+  730bb 3$3,3034383<3@3D3H3L3P3T3X3\3
+  730e7 0 0$0,0<0J0N0p0`0l0|0
+  73123 1(1014181<1@1D1H1L1P1T1h1
+  7317d >!?.?l?
+  731af 2&3K3+505k5
+  731c5 6z6j6
+  731d9 738^8
+  731e7 8:9*9L9j9
+  731fb ;);=;J;^;p;z;
+  73210 (0Y0e0t0H0
+  73233 3/3>3!3U3
+  73259 9A:{:
+  7326b <U=z=
+  73285 <*</<
+  7328f =a>*>
+  732ad 4.5o5
+  732c7 8k8}8
+  732d5 9 9(9,9094989<9@9D9H9L9P9T9X9
+  73309 :':;:
+  73345 8N9p:
+  73375 = =$=8=K=O=w=
+  7338b =+>m>
+  73391 >r>e?
+  733a4 P0b0
+  733bd 7&8j8U9
+  733c9 :B;Y;
+  733f5 3#4~434
+  73434 4?H?v?z?
+  7344f ?~=S>y>
+  7345d =4=C=
+  73467 ;W<l<
+  7347d <*<6<G<a<v<
+  7349f =%=?=Q=U=Y=r=z=
+  734bb =	>$>0>G>O>m>u>
+  734df ?(?0?^1
+  734eb 3o354
+  734f5 445D5
+  7352d 8 8$8(8
+  73535 8L9}9
+  73543 ;D;N;];/;:;g;q;{;
+  7357c d>h>l>p>t>x>|>
+  735d9 ? ?$?(?,?0?4?8?<?@?D?N?R?d?t?x?
+  735fb ?T<X<\<`<d<h<l<p<t<x<|<
+  7365b ="=<=V=Z=p=h=
+  73671 >7>L><>X>\> 9>9p9`9
+  736a7 :":::F:^:
+  736b9 ;(;0;
+  736c3 :	;H;P;
+  736e1 < <$<(<,<0<4<8<<<@<D<H<L<P<
+  73705 6#7G7n7
+  73719 4#5*6
+  73725 0#1j1
+  7372d 1Q2u2
+  73741 4#4E4
+  73751 566x6
+  7375b 6	7/7
+  73763 788M8s8
+  7377d 0&0U0s0
+  73791 1?1G1K1
+  7379d 1!2%2E2M2i2q2
+  737b9 2I0k0^1
+  737c9 3%3)3
+  737d1 2?3G3
+  737d7 0K3_3g3
+  737e7 494`4
+  737ed 4J5o5
+  73813 ='?J?p?
+  7382f 9(9M9h9t9
+  73841 :K:a:i:m:
+  73857 ;=;b;
+  7386b ; 9E9
+  7387b ;5;Z;
+  73889 <1<c<y<
+  73895 =?=d=
+  7389f >b><>
+  738d3 8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+  73927 6>6d6
+  7396b 7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+  739a7 030;0Y0
+  739b7 1/171;1W1[1o1w1{1
+  739cd 202Q2Y2}2
+  739ed 2(2u2
+  739fb 213G3u3
+  73a07 424W4{4
+  73a13 5V5z5
+  73a2c 4;g;~;
+  73a3d <3<<<D<M<]<r<d<
+  73a5b =!=E=[=
+  73a69 =(>N>V>
+  73a85 >6?N?
+  73aad 9&989E9I9h9X9d9x9
+  73af3 :&:*:
+  73b05 :W;<;J;
+  73b0d ;%;@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+  73b61 8#8'8H8h8p8t8x8|8
+  73b8f 8 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6
+  73bff 7 7$7(7,7074787<7
+  73c25 5"5&5*5.52565:5>5`5P5p5x5|5
+  73c8f 6h3l3p3t3x3|3
+  73cbf 3V4Z4^4b4f4j4n4r4v4z4~4
+  73d11 0-0\0v0
+  73d1f 0T1r1
+  73d29 1 2\2
+  73d6b 3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3
+  73d98 50p0
+  73dd9 :.;_;
+  73dfd 3'3B3h4Y4
+  73e09 4J5R5
+  73e11 6!6W6i6
+  73e25 8N8Q9
+  73e35 9,9v9
+  73e41 :#;E;Y;m;
+  73e5d <2=s=
+  73ea3 6@7!8
+  73ec3 ;>;[;
+  73f01 0L0`0
+  73f0f 3)383
+  73f1d 656M6m6x6
+  73f2f 7=7O7m7
+  73f3f 7'8?8R8d8
+  73f67 :":>:
+  73f75 <@<V<
+  73f89 1L0[0
+  73f97 0,0f0}0
+  73fa1 203@3R3f3
+  73fb3 4%5J506G6
+  73fbf 9R:`:
+  73fd1 <H>Y>g>
+  73fdb ?C?`?
+  73ff1 <f=f>
+  73fff 0F2;4
+  74009 0!1h1
+  7401b 3*3H3a3
+  74037 6#6=6
+  74041 6)737
+  74065 ;%;3;E;\;f;u;
+  74075 ;I93:I:
+  74087 1y3,4
+  74093 5X5g5v5
+  740b5 7'737]7
+  740bf 8C8V8a8
+  74103 ;i<m<q<u<y<}<
+  74131 1g2\2r2
+  74143 3)333i3
+  7414b 3J3Y3v3|3
+  7416f 435E5k5J5|5
+  7417f 6R7a7
+  741a3 8>9T9
+  741c3 5'8;8
+  741d3 :=:L:
+  741dd <D<Z<
+  741e9 >.>F>h>
+  741f1 ?!?@?
+  74219 ? ?$?(?,?0?4?8?<?T?l?
+  74271 > >$>(>,>0>4>8><>@>D>H>L>P>d>x>|>
+  742d3 < <$<(<,<0<4<8<H<h<p<t<x<|<
+  74321 = =$=(=,=0=4=8=<=@=D=\=|=
+  7433b =Q0X2~2
+  74343 2L3o3
+  7434f 5-4i7
+  74377 9 929
+  7438d :0:P:X:q:y:
+  743a1 :89S9
+  743b1 ;4;Q;p;
+  743f4 F>J>N>R>V>Z>^>b>f>j>n>r>v>z>~>
+  74461 ?"?4?E?I?Z?f?
+  74473 ?X<\<`<d<h<l<p<t<x<
+  74489 <r=v=z=~=
+  744e1 >">&>*>.>2>6>:>>>B>
+  74509 ;,;H;Z;
+  74557 < <$<(<,<0<4<8<<<@<D<H<L<P<T<
+  745ab : :$:(:,:0:4:8:<:@:D:T:t:|:
+  745f7 8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+  74637 889<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+  74675 0'0,0\0L0h0l0t0x0|0
+  746a7 161Z1
+  746af 1>1b1
+  746b7 142t2
+  74705 8 8$8
+  7470b 9/:v:
+  74715 :1;s;k<
+  7472c ;3L3H3h3p3t3x3|3
+  74775 4)474~4
+  7478d 6&7p7y7
+  747ab 8L1P1T1X1\1`1d1h1l1p1t1x1|1
+  747fd 2$2(2,2024282<2@2D2
+  7483b 0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+  74895 1 1$1(1,1014181<1@1D1H1
+  748bb ;5;H;e;t;
+  748d3 <g<s<
+  748e5 =9>`>
+  748f3 >	?/?
+  74903 ?66H6o6x6
+  74927 7"7(7
+  7493f 8#8)818Z8
+  7494d 9F9R8k8
+  7495f :#:+:9:K:[:d:
+  7499f 2$2`2
+  749a7 243A3J3S3n3
+  749bf 4"404;4A4Z4c4k4y4~4
+  749e9 5-5:5\5i5}5
+  749ff 6"6.6
+  74a11 1$2D2
+  74a1f 2:3p3
+  74a31 535d5
+  74a45 ;T<}<
+  74a8f 929;9E9
+  74ab9 5#515
+  74ac7 8D8E:P:v;
+  74ae9 0'3K3
+  74af1 3	4%4
+  74af7 3F4q4
+  74aff 536f6
+  74b0f 9=:A:E:I:M:Q:U:j;s;S<
+  74b2d =/>?>
+  74b4d 174S4
+  74b57 405B5x5
+  74b77 :,:R:
+  74bf1 7*797P7_7(8e>
+  74c1b 7V8s8
+  74c2b <D=m=
+  74c4b 1X0p243
+  74c69 7	8#8
+  74c73 :T;r;
+  74c7f <q>x>
+  74cb1 ::<J<`;
+  74cbf ?,?M?e?
+  74cd1 080U0
+  74cf7 7j8p7
+  74d05 9(:W:2?
+  74d55 =6=:=
+  74d5b <h= <:<\<
+  74d6f <$=L=p=~=
+  74d7f > >D>
+  74da5 ? ?$?(?,?0?D?d?l?p?t?x?
+  74de3 :$:,:4:<:D:L:T:\:d:l:t:|:
+  74e23 ;$;,;4;<;D;L;g;[;t;
+  74e53 7#7+7l7P7
+  74e79 8W8^8m8x8K8
+  74ea3 9$9,949<9D9L9T9\9d9l9t9|9i0n0l1
+  74ecd 1V2s2V3
+  74ee1 4'4<4Q4f4{4
+  74ef9 424G4\4q4
+  74f15 4"474L4a4v4
+  74f2d 6!686M6X6c6t6
+  74f55 ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+  74f95 =0= =,=<=@=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+  74feb >(>,><>[>|>
+  7500f >1;5;M;`;\;|;
+  75051 < <$<(<,<0<4<8<<<H<T<h<p<t<x<|<
+  7509f 9$9(9,9094989<9@9D9H9L9P9T9l9
+  750eb : :$:(:,:0:4:
+  75107 ;!;%;);-;87<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+  7515f 8(8H8P8T8X8\8`8d8h8l8p8t8x8|8
+  751a7 6 6(6,6064686<6@6D6H6L6X6\6`6
+  751c5 6$6P6T6d6h6l6p6t6x6|6
+  75203 7 7$7(7,70747
+  75213 4 4$4(4,404@4`4h4l4p4t4x4|4
+  7525b 5$5(5054585<5@5D5H5L5P5T5X5\5`5d5h5l5v5z5
+  75293 2,24282<2@2D2H2L2P2T2l2
+  752d3 3$3D3L3P3T3X3\3`3d3h3l3
+  75313 0 0$0(0,0004080<0L0l0t0x0|0
+  75351 1 1(1,1014181<1@1D1H1\1|1
+  753b7 =">B>h>
+  753c3 ?10@0
+  753e7 2"2<2
+  753ff 4$4,4044484<4@4D4H4L4
+  75425 6/6^6
+  7542b 6t7f7
+  75433 8&8-8G8w8
+  75471 445f5m5h6~6
+  75481 7/7T7
+  75493 9>9g9
+  7549b 9-:J:
+  754b5 =`=}=
+  754c9 ?;?M?j?
+  754d8 '0N0}0
+  754f1 3L3d304i4
+  75533 =4>@>T>\>`>d>h>l>p>t>x>|>
+  75583 212x2
+  75589 2]2i2
+  755af 6a6}667S7i8p8
+  755d5 <9=,>S>
+  7560f ;m<q;
+  75615 =Y;~;
+  75645 1G1U1c1q1
+  7565f 4;5b5
+  75669 4?5f5
+  75679 7L6s6w6{6
+  756a5 8m88:Y8
+  756bd 171;1?1C1G1K1O1S1W1[1_1c1g1k1o1s1w1{1
+  756e7 1T2x2
+  756fb 426:6G6b6G7
+  75713 :	:,:
+  7571f ;^<e<.?
+  75749 ?+?;?K?[?|?
+  75759 ?&?6?F?V?i?w?
+  75779 8,9$929>9F9
+  75791 :U:c:o:w:
+  757a1 :-;;;G;O;
+  757b7 <'<c<n<
+  757cb =,=7=
+  757d5 >%>/>9>C>M>
+  757e5 >!>+>5>?>I>S>W>{>o>(1
+  75803 3C3)4
+  7581f 6)6<6H6b6n6}6
+  75849 7@7I7V7d7p7v7
+  7585b 7.7^7
+  7588f =4=F=g=[=t=
+  758bb > >$>4>T>\>`>d>h>l>p>t>x>|>
+  758ff 9L9p9
+  75909 :@:\:
+  7590f 5d:l:
+  75925 6N6l6
+  7592d 6A7o7
+  75939 8*9h9
+  7593f 9t:|:
+  75951 :	;(;<;\;l;
+  75967 ; <5<s<g<
+  7597d 0!0B0Y0
+  75987 0/0=0P0^0
+  759c7 484S4X4p4
+  759d5 5<5l5
+  759df 506X6
+  759e9 6,7`7
+  75a09 = =(=0=8=@=H=P=X=`=h=p=x=
+  75a49 > >(>0>8>@>H>P>X>s>g>
+  75a65 >s?w?
+  75a71 > ?<?d?
+  75a83 :';0;9;
+  75a8f ;C;P;[;
+  75ac5 < <(<0<8<@<H<P<X<`<h<p<x<
+  75b03 0&161F1V1f1v1
+  75b11 1A1Q1a1q1
+  75b25 5N3a3
+  75b31 6?6F6
+  75b37 7:7A7.8C8V8
+  75b99 > >$>(>,>0>@>`>h>l>p>t>x>|>
+  75bd3 ? ?$?(?,?0?4?8?<?@?T?t?|?
+  75c1f <,<L<T<X<\<`<d<h<l<p<t<
+  75c5b = =$=(=8=X=`=d=h=l=p=t=x=|=
+  75c9d :4:<:@:D:H:L:P:T:X:\:l:
+  75cdd ;$;D;L;P;T;X;\;`;d;h;l;|;
+  75d19 2G2c5
+  75d21 7M0y0
+  75d5b 9(9094989<9@9D9H9L9P9\9|9
+  75d94 j=n=
+  75da1 2 242T2\2`2d2h2l2p2t2x2|2
+  75dd3 3(3<3D3H3L3P3T3X3\3`3d3r3
+  75df9 768n8
+  75dff ;*=.=2=6=:=>=B=F=J=N=R=V=Z=^=b=f=
+  75e21 0,04080<0@0D0H0L0P0T0h0
+  75e63 1<1D1H1L1P1T1X1\1`1d1|1
+  75ecf ?O2r2>2C2
+  75ee3 3O3Y3
+  75eef 3;4J4d4
+  75f39 ;>;&;E;X;p;
+  75f4b ; </<
+  75f58 p>|>
+  75f69 >T>`>l>x>
+  75f8d ?$?0?<?H?T?`?
+  75fa3 ? ?,?8?D?P?\?h?l?x?t?
+  75fe1 = =(=0=8=@=H=P=X=`=h=l=t=|=
+  76003 =p=x=
+  76035 >(>4>@>
+  76041 >$>0><>H>L>X>d>
+  76051 5U5y5
+  76059 5'6g6
+  76069 7?7N7^7{7
+  76085 :A:Z:z:
+  76097 ;N<_<
+  760b7 =$=,=4=<=D=L=T=\=d=
+  760cf <E0T0f0u0^0
+  76105 1(1-161?1H1Q1Z1
+  76121 1$2>2\2
+  7612b 2D4M4
+  76131 5G5p5
+  76141 6F6^6{6
+  76159 6:7A7^7
+  76163 :n;v;};
+  76181 0'0<0Q0
+  7618b 010F0[0e0o0y0
+  761af 0	1/1
+  761bd 4'585
+  761c3 6R7	8x8C9L1\1t1
+  76219 ;.;I;
+  7621f ;:;U;];h;n;{;
+  76243 <"<C<[<z<
+  76253 <?=_=}=
+  7626d ?*?1?S?
+  76283 202@2`2l2p2t2x2|2
+  762a3 22363:3R3d3`3
+  762df 8!8<8
+  762e7 :Z:w:
+  76300 g5m5t5~5%6k6
+  7630d 6M6w6
+  76319 7"7C7\7u7
+  7634f <2=G=
+  7635c 90W0\0b0
+  7636b 021;1o1
+  76373 2Q1{1
+  7637f 1$2-2=2E2K2T2[2`2f2y2
+  763a7 333B3R3r3
+  763bd 464L4T4
+  763cf 42595I5S5Y5a5
+  763ed 2J2r2
+  763f9 2$3Y3
+  76401 3e4t4
+  76413 546_6t6
+  76421 6(737E7K7Q7j7
+  7645f 6(8H8
+  76469 <V<f<
+  7646f >7>M>
+  76487 < =?=
+  7648d =M=[=j=y=
+  764b1 >.>:>C>
+  764c3 ?]?o?
+  764db 6L6t6
+  76515 ;K<R<Y<`<1;C;o;
+  76549 <'<2<8<A<u<~<
+  7655d 0(0/0
+  76579 3g3n3x3
+  76589 394/4C4
+  765a3 4!4+454?4[4j4~4
+  765b7 3`4o4
+  765c7 5*585A5J5
+  765fb 1<1W1x1G5
+  76625 7>8C8)9.9
+  76631 9d:u:z:
+  76643 ;<;A;
+  76649 <9=b=g=
+  76663 >,?x?
+  7667d ?$?J?]?p?
+  7668d ?/?v?
+  7669d 8(898Q8f8~8
+  766b7 :o8;9C9
+  766cb :a;^9
+  766d1 9n:p;
+  766db ;*9T9u9
+  766ff <.=f=
+  7670b >~=B>
+  7671b 0 0U0[0c0q0
+  76737 1(191
+  76743 2g2p2
+  76749 2%252F2V2
+  7676d 4H4Z4
+  767a1 0p1t1x1|1
+  767e5 9b<y<
+  767fd >B>z>
+  76819 0]1x1
+  76825 4*4G4\4q4
+  7683f 5R5v5|5
+  7688b 243=3G3V3_3i3
+  768b1 7)828<8K8T8^8
+  768d3 ?/?]?
+  768ec A=J=
+  76909 >(>V>
+  76937 1`1e1r192
+  76941 2g2y2
+  76947 3*383A3K3Q3[3
+  76969 6(6C5T6|6E7
+  76975 78798L8{8
+  7698f 9 ;';
+  7699b ;2;^;
+  769a1 ;<<U=d=
+  769b1 5?5{5
+  769b9 5/6k6
+  769c3 7!7&7C7H7
+  769dd :a:o:t:
+  769e7 ;e;s;x;
+  769f7 ;t<y<D>
+  769ff <I>P?U?
+  76a13 0R1l1y1
+  76a23 2`2k2
+  76a35 3(3Z3
+  76a4f 6P4T4X4\4`4d4h4l4p4t4x4|4
+  76a6b 7n=G3M3V3
+  76a7f 4=453
+  76a91 >8>=>
+  76a97 ?#?{?
+  76aad :#:':+:/:3:w0
+  76ac3 6&;1;
+  76ad7 1$1^1c1z1
+  76ae1 1H2M2h3m3
+  76af1 3R4W4
+  76aff 5#5m5r5
+  76b0d 7[7i7n7
+  76b34 2070
+  76b3b 071<1j1o1Q2V2q2v2
+  76b57 2t3y3
+  76b5f 3#4(4E4J4j4o4
+  76b7b 5T6Y6
+  76b85 6/747
+  76b95 939J9a9x9
+  76bd7 203H3d3|3
+  76be9 4$4@4\4x4
+  76bfb 5$5D5`5x5
+  76c0b 5$6D6
+  76c17 7D7d7
+  76c21 8 8`8
+  76c2b 8$9D9
+  76c37 :D:`:
+  76c58 ':U:m:
+  76c65 :H<O<V<]<d<k<r<y<
+  76c81 <*9R=
+  76c8f 0-1~1
+  76cab 5B5G5n5
+  76cb9 5>6m6
+  76cd1 7@8p8
+  76cdb 8d9s9}9
+  76cf7 :0:^:v:
+  76d25 545t5
+  76d31 6B6G6v6{6
+  76d45 7F7K7
+  76d77 >8>~>
+  76d9b 6O7T7
+  76dab >)?y?z=
+  76dc4 00,1
+  76dd9 ?N<X=
+  76def 2X0#1D2
+  76df9 3L5_4
+  76e03 <t=8>p?
+  76e17 001[1
+  76e23 2@3}3
+  76e4b :X;];
+  76e57 <!=M=
+  76e77 7x8}8
+  76e81 8S9^9n9v9~9
+  76ead 9D:I:
+  76eed 2 2,282D2P2\2h2|2
+  76f13 3L3E5J5
+  76f1d 5!6%6)6-6165696=6A6E6I6M6Q6U6Y6]6R7W7
+  76f53 9B9t9
+  76f61 ?M?R?
+  76f77 0(1-1h1m1
+  76f87 1,212`2
+  76fa1 6Z7d8
+  76fab ;>;C;s;x;
+  76fb9 ;(<-<S<X<
+  76fc9 =B=G=v={=
+  76fdd >F>K>z>
+  76ffb 62777T8
+  77003 8R9W9
+  77013 ;I<x<
+  77021 =I=R=
+  77033 ?@?l?
+  7703f 0Z0_0
+  7704d 0;1J1T1[1b1q1w1}1
+  77069 1)232=2G2Q2
+  77079 3J3O3v3
+  7708d 4-43494Y4c4m4w4
+  770b1 656:6
+  770d3 203D3
+  770eb 6;7p7
+  770fb 98:t:
+  7711f =E>S>Y>g>
+  77165 0H0R0\0f0p0
+  77171 0L1u1
+  77185 303<3H3\3
+  77197 3t4+404
+  7719f 4E5J5l5q5
+  771ab 5 6m6E8k8u8
+  771bd 859[9e9o9y9
+  771cf :4:9:
+  771d9 ;(;<;Q;V;1<
+  7721f 8$8*80868<8B8J8P8V8\8b8h8n8t8z8
+  77255 6$6*60666<6B6H6N6T6Z6`6f6l6r6x6~6
+  772a9 7 7&7,72787>7D7J7P7V7\7b7h7n7t7z7
+  772ff 5"5(5.545:5@5F5L5R5X5^5d5j5p5v5|5
+  77355 3"3(3.343:3@3F3L3R3X3^3d3j3p3v3|3
+  773a9 4 4&4,42484>4D4J4P4V4\4b4h4n4t4z4
+  773ff 2 2&2,22282>2D2J2P2V2\2b2h2n2t2z2
+  77455 0 0&0,02080>0D0J0P0V0\0b0h0n0t0z0
+  774ab 1"1(1.141:1@1F1L1R1X1^1d1j1p1v1|1
+  774d9 3 484
+  77515 2$2*20262<2B2H2N2T2Z2`2f2l2r2x2~2
+  7754d 3i3m3q3u3
+  77569 0 0&0,02080>0D0J0P0V0\0b0h0n0t0z0
+  775bf 1"1(1.141:1@1F1L1R1X1^1d1j1p1v1|1
+  775e8 H>h>t>
+  77605 >0?P?\?h?t?
+  77629 :$:0:P:X:h:
+  77641 :$;(;T;X;x;|;
+  7765d < <0<<<L<l<x<
+  7767f =$=D=P=`=
+  7769f >8>(>
+  776ac L>T>\>d>l>t>|>
+  776f7 ;4;@;L;X;\;|;
+  7771b <,=4=<=D=L=T=\=d=l=t=|=
+  77759 >$>,>4><>D>
+  7779b 5 5$5(5,585<5@5D5H5\5
+  777bd 6 6,686D6P6T6d6t6
+  777db 7 7@7D7d7X3\3`3d3h3l3x3|3
+  77837 4 4$4044484<4H4L4P4T4X4\4`4d4h4l4p4t4
+  77867 040D0d0h0
+  77885 1(1,1L1P1`1
+  778a3 2$202D2d2t2
+  778cb 3 3$3(34383<3@3D3H3L3P3T3
+  778ec  ;$;L;
+  778fb ?$?8?\?
+  7791d 4$4,444<4D4L4T4\4d4l4t4|4
+  77955 8 8H8$8l8t8D8h8
+  7797b ;,;4;
+  77993 1$1,141<1D1L1T1\1d1l1t1|1
+  779c7 3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+  77a0f ?$?(?,?0?4?8?<?P?T?X?\?`?d?h?l?p?t?x?|?
+  77a6d 0@0\0
+  77a73 5x7|7
+  77ac7 8 8$8(8,8084888
+  77b01 ?\?h?t?
+  77b2d >,?`8l8x8
+  77b47 9<9p9
+  77b51 : :,:|:
+  77b61 :L;X;d;
+  77b6f <(<4<
+  77b7f =T=`=l=
+  77b8b =$>0>
+  77ba1 2`2d2h2l2
+  77bb1 5 5D9
+  77bcd 8 808@8
+  77bd7 9<:\:
+  77be1 ;,;t;
+  77beb ;D<d<
+  77bf5 =4=|=
+  77bff >L>l>
+  77c19 080\0
+  77c27 141X1|1
+  77c2f 040X0|0
+  77c3d 101T1x1
+  77c45 1L;h;X;x;
+  77c59 > >8>D>P>\>
+  77c79 =h>t>
+  77c9c @=D=H=L=P=T=X=\=`=l=p=t=x=
+  77ccd > ?D?h?x?
+  77cf1 <(<,<0<4<D<H<L<P<\<`<d<h<l<p<t<x<
+  77d53 = =$=(=,=0=4=8=<=8<
+  77d81 ; ;,;0;4;8;<;@;D;H;L;X;\;`;d;h;l;p;t;x;|;
+  77e07 : :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+  77e8b 9 9$9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+  77f23 8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+  77f63 8P6T6X6\6`6d6h6l6p6|6
+  77fb5 7$7(7,7074787<7@7D7H7L7X7\7`7d7h7l7x7|7
+  77fe3 7d3p3
+  77ff5 4$444`4
+  7804f 6(6,6064686<6@6D6H6L6
+  7806c p?t?x?|?
+  780b1 < <L<d<
+  780c1 =0=L=\=
+  78103 ? ?$?0?4?8?<?@?D?H?L?P?T?`?d?h?l?
+  78125 5X5|5
+  78139 6(6H6T6`6
+  7814f 7<7L7x7
+  7815f 8,8<8h8x8
+  7817b :(:,:0:4:8:<:@:D:P:T:X:\:`:d:h:l:|:
+  781a9 0(080d0t0
+  781c7 1,1<1H0L1T0X1h1
+  781f5 3 3,383D3
+  78207 4$444
+  7822c L5P5T5X5\5`5d5h5l5p5t5x5|5
+  78295 6 6$6(6,6064686<6@6D6H6L4P4T4X4\4`4d4h4l4p4t4x4|4
+  78315 5 5$5(5,5054585<5@5D5H5L3P3T3X3\3`3d3h3l3p3t3x3|3
+  78395 4 4$4(4,4044484<4@4D4H4
+  783b7 000<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0
+  783eb 1@2`2d2
+  78415 3 3$3(3,3034383<3@3D3H3

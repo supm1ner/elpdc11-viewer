@@ -1,0 +1,703 @@
+   653f jjjj
+  47e10 jjjjj
+  47e41 jjjjj
+  48971 jjjjj
+  7f718 Edit
+  7fa44 STATIC
+  7fba0 BUTTON
+  7fcf8 COMBOBOX
+  7ffd0 AfxWnd90su
+  7ffe8 AfxControlBar90su
+  8000c AfxMDIFrame90su
+  8002c AfxFrameOrView90su
+  80054 AfxOleControl90su
+  80078 AfxOldWndProc423
+  80154 USER32
+  8016a YaccParent
+  80180 accChildCount
+  8019c accChild
+  801b0 accName
+  801c0 accValue
+  801d4 accDescription
+  801f4 accRole
+  80204 accState
+  80218 accHelp
+  80228 accHelpTopic
+  80244 accKeyboardShortcut
+  8026c accFocus
+  80280 accSelection
+  8029c accDefaultAction
+  802c0 accSelect
+  802d4 accLocation
+  802ec accNavigate
+  80304 accHitTest
+  8031c accDoDefaultAction
+  806a4 #32768
+  806b4 %s (%s:%d)
+  806cc %s (%s:%d)
+  806e8 Exception thrown in destructor
+  80728 f:\dd\vctools\vc7libs\ship\atlmfc\include\afxwin2.inl
+  80a70 commctrl_DragListMsg
+  80be4 KERNEL32
+  80c20 comctl32.dll
+  80c44 comdlg32.dll
+  80c68 shell32.dll
+  80cc8 f:\dd\vctools\vc7libs\ship\atlmfc\include\afxwin1.inl
+  80d3a pSettings
+  80d50 PreviewPages
+  80df0 Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+  80e68 NoRun
+  80e74 NoDrives
+  80e88 RestrictRun
+  80ea0 NoNetConnectDisconnect
+  80ed0 NoRecentDocsHistory
+  80ef8 NoClose
+  80f08 Software\Microsoft\Windows\CurrentVersion\Policies\Network
+  80f80 NoEntireNetwork
+  80fa0 Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32
+  81018 NoPlacesBar
+  81030 NoBackButton
+  8104c NoFileMru
+  81084 ntdll.dll
+  810d0 kernel32.dll
+  810ec %s%s.dll
+  811c0 f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\appcore.cpp
+  812d8 Software\Classes\
+  812fc Software\
+  81316 tDelete
+  81328 NoRemove
+  8133c ForceRemove
+  813bc .INI
+  813c8 .HLP
+  813d4 .CHM
+  813f0 user32.dll
+  8160c System
+  81668 f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\auxdata.cpp
+  81710 software
+  81754 %2\CLSID
+  8176c %2\Insertable
+  81790 %2\protocol\StdFileEditing\verb\0
+  817d4 &Edit
+  817e0 %2\protocol\StdFileEditing\server
+  8182c CLSID\%1
+  81844 CLSID\%1\ProgID
+  81870 CLSID\%1\InprocHandler32
+  818a2 ole32.dll
+  818b8 CLSID\%1\LocalServer32
+  818ec CLSID\%1\Verb\0
+  8190c &Edit,0,2
+  81920 CLSID\%1\Verb\1
+  81940 &Open,0,2
+  81954 CLSID\%1\Insertable
+  81980 CLSID\%1\AuxUserType\2
+  819b4 CLSID\%1\AuxUserType\3
+  819e8 CLSID\%1\DefaultIcon
+  81a12 %3,%7
+  81a20 CLSID\%1\MiscStatus
+  81a50 CLSID\%1\InProcServer32
+  81a88 CLSID\%1\DocObject
+  81ab4 %2\DocObject
+  81ad4 CLSID\%1\Printable
+  81b00 CLSID\%1\DefaultExtension
+  81b34 %9, %8
+  81df0 Microsoft Visual C++ Runtime Library
+  81e40 (Press Retry to debug the application - JIT must be enabled)
+  81ec0 For information on how your program can cause an assertion
+  81f36 failure, see the Visual C++ documentation on asserts
+  81fa0 Expression: 
+  81fbc Line: 
+  81fcc File: 
+  81fdc <program name unknown>
+  8200c Program: 
+  82020 Assertion failed!
+  820d0 mscoree.dll
+  82118 KERNEL32.DLL
+  8285c (null)
+  82d8a WUSER32.DLL
+  87ee8          (((((                  H
+  880ea          h((((                  H
+  881e8                                  H
+  89418 ELPDC06
+  89428 ELPDC06or07
+  89440 EPSON ELPDC07
+  8945c YUY2
+  89468 MJPEG
+  8947c open
+  89488 ELPDCBM.EXE
+  894a0 %s%s
+  89b8c TWAIN_32.dll
+  89c74 %s (%d)
+  89d44 EDCBMM.EDCBMMAccess.1
+  89db0 %d.%02d.%04d
+  89f38 EPSON ELPDC11
+  89f54 DevicePath
+  89f6c FriendlyName
+  89f88 vid_04b8
+  89f9c vid_04b8&pid_0f01
+  89fc0 Sample Grabber
+  89fe0 Device Filter
+  89ffc Video Renderer
+  92ff0 tif_dir.c
+  93008 fip->field_writecount==TIFF_VARIABLE2
+  930bc tif_dir.c
+  930d0 tv->count == 1
+  93208 tif_dir.c
+  9321c tv->count == 1
+  933da ttif_dir.c
+  933f0 (uint64)nextdir32==nextdir
+  93688 tif_write.c
+  936a0 td->td_planarconfig == PLANARCONFIG_CONTIG
+  93716 stif_write.c
+  93730 td->td_nstrips > 0
+  937c8 tif_open.c
+  937e0 n.a16==1
+  93954 tif_open.c
+  9396c (toff_t)tif->tif_size==n
+  967c6 Ctif_read.c
+  967e0 restart
+  9681e utif_read.c
+  96838 (tif->tif_flags&TIFF_BUFFERMMAP)==0
+  968a8 tif_read.c
+  968c0 (tif->tif_flags&TIFF_BUFFERMMAP)==0
+  96942 utif_read.c
+  96960 (tif->tif_flags&TIFF_BUFFERMMAP)==0
+  96a10 tif_read.c
+  96a28 (tif->tif_flags&TIFF_NOREADRAW)==0
+  96c8e utif_read.c
+  96ca8 (tif->tif_flags&TIFF_NOREADRAW)==0
+  96e90 tif_read.c
+  96ea8 (tif->tif_flags&TIFF_NOREADRAW)==0
+  96f90 tif_read.c
+  96fa8 (cc & 1) == 0
+  96fc4 tif_read.c
+  96fdc (cc % 3) == 0
+  96ff8 tif_read.c
+  97010 (cc & 3) == 0
+  9702c tif_read.c
+  97044 (cc & 7) == 0
+  97060 tif_dirread.c
+  9707c (tmsize_t)datasize>0
+  970bc tif_dirread.c
+  970d8 size>0
+  971dc tif_dirread.c
+  9734c tif_dirread.c
+  9740c tif_dirread.c
+  97428 fii != FAILED_FII
+  978dc tif_dirread.c
+  978f8 fii != FAILED_FII
+  979e2 etif_dirread.c
+  97a52 epdir
+  97ddc tif_dirread.c
+  97df8 fip->set_field_type!=TIFF_SETGET_OTHER
+  97e48 tif_dirread.c
+  97e64 tif_dirread.c
+  97e80 fip->set_field_type!=TIFF_SETGET_INT
+  97ecc fip->field_passcount==0
+  97fb4 tif_dirread.c
+  97fd0 fip->field_readcount==1
+  98000 tif_dirread.c
+  9801c fip->field_passcount==0
+  9804c tif_dirread.c
+  98068 fip->field_readcount==1
+  98098 tif_dirread.c
+  980b4 fip->field_passcount==0
+  980e4 tif_dirread.c
+  98100 fip->field_readcount==1
+  98130 tif_dirread.c
+  9814c fip->field_passcount==0
+  9817c tif_dirread.c
+  98198 fip->field_readcount==1
+  981c8 tif_dirread.c
+  981e4 fip->field_passcount==0
+  98214 tif_dirread.c
+  98230 fip->field_readcount==1
+  98260 tif_dirread.c
+  9827c fip->field_passcount==0
+  982ac tif_dirread.c
+  982c8 fip->field_readcount==1
+  982f8 tif_dirread.c
+  98314 fip->field_passcount==0
+  98344 tif_dirread.c
+  98360 fip->field_readcount==1
+  98390 tif_dirread.c
+  983ac fip->field_passcount==0
+  983dc tif_dirread.c
+  983f8 fip->field_readcount==2
+  98428 tif_dirread.c
+  98444 fip->field_passcount==0
+  984a8 tif_dirread.c
+  984c4 fip->field_readcount>=1
+  984f4 tif_dirread.c
+  98510 fip->field_passcount==0
+  98572 dtif_dirread.c
+  98590 fip->field_readcount>=1
+  985c0 tif_dirread.c
+  985dc fip->field_passcount==0
+  9860c tif_dirread.c
+  98628 fip->field_readcount>=1
+  98658 tif_dirread.c
+  98674 fip->field_passcount==0
+  986a4 tif_dirread.c
+  986c0 fip->field_readcount>=1
+  986f0 tif_dirread.c
+  9870c fip->field_passcount==0
+  9873c tif_dirread.c
+  98758 fip->field_readcount==TIFF_VARIABLE
+  987a0 tif_dirread.c
+  987bc fip->field_passcount==1
+  987ec tif_dirread.c
+  98808 fip->field_readcount==TIFF_VARIABLE
+  98850 tif_dirread.c
+  9886c fip->field_passcount==1
+  9889c tif_dirread.c
+  988b8 fip->field_readcount==TIFF_VARIABLE
+  98900 tif_dirread.c
+  9891c fip->field_passcount==1
+  9894c tif_dirread.c
+  98968 fip->field_readcount==TIFF_VARIABLE
+  989b0 tif_dirread.c
+  989cc fip->field_passcount==1
+  989fc tif_dirread.c
+  98a18 fip->field_readcount==TIFF_VARIABLE
+  98a60 tif_dirread.c
+  98a7c fip->field_passcount==1
+  98aac tif_dirread.c
+  98ac8 fip->field_readcount==TIFF_VARIABLE
+  98b10 tif_dirread.c
+  98b2c fip->field_passcount==1
+  98b5c tif_dirread.c
+  98b78 fip->field_readcount==TIFF_VARIABLE
+  98bc0 tif_dirread.c
+  98bdc fip->field_passcount==1
+  98c0c tif_dirread.c
+  98c28 fip->field_readcount==TIFF_VARIABLE
+  98c70 tif_dirread.c
+  98c8c fip->field_passcount==1
+  98cbc tif_dirread.c
+  98cd8 fip->field_readcount==TIFF_VARIABLE2
+  98d24 tif_dirread.c
+  98d40 fip->field_passcount==1
+  98d70 tif_dirread.c
+  98d8c tif_dirread.c
+  98da8 fip->field_readcount==TIFF_VARIABLE2
+  98df4 fip->field_passcount==1
+  98e24 tif_dirread.c
+  98e40 fip->field_readcount==TIFF_VARIABLE2
+  98e8c tif_dirread.c
+  98ea8 fip->field_passcount==1
+  98ed8 tif_dirread.c
+  98ef4 tif_dirread.c
+  98f10 fip->field_readcount==TIFF_VARIABLE2
+  98f5c fip->field_passcount==1
+  98f8c tif_dirread.c
+  98fa8 fip->field_readcount==TIFF_VARIABLE2
+  98ff4 tif_dirread.c
+  99010 fip->field_passcount==1
+  99040 tif_dirread.c
+  9905c tif_dirread.c
+  99078 fip->field_readcount==TIFF_VARIABLE2
+  990c4 fip->field_passcount==1
+  990f4 tif_dirread.c
+  99110 fip->field_readcount==TIFF_VARIABLE2
+  9915c tif_dirread.c
+  99178 fip->field_passcount==1
+  991a8 tif_dirread.c
+  991c4 tif_dirread.c
+  991e0 fip->field_readcount==TIFF_VARIABLE2
+  9922c fip->field_passcount==1
+  9925c tif_dirread.c
+  99278 fip->field_readcount==TIFF_VARIABLE2
+  992c4 tif_dirread.c
+  992e0 fip->field_passcount==1
+  99310 tif_dirread.c
+  9932c tif_dirread.c
+  99348 fip->field_readcount==TIFF_VARIABLE2
+  99394 fip->field_passcount==1
+  993c4 tif_dirread.c
+  993e0 fip->field_readcount==TIFF_VARIABLE2
+  9942c tif_dirread.c
+  99448 fip->field_passcount==1
+  99478 tif_dirread.c
+  99494 tif_dirread.c
+  994b0 fip->field_readcount==TIFF_VARIABLE2
+  994fc fip->field_passcount==1
+  9952c tif_dirread.c
+  9958a etif_dirread.c
+  995a8 td->td_planarconfig == PLANARCONFIG_CONTIG
+  99c58 tif_dirwrite.c
+  99c78 o->field_type==TIFF_ASCII
+  99cac tif_dirwrite.c
+  99cd0 o->field_readcount==TIFF_VARIABLE
+  99d14 tif_dirwrite.c
+  99d34 o->field_passcount==0
+  99d60 tif_dirwrite.c
+  99d80 o->field_type==TIFF_SHORT
+  99db4 tif_dirwrite.c
+  99dd4 o->field_readcount==1
+  99e00 tif_dirwrite.c
+  99e20 o->field_passcount==0
+  99e4c tif_dirwrite.c
+  99e6c o->field_type==TIFF_LONG
+  99ea0 tif_dirwrite.c
+  99ec0 o->field_readcount==1
+  99eec tif_dirwrite.c
+  99f0c o->field_passcount==0
+  99f38 tif_dirwrite.c
+  99f58 o->field_type==TIFF_UNDEFINED
+  99f94 tif_dirwrite.c
+  99fb8 o->field_readcount==TIFF_VARIABLE2
+  9a000 tif_dirwrite.c
+  9a020 o->field_passcount==1
+  9a04c tif_dirwrite.c
+  9a070 tif_dirwrite.c
+  9a0c2 dtif_dirwrite.c
+  9a0e4 na<ndir
+  9a23c tif_dirwrite.c
+  9a25c pa != 0
+  9a26c tif_dirwrite.c
+  9a28c *pa <= 0xFFFFFFFFUL
+  9a2b4 tif_dirwrite.c
+  9a2d4 count<0x80000000
+  9a2f8 tif_dirwrite.c
+  9a318 count<0x80000000
+  9a33c tif_dirwrite.c
+  9a35c count<0x40000000
+  9a380 tif_dirwrite.c
+  9a3a0 count<0x40000000
+  9a3c4 tif_dirwrite.c
+  9a3e4 count<0x20000000
+  9a408 tif_dirwrite.c
+  9a428 tif->tif_flags&TIFF_BIGTIFF
+  9a460 tif_dirwrite.c
+  9a480 count<0x20000000
+  9a4a4 tif_dirwrite.c
+  9a4c4 tif->tif_flags&TIFF_BIGTIFF
+  9a4fc tif_dirwrite.c
+  9a51c value>=0.0
+  9a554 tif_dirwrite.c
+  9a574 count<0x40000000
+  9a598 tif_dirwrite.c
+  9a5b8 count<0x20000000
+  9a5dc tif_dirwrite.c
+  9a5fc count<0x40000000
+  9a620 tif_dirwrite.c
+  9a640 count<0x20000000
+  9a664 tif_dirwrite.c
+  9a684 tif->tif_flags&TIFF_BIGTIFF
+  9a6bc tif_dirwrite.c
+  9a6dc dir[m].tdir_tag!=tag
+  9a744 tif_dirwrite.c
+  9a764 datalength<0x80000000UL
+  9ab88 tif_luv.c
+  9ab9c s == 0
+  9abac tif_luv.c
+  9abc0 sp != NULL
+  9abd8 tif_luv.c
+  9abec sp->tbuflen >= npixels
+  9ac4a )tif_luv.c
+  9ac60 s == 0
+  9ac70 tif_luv.c
+  9ac84 sp != NULL
+  9ac9c tif_luv.c
+  9acb0 sp->tbuflen >= npixels
+  9ad0e )tif_luv.c
+  9ad24 s == 0
+  9ad34 tif_luv.c
+  9ad48 sp != NULL
+  9ad60 tif_luv.c
+  9ad74 sp->tbuflen >= npixels
+  9add2 )tif_luv.c
+  9ade8 cc%rowlen == 0
+  9ae08 tif_luv.c
+  9ae1c cc%rowlen == 0
+  9ae3c tif_luv.c
+  9ae50 s == 0
+  9ae60 tif_luv.c
+  9ae74 sp != NULL
+  9ae8c tif_luv.c
+  9aea0 sp->tbuflen >= npixels
+  9aed0 tif_luv.c
+  9aee4 s == 0
+  9aef4 tif_luv.c
+  9af08 sp != NULL
+  9af20 tif_luv.c
+  9af34 sp->tbuflen >= npixels
+  9af64 tif_luv.c
+  9af78 s == 0
+  9af88 tif_luv.c
+  9af9c sp != NULL
+  9afb4 tif_luv.c
+  9afc8 sp->tbuflen >= npixels
+  9aff8 tif_luv.c
+  9b00c cc%rowlen == 0
+  9b02c tif_luv.c
+  9b040 cc%rowlen == 0
+  9b578 tif_luv.c
+  9b58c sp != NULL
+  9b5a4 tif_luv.c
+  9b5b8 td->td_photometric == PHOTOMETRIC_LOGL
+  9b664 tif_luv.c
+  9b678 sp != NULL
+  9b690 tif_luv.c
+  9b6a8 td->td_photometric == PHOTOMETRIC_LOGLUV
+  9b8b4 tif_luv.c
+  9b8c8 sp != 0
+  9b954 tif_luv.c
+  9b968 scheme == COMPRESSION_SGILOG24 || scheme == COMPRESSION_SGILOG
+  9ba36 ktif_fax3.c
+  9ba50 sp != NULL
+  9bbde dtif_fax3.c
+  9bbf8 x == lastx
+  9bcb8 tif_fax3.c
+  9bcd0 length < 9
+  9bce8 tif_fax3.c
+  9bd00 length < 9
+  9bd18 tif_fax3.c
+  9bd30 te->runlen == 64*(span>>6)
+  9bd68 tif_fax3.c
+  9bd80 length < 9
+  9bd98 tif_fax3.c
+  9bdb0 length < 9
+  9bdc8 tif_fax3.c
+  9bde0 tparm < 9
+  9bdf4 tif_fax3.c
+  9be0c length < 9
+  9be24 tif_fax3.c
+  9be3c sp != NULL
+  9be7c tif_fax3.c
+  9be94 sp != 0
+  9bf0c tif_fax3.c
+  9bf24 sp != 0
+  9bf34 tif_fax3.c
+  9bf4c sp->vsetparent != 0
+  9bf74 tif_fax3.c
+  9bf8c sp != 0
+  9bf9c tif_fax3.c
+  9bfb4 sp != 0
+  9c410 tif_lzw.c
+  9c424 sp != NULL
+  9c456 etif_lzw.c
+  9c46c sp != NULL
+  9c4da dtif_lzw.c
+  9c4f0 sp != NULL
+  9c508 tif_lzw.c
+  9c51c sp->dec_codetab != NULL
+  9c678 tif_lzw.c
+  9c68c occ >= len
+  9c6d8 tif_lzw.c
+  9c6ec sp != NULL
+  9c830 tif_lzw.c
+  9c844 occ >= codep->length
+  9c8a4 tif_lzw.c
+  9c8b8 sp != NULL
+  9c8ea etif_lzw.c
+  9c900 sp != NULL
+  9c918 tif_lzw.c
+  9c92c sp->enc_hashtab != NULL
+  9c95c tif_lzw.c
+  9c970 nbits <= BITS_MAX
+  9c994 tif_lzw.c
+  9c9a8 tif->tif_data != 0
+  9c9d0 tif_lzw.c
+  9c9e4 scheme == COMPRESSION_LZW
+  9ca38 tif_dumpmode.c
+  9ca58 n > 0
+  9cb84 tif_predict.c
+  9cba0 (cc%stride)==0
+  9cbc0 tif_predict.c
+  9cbdc (cc%(2*stride))==0
+  9cc04 tif_predict.c
+  9cc20 (cc%(2*stride))==0
+  9cc48 tif_predict.c
+  9cc64 (cc%(4*stride))==0
+  9cc8c tif_predict.c
+  9cca8 (cc%(4*stride))==0
+  9ccd0 tif_predict.c
+  9ccec (cc%(bps*stride))==0
+  9cd18 tif_predict.c
+  9cd34 sp != NULL
+  9cd4c tif_predict.c
+  9cd68 sp->decoderow != NULL
+  9cd94 tif_predict.c
+  9cdb0 sp->decodepfunc != NULL
+  9cde0 tif_predict.c
+  9cdfc sp != NULL
+  9ce14 tif_predict.c
+  9ce30 sp->decodetile != NULL
+  9ce60 tif_predict.c
+  9ce7c rowsize > 0
+  9ce94 tif_predict.c
+  9ceb0 (occ0%rowsize)==0
+  9ced4 tif_predict.c
+  9cef0 sp->decodepfunc != NULL
+  9cf20 tif_predict.c
+  9cf3c (cc%stride)==0
+  9cf5c tif_predict.c
+  9cf78 (cc%(2*stride))==0
+  9cfa0 tif_predict.c
+  9cfbc (cc%(4*stride))==0
+  9cfe4 tif_predict.c
+  9d000 (cc%(bps*stride))==0
+  9d02c tif_predict.c
+  9d048 sp != NULL
+  9d060 tif_predict.c
+  9d07c sp->encodepfunc != NULL
+  9d0ac tif_predict.c
+  9d0c8 sp->encoderow != NULL
+  9d0f4 tif_predict.c
+  9d110 sp != NULL
+  9d128 tif_predict.c
+  9d144 sp->encodepfunc != NULL
+  9d174 tif_predict.c
+  9d190 sp->encodetile != NULL
+  9d1f0 tif_predict.c
+  9d20c rowsize > 0
+  9d224 tif_predict.c
+  9d240 (cc0%rowsize)==0
+  9d270 tif_predict.c
+  9d28c sp != NULL
+  9d2a4 tif_predict.c
+  9d2c0 sp->vsetparent != NULL
+  9d2f0 tif_predict.c
+  9d30c sp != NULL
+  9d324 tif_predict.c
+  9d340 sp->vgetparent != NULL
+  9d3cc tif_predict.c
+  9d3e8 sp != 0
+  9d43c tif_predict.c
+  9d458 sp != 0
+  9dfd8 Apartment
+  9dfec Both
+  9dff8 Free
+  9e538 Assertion failed: %s, file %s, line %d
+  a7b9a TWAIN Driver for Epson Document Camera
+  a7bee MS Shell Dlg
+  a7d30 MS Shell Dlg
+  a7dac TWAIN Driver for Epson Document Cammera
+  a7e1c 2.00.0004
+  a7e50 Copyright (C) SEIKO EPSON CORPORATION 2016. All rights reserved.
+  a7f12 MS Shell Dlg
+  a7f46 (&N) 
+  a7fd0 (&H)
+  a7ff6 MS Shell Dlg
+  a8022 Version information...
+  a8066 Information de la version...
+  a80a0 Versions-Informationen...
+  a80d4 Informazioni sulla versione...
+  a8112 Informaci
+  a8126 n sobre la versi
+  a8148 n...	Vers
+  a815c o...
+  a8198 Versiegegevens...
+  a81bc Versionsinformation...
+  a823e Version information
+  a8276 Information de la version
+  a82aa Versions-Informationen
+  a82d8 Informazioni sulla versione
+  a8310 Informaci
+  a8324 n sobre la versi
+  a834a Vers
+  a8378 Versiegegevens
+  a8396 Versionsinformation
+  a840c ?Cannot connect because it is being used by another application.
+  a84ca =Connexion impossible
+  a84f6 : utilisation par une autre application.BVerbinden nicht m
+  a856c glich, da von einer anderen Anwendung verwendet.?Impossibile connettersi in quanto in uso da altra applicazione.:No se puede conectar porque est
+  a8696 ndolo otra aplicaci
+  a86be n.IN
+  a86ce  poss
+  a86da vel conectar porque ele est
+  a8712  sendo usado por outro aplicativo.
+  a87e8 @Verbinding niet mogelijk. Wordt gebruikt door andere toepassing.;Kan inte ansluta eftersom den anv
+  a88b0 nds av ett annat program.G
+  a899c [A camera has been disconnected or has not been connected. Connect a camera to the computer.+
+  a8aac ~Une cam
+  a8abe ra document a 
+  a8ae6 connect
+  a8af6 e ou aucune cam
+  a8b16 ra document n'est connect
+  a8b4a e. Connectez une cam
+  a8b74 ra document 
+  a8b8e  l'ordinateur.
+  a8bac Die Verbindung mit einer Dokumentenkamera wurde getrennt bzw. es wurde keine Dokumentenkamera angeschlossen. Schlie
+  a8c94 en Sie eine Dokumentenkamera an den Computer an.ZUna document camera 
+  a8d20  stata scollegata o non 
+  a8d52  stata connessa. Collegarne una al computer.qSe ha desconectado una c
+  a8dde mara de documentos o no estaba conectada. Conecte una c
+  a8e4e mara de documentos al ordenador.kUma c
+  a8e9c mara para documentos foi desligada ou n
+  a8eec o foi ligada. Ligue uma c
+  a8f20 mara para documentos ao computador.
+  a9036 vDe documentcamera is losgemaakt of er is geen documentcamera aangesloten. Sluit een documentcamera aan op de computer.cEn dokumentkamera har kopplats bort eller har inte anslutits. Anslut en dokumentkamera till datorn.]
+  a92b6 Other error
+  a92de Autre erreur
+  a92f8 Sonstiger Fehler
+  a931a Altro tipo di errore
+  a9344 Otro error
+  a935a Outros Erros
+  a9394 Fout: overig	Annat fel
+  a93ea Video Format:
+  a9414 Format vid
+  a9430 Videoformat:
+  a944a Formato video:
+  a9468 Formato v
+  a947c deo:
+  a9486 Formato de V
+  a94a0 deo:
+  a94d2 Video-indeling:
+  a94f2 Videoformat:
+  a9532 Size:
+  a9548 Taille:
+  a9566 Dimens.:
+  a9578 Tama
+  a9588 Tamanho:
+  a95b2 Grootte:
+  a95c4 Storlek:
+  a9612 LibTIFF Copyright and License Agreement
+  a9668 Copyright (c) 1988-1997 Sam Leffler and Copyright (c) 1991-1997 Silicon Graphics, Inc. 
+  a971e Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the above copyright notices and this permission notice appear in all copies of the software and related documentation, and (ii) the names of Sam Leffler and Silicon Graphics may not be used in any advertising or publicity relating to the software without the specific, prior written permission of Sam Leffler and Silicon Graphics. 
+  a9af2 THE SOFTWARE IS PROVIDED "AS-IS" AND WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED OR OTHERWISE, INCLUDING WITHOUT LIMITATION, ANY WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. 
+  a9c84 IN NO EVENT SHALL SAM LEFFLER OR SILICON GRAPHICS BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT OR CONSEQUENTIAL DAMAGES OF ANY KIND, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  a9fa8 Aceptar
+  a9ff8 &TWAIN Driver for Epson Document Camera
+  aa08e  (*.*)
+  aa0d2 (&H)
+  aa394 INI 
+  aa3b2 INI 
+  aa404  INI 
+  aa44e  %s 
+  aa4aa  %s 
+  aa4bc  %s 
+  aa506  %s 
+  aa570  %2 
+  aa5a2  %2 
+  aa612  255 
+  aa696 GUID 
+  aa882 %1: %2
+  aa8c4 : %1
+  aa9a0  DLL 
+  aab0e  %1 
+  aab44  %1 
+  aabc4 "%1 
+  aabe8  I/O 
+  ab006 VS_VERSION_INFO
+  ab062 StringFileInfo
+  ab086 041103a4
+  ab09e CompanyName
+  ab0b8 SEIKO EPSON CORPORATION
+  ab0ee FileDescription
+  ab110 TWAIN Driver for Epson Document Camera
+  ab166 FileVersion
+  ab180 2.0.4.0
+  ab196 InternalName
+  ab1b0 edctwn.ds
+  ab1ca LegalCopyright
+  ab1e8 Copyright (C) SEIKO EPSON CORPORATION 2016.  All rights reserved.
+  ab272 OriginalFilename
+  ab294 edctwn.ds
+  ab2ae ProductName
+  ab2c8 TWAIN Driver for Epson Document Camera
+  ab31e ProductVersion
+  ab33c 2.0.4.0
+  ab352 VarFileInfo
+  ab372 Translation

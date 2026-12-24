@@ -1,0 +1,150 @@
+    ceb jjjjjjj
+   4e9a jjjj
+   5df5 ,jjj
+   7d29 jjjj
+   fbcb jjjj
+  1897c jjjj
+  1c06f jjjjj
+  1c4cd jjjjjjh
+  1ea8b jjjj
+  20292 jjjj
+  20e9e jjjjj
+  21b0f jjjjj
+  21b68 jjjjj
+  228ad jjjjj
+  23983 jjjj
+  23de6 jjjj
+  2400f jjjj
+  24088 jjjj
+  25594 jjjjj
+  272a4 9-+,
+  2ddd5 jjjj
+  2fe2d jjjjj
+  2ff47 jjjjj
+  30659 jjjj
+  306b6 jjjj
+  3edd3 jjjj
+  47019 jjjj
+  47a83 jjjj
+  4a325 jjjjjjj
+  579ad jjjjj
+  65c64 (null)
+  65cd6          (((((                  H
+  66362 N-INF
+  6636e +INF
+  66378 -NAN
+  66382 +NAN
+  680d6 hSDB
+  685fe hAXWIN
+  6860c AXWIN
+  6ec2a TYPELIB
+  6ec3a DVCLAL
+  6ec48 MAINICON
+  701ee Sunday
+  701fc Monday
+  7020a Tuesday	Wednesday
+  7022e Thursday
+  70240 Friday
+  7024e Saturday
+  70282 March
+  7028e April
+  702a2 June
+  702ac July
+  702b6 August	September
+  702d8 October
+  702e8 November
+  702fa December
+  7035e Win32 Error.  Code: %d.
+  70394 A Win32 API function failed
+  7042c January
+  7043c February
+  7046e No argument for format '%s'
+  704a6 Invalid variant type conversion
+  704e6 Invalid variant operation"Variant method calls not supported
+  70560 Read
+  7056a Write
+  70576 Error creating variant array
+  705b0 Variant is not an array!Variant array index out of bounds
+  70624 External exception %x
+  70650 Assertion failed
+  70672 Interface not supported
+  706a2 Exception in safecall method
+  706dc %s (%s, line %d)
+  706fe Abstract Error?Access violation at address %p in module '%s'. %s of address %p
+  707be Division by zero
+  707e0 Range check error
+  70804 Integer overflow Invalid floating point operation
+  70868 Floating point division by zero
+  708a8 Floating point overflow
+  708d8 Floating point underflow
+  7090a Invalid pointer operation
+  7093e Invalid class typecast0Access violation at address %p. %s of address %p
+  709ce Stack overflow
+  709ec Control-C hit
+  70a08 Privileged instruction%Exception %s in module %s at %p.
+  70a78 %s%s
+  70a82 Application Error1Format '%s' invalid or incompatible with argument
+  70b2a  - Dock zone not found
+  70b58  - Dock zone has no control%List does not allow duplicates ($0%x)
+  70bdc OLE error %.8x.Method '%s' not supported by automation object/Variant does not reference an automation object!'%s' is not a valid integer value
+  70cfc Out of memory
+  70d18 I/O error %d
+  70d32 File not found
+  70d50 Invalid filename
+  70d72 Too many open files
+  70d9a File access denied
+  70dc0 Read beyond end of file	Disk full
+  70e04 Invalid numeric input
+  70e52 Home
+  70e5c Left
+  70e6c Right
+  70e78 Down
+  70e92 Shift+
+  70ea0 Ctrl+
+  70eac Alt+ Clipboard does not support Icons
+  70ef8 Bits index out of range
+  70f28 Failed to set data for '%s'/Menu '%s' is already being used by another form
+  70fc0 Docked control must have a name%Error removing control from dock tree
+  7106c 5Cannot create form. No MDI forms are currently active*A control cannot have itself as its parent
+  71130 Cannot drag a form	Metafiles
+  7116a Enhanced Metafiles
+  71190 Icons
+  7119c Bitmaps
+  711ac Invalid property value
+  711da BkSp
+  711f4 Enter
+  71200 Space
+  7120c PgUp
+  71216 PgDn
+  7124a Invalid image size
+  71270 Invalid ImageList
+  71294 Invalid ImageList Index)Failed to read ImageList data from stream(Failed to write ImageList data to stream$Error creating window device context
+  713b4 Error creating window class+Cannot focus a disabled or invisible window!Control '%s' has no parent window
+  71488 Cannot hide an MDI Child Form)Cannot change Visible in OnShow or OnHide"Cannot make a visible window modal
+  7155e Menu index out of range
+  7158e Menu inserted twice
+  715b6 Sub-menu is not in menu@GroupIndex cannot be less than a previous menu item's GroupIndex
+  71688 $''%s'' is not a valid component name
+  716d4 A class named %s already exists
+  71714 Invalid property value
+  71742 Invalid property path
+  7176e Property does not exist
+  7179e Property is read-only
+  717ca Error reading %s%s%s: %s
+  717fc Ancestor for '%s' not found
+  71834 Bitmap image is not valid
+  71868 Icon image is not valid
+  71898 Metafile is not valid!Cannot change the size of an icon Invalid operation on TOleGraphic
+  7194a Unsupported clipboard format
+  71984 Out of system resources
+  719b4 Canvas does not allow drawing
+  71a12 Cannot assign a %s to a %s
+  71a48 Cannot create file %s
+  71a74 Cannot open file %s
+  71a9c Stream read error
+  71ac0 Stream write error+Out of memory while expanding memory stream*Can't write to a read-only resource stream
+  71b94 Class %s not found
+  71bba Invalid stream format
+  71be6 Resource %s not found
+  71c12 List index out of bounds (%d) List capacity out of bounds (%d)
+  71c90 List count out of bounds (%d)+Operation not allowed on sorted string list%String list does not allow duplicates#A component named %s already exists

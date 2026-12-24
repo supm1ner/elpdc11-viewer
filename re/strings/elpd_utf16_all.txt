@@ -1,0 +1,113 @@
+000010c1 Bjj
+00001cc8 jjj
+00004068 jjj
+0000492b Bjj
+00005b74 Bjj
+0000bd36 jjh
+0001594c jjj
+0001597b jjj
+000159c4 jjj
+000159fe jjj
+00017e94 Bjj
+0001a0b8 Bjj
+00029104 (null)
+0002f2c0 FriendlyName
+0002f2dc DevicePath
+0003280a          (((((                  H
+00034aae Button Manager for EPSON Document Camera
+00034b46 Button Manager for EPSON Document Camera V1.2
+00034be6 Button Manager for EPSON Document Camera
+00034cbc TODO: 
+00034d16 Button Manager for EPSON Document Camera
+00034d8c to2
+00034db8 I1.
+00034de4 IC.
+00034e20 ZOOM+
+00034e4c ZOOM-
+00034e78 Button information
+00034ebc Status
+00034f14 Recording Video
+00034f44 IW.
+00034f54 Static
+00034f6e VS_VERSION_INFO
+00034fca StringFileInfo
+00034fee 041104b0
+00035006 Comments
+0003501e CompanyName
+00035038 SEIKO EPSON CORPORATION
+0003506e FileDescription
+00035090 Button Manager for EPSON Document Camera
+000350ea FileVersion
+00035104 1, 2, 0, 0.
+00035122 InternalName
+0003513c Button Manager for EPSON Document Camera
+00035196 LegalCopyright
+000351b4 Copyright (C) 2010-2012
+000351ea LegalTrademarks
+00035212 OriginalFilename
+00035234 ELPDCBM.EXE
+00035252 PrivateBuild
+00035272 ProductName
+0003528c Button Manager for EPSON Document Camera
+000352e6 ProductVersion
+00035304 1, 2, 0, 0
+00035322 SpecialBuild
+00035342 VarFileInfo
+00035362 Translation
+00035386 Torey
+00035396 Status Dialog
+000353b6 Version
+000353ca Exit(&X)
+000353e6 Torey
+000353f6 Version
+0003540a Exit(&X)
+00035c3e MS Shell Dlg
+00035c72 (&N) 
+00035c8c }1d
+00035cfe (&H)
+0003608a 9Button Manager for EPSON Document Camera
+000360f0 (&A)...
+00036142  (*.*)
+0003618a (&H)
+000362e2 %1 
+0003643a INI 
+00036458 INI 
+000364ac  INI 
+000364fa  %s 
+0003655c  %s 
+0003656e  %s 
+000365be  %s 
+00036686 ,%1
+00036720 %1 
+00036748 %1 
+00036782 %1 
+000367b8 %1 
+00036836 %1 
+00036840  %2 
+00036868 %1 
+00036872  %2 
+0003689a %1 
+000368e4  255 
+00036996 %1 
+000369ca %1 
+000369ea %1 
+00036a36 %1 
+00036a52 %1 
+00036a78 %1 
+00036aca  %1 
+00036aea  %1 
+00036b2e %1 
+00036b4c #%1 
+00036b72  I/O 
+00036b96 %1 
+00036bc6 %1 
+00036bf8 %1 
+00036c32 %1 
+00036c7e %1 
+00036cb2 %1 
+00036cde %1 
+00036d0c %1 
+00036d38 %1 
+00036d5a %1 
+00036d8e %1 
+00036e0a  DLL 

@@ -1,0 +1,154 @@
+     4d !This program cannot be run in DOS mode.
+     b8 Rich
+    1c8 .text
+    1ef `.rdata
+    217 @.data
+   1032 h0P@
+   1246 YYh P@
+   146a t9UW
+   1478 ?=t"U
+   14ca QQS3
+   150a PSSW
+   158b 8"uD
+   15cc 8"uF@
+   165f 8"u,
+   171e -8@@
+   1782 @@f9
+   1789 @@f9
+   1793 =0@@
+   179a SS@SSPVSS
+   17bc t#SSUP
+   17c3 t$$VSS
+   183f _^][YY
+   1848 DSUVWh
+   19e9 _^][
+   1a33 SVWUj
+   1a48 ]_^[
+   1a9c t.;t$$t(
+   1b20 VC20XC00U
+   1b2e SVWU
+   1b68 tEVU
+   1b7a t3x<
+   1bdd ]_^[
+   1c0f =TP@
+   1c80 =TP@
+   1cb6 h|C@
+   1cf8 hxC@
+   1d0c h\C@
+   1d2a hXC@
+   1d52 h0C@
+   1fbe Y;5`T@
+   1fdf 90tr
+   2011 5`T@
+   215f %p@@
+   2174 %l@@
+   21c1 Wj@Y3
+   21f9 5`T@
+   222c t7SW
+   2248     
+   2274 5`T@
+   2292 5`T@
+   22b6 5`T@
+   231a @AA;
+   26e3 %TT@
+   26ea %XT@
+   2778 j?I_
+   28b5 u	9}
+   296e =T@@
+   29d8 ulSj
+   2a4f 5LT@
+   2af3 uY;]
+   2b7c pD#U
+   2bcf j #M
+   2bf8 j?^;
+   2d4f %TT@
+   2d7e 5\T@
+   2f17 VWuBh
+   2fa7 tzVS
+   2fc9 GIt%
+   2fed t/Ku
+   30e1 9=@T@
+   30e7 uFWWj
+   310c "WWSh
+   3174 9} u
+   317f E WW
+   31f8 tMWWS
+   3219 t@9}
+   32bc VSh 
+   3829 %\@@
+   40a4 runtime error 
+   40b8 TLOSS error
+   40c8 SING error
+   40d8 DOMAIN error
+   40e8 R6028
+   40ef - unable to initialize heap
+   4110 R6027
+   4117 - not enough space for lowio initialization
+   4148 R6026
+   414f - not enough space for stdio initialization
+   4180 R6025
+   4187 - pure virtual function call
+   41a8 R6024
+   41af - not enough space for _onexit/atexit table
+   41e0 R6019
+   41e7 - unable to open console device
+   420c R6018
+   4213 - unexpected heap error
+   4230 R6017
+   4237 - unexpected multithread lock error
+   4260 R6016
+   4267 - not enough space for thread data
+   428e abnormal program termination
+   42b0 R6009
+   42b7 - not enough space for environment
+   42dc R6008
+   42e3 - not enough space for arguments
+   4308 R6002
+   430f - floating point not loaded
+   4330 Microsoft Visual C++ Runtime Library
+   435c Runtime Error!
+   436c Program: 
+   437c <program name unknown>
+   4394 GetLastActivePopup
+   43a8 GetActiveWindow
+   43b8 MessageBoxA
+   43c4 user32.dll
+   44ba FreeLibrary
+   44c8 GetProcAddress
+   44da LoadLibraryA
+   44e8 KERNEL32.dll
+   44f8 GetCommandLineA
+   450a GetVersion
+   4518 ExitProcess
+   4526 TerminateProcess
+   453a GetCurrentProcess
+   454e UnhandledExceptionFilter
+   456a GetModuleFileNameA
+   4580 FreeEnvironmentStringsA
+   459a FreeEnvironmentStringsW
+   45b4 WideCharToMultiByte
+   45ca GetEnvironmentStrings
+   45e2 GetEnvironmentStringsW
+   45fc SetHandleCount
+   460e GetStdHandle
+   461e GetFileType
+   462c GetStartupInfoA
+   463e HeapDestroy
+   464c HeapCreate
+   465a VirtualFree
+   4668 HeapFree
+   4674 RtlUnwind
+   4680 WriteFile
+   468c HeapAlloc
+   4698 GetCPInfo
+   46a4 GetACP
+   46ae GetOEMCP
+   46ba VirtualAlloc
+   46ca HeapReAlloc
+   46d8 MultiByteToWideChar
+   46ee LCMapStringA
+   46fe LCMapStringW
+   470e GetStringTypeA
+   4720 GetStringTypeW
+   5030 DllRegisterServer
+   5044 emxunit.dll

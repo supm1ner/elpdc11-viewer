@@ -1,0 +1,205 @@
+00000ceb jjjjjjj
+00004439 jjj
+00004e9a jjjj
+00005df5 ,jjj
+00007d20 jjh
+00007d29 jjjj
+00007f4e jjj
+0000a7c5 jjj
+0000b9e7 jjj
+0000c7ff @jj
+0000fbcb jjjj
+0001897c jjjj
+0001c06f jjjjj
+0001c29d Fjj
+0001c4cd jjjjjjh
+0001e7d2 Ajj
+0001ea8b jjjj
+00020292 jjjj
+00020e9e jjjjj
+00021b0f jjjjj
+00021b68 jjjjj
+00022053 jjh
+000228ad jjjjj
+00023983 jjjj
+00023de6 jjjj
+0002400f jjjj
+00024088 jjjj
+00024450 jjh
+00024c64 jjj
+00025594 jjjjj
+000272a4 9-+,
+0002ddd5 jjjj
+0002fe2d jjjjj
+0002ff47 jjjjj
+00030659 jjjj
+000306b6 jjjj
+000309b2 jjj
+00031e38 jjj
+0003edd3 jjjj
+00040d28 jjh
+00041730 jh0
+000467b9 jjj
+00046fed jjh
+00047019 jjjj
+00047a5d jjh
+00047a83 jjjj
+00048b21 jjj
+00048caf jjj
+0004a325 jjjjjjj
+0004c77d jjj
+0004e78f jjh
+000579ad jjjjj
+00059fee jjj
+0005baba jjj
+00065c64 (null)
+00065cd6          (((((                  H
+0006602b -/:
+00066130 cCC
+00066362 N-INF
+0006636e +INF
+00066378 -NAN
+00066382 +NAN
+000680d6 hSDB
+000685fe hAXWIN
+0006860c AXWIN
+0006ec2a TYPELIB
+0006ec3a DVCLAL
+0006ec48 MAINICON
+000701e6 Sat
+000701ee Sunday
+000701fc Monday
+0007020a Tuesday
+0007021a Wednesday
+0007022e Thursday
+00070240 Friday
+0007024e Saturday
+00070282 March
+0007028e April
+0007029a May
+000702a2 June
+000702ac July
+000702b6 August
+000702c4 September
+000702d8 October
+000702e8 November
+000702fa December
+0007030c Sun
+00070314 Mon
+0007031c Tue
+00070324 Wed
+0007032c Thu
+00070334 Fri
+0007035e Win32 Error.  Code: %d.
+00070394 A Win32 API function failed
+000703cc Jan
+000703d4 Feb
+000703dc Mar
+000703e4 Apr
+000703ec May
+000703f4 Jun
+000703fc Jul
+00070404 Aug
+0007040c Sep
+00070414 Oct
+0007041c Nov
+00070424 Dec
+0007042c January
+0007043c February
+0007046e No argument for format '%s'
+000704a6 Invalid variant type conversion
+000704e6 Invalid variant operation"Variant method calls not supported
+00070560 Read
+0007056a Write
+00070576 Error creating variant array
+000705b0 Variant is not an array!Variant array index out of bounds
+00070624 External exception %x
+00070650 Assertion failed
+00070672 Interface not supported
+000706a2 Exception in safecall method
+000706dc %s (%s, line %d)
+000706fe Abstract Error?Access violation at address %p in module '%s'. %s of address %p
+000707be Division by zero
+000707e0 Range check error
+00070804 Integer overflow Invalid floating point operation
+00070868 Floating point division by zero
+000708a8 Floating point overflow
+000708d8 Floating point underflow
+0007090a Invalid pointer operation
+0007093e Invalid class typecast0Access violation at address %p. %s of address %p
+000709ce Stack overflow
+000709ec Control-C hit
+00070a08 Privileged instruction%Exception %s in module %s at %p.
+00070a78 %s%s
+00070a82 Application Error1Format '%s' invalid or incompatible with argument
+00070b2a  - Dock zone not found
+00070b58  - Dock zone has no control%List does not allow duplicates ($0%x)
+00070bdc OLE error %.8x.Method '%s' not supported by automation object/Variant does not reference an automation object!'%s' is not a valid integer value
+00070cfc Out of memory
+00070d18 I/O error %d
+00070d32 File not found
+00070d50 Invalid filename
+00070d72 Too many open files
+00070d9a File access denied
+00070dc0 Read beyond end of file
+00070df0 Disk full
+00070e04 Invalid numeric input
+00070e52 Home
+00070e5c Left
+00070e6c Right
+00070e78 Down
+00070e82 Ins
+00070e8a Del
+00070e92 Shift+
+00070ea0 Ctrl+
+00070eac Alt+ Clipboard does not support Icons
+00070ef8 Bits index out of range
+00070f28 Failed to set data for '%s'/Menu '%s' is already being used by another form
+00070fc0 Docked control must have a name%Error removing control from dock tree
+0007106c 5Cannot create form. No MDI forms are currently active*A control cannot have itself as its parent
+00071130 Cannot drag a form
+00071156 Metafiles
+0007116a Enhanced Metafiles
+00071190 Icons
+0007119c Bitmaps
+000711ac Invalid property value
+000711da BkSp
+000711e4 Tab
+000711ec Esc
+000711f4 Enter
+00071200 Space
+0007120c PgUp
+00071216 PgDn
+00071220 End
+0007124a Invalid image size
+00071270 Invalid ImageList
+00071294 Invalid ImageList Index)Failed to read ImageList data from stream(Failed to write ImageList data to stream$Error creating window device context
+000713b4 Error creating window class+Cannot focus a disabled or invisible window!Control '%s' has no parent window
+00071488 Cannot hide an MDI Child Form)Cannot change Visible in OnShow or OnHide"Cannot make a visible window modal
+0007155e Menu index out of range
+0007158e Menu inserted twice
+000715b6 Sub-menu is not in menu@GroupIndex cannot be less than a previous menu item's GroupIndex
+00071688 $''%s'' is not a valid component name
+000716d4 A class named %s already exists
+00071714 Invalid property value
+00071742 Invalid property path
+0007176e Property does not exist
+0007179e Property is read-only
+000717ca Error reading %s%s%s: %s
+000717fc Ancestor for '%s' not found
+00071834 Bitmap image is not valid
+00071868 Icon image is not valid
+00071898 Metafile is not valid!Cannot change the size of an icon Invalid operation on TOleGraphic
+0007194a Unsupported clipboard format
+00071984 Out of system resources
+000719b4 Canvas does not allow drawing
+00071a12 Cannot assign a %s to a %s
+00071a48 Cannot create file %s
+00071a74 Cannot open file %s
+00071a9c Stream read error
+00071ac0 Stream write error+Out of memory while expanding memory stream*Can't write to a read-only resource stream
+00071b94 Class %s not found
+00071bba Invalid stream format
+00071be6 Resource %s not found
+00071c12 List index out of bounds (%d) List capacity out of bounds (%d)
+00071c90 List count out of bounds (%d)+Operation not allowed on sorted string list%String list does not allow duplicates#A component named %s already exists
