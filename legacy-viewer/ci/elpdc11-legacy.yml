@@ -1,0 +1,58 @@
+name: ELPDC11 Legacy x86
+on:
+  push:
+    branches: [work/tauri-elpdc11, main]
+    paths: ['legacy-viewer/**', '.github/workflows/elpdc11-legacy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m pip install --target "$RUNNER_TEMP/zigpkg" ziglang==0.14.1
+          ZIG="$RUNNER_TEMP/zigpkg/ziglang/zig" sh legacy-viewer/build.sh
+          cd legacy-viewer/out
+          sha256sum ELPDC11-Legacy-x86.exe > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ELPDC11-Legacy-x86
+          path: legacy-viewer/out/
+          if-no-files-found: error
+  windows-smoke:
+    needs: build
+    runs-on: windows-2022
+    timeout-minutes: 8
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ELPDC11-Legacy-x86
+          path: artifact
+      - name: Run RGB and camera enumeration checks in WoW64
+        shell: pwsh
+        run: |
+          $bin = (Resolve-Path artifact/ELPDC11-Legacy-x86.exe).Path
+          $t = Start-Process $bin '--selftest' -PassThru -Wait
+          if ($t.ExitCode -ne 0) { throw "Pixel/frame self-test failed: $($t.ExitCode)" }
+          $p = Start-Process $bin '--probe-cameras' -PassThru -Wait
+          if ($p.ExitCode -notin 0,2) { throw "Camera enumeration failed: $($p.ExitCode)" }
+          Write-Host "Enumeration exit: $($p.ExitCode) (0 devices found; 2 no devices)."
+      - name: Open real viewer window (capture is not started)
+        shell: pwsh
+        run: |
+          $bin = (Resolve-Path artifact/ELPDC11-Legacy-x86.exe).Path
+          $p = Start-Process $bin -PassThru
+          try {
+            for ($i=0; $i -lt 50; $i++) {
+              Start-Sleep -Milliseconds 200
+              $p.Refresh()
+              if ($p.HasExited) { throw "Early exit: $($p.ExitCode)" }
+              if ($p.MainWindowHandle -ne 0) { break }
+            }
+            if ($p.MainWindowHandle -eq 0 -or $p.MainWindowTitle -notmatch 'ELPDC11') { throw 'No viewer window' }
+            Write-Host $p.MainWindowTitle
+            if (-not $p.CloseMainWindow() -or -not $p.WaitForExit(5000) -or $p.ExitCode -ne 0) {throw 'Failed clean exit'}
+          } finally { if (-not $p.HasExited) { $p.Kill() } }
